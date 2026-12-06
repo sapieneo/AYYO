@@ -24,5 +24,25 @@ export const URUNLER = {
   "ad": "ORTAKENT tekli koltuk",
   "fiyat": 14900,
   "kategori": "Tekli koltuk"
+ },
+ "katlanir-sandalye": {
+  "ad": "KATLANIR sandalye",
+  "fiyat": 5900,
+  "kategori": "Sandalye"
+ },
+ "katlanir-tabure": {
+  "ad": "KATLANIR tabure",
+  "fiyat": 4400,
+  "kategori": "Tabure"
+ },
+ "katlanir-bar": {
+  "ad": "KATLANIR bar taburesi",
+  "fiyat": 5400,
+  "kategori": "Bar taburesi"
+ },
+ "kanat": {
+  "ad": "KANAT koltuk",
+  "fiyat": 12900,
+  "kategori": "Koltuk"
  }
 };
