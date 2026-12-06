@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AYYO Mobilya</title>
+<meta name="description" content="Birbirine geçen huş kontrplak mobilyalar. Bodrum'da CNC ile kesilir, düz kutuda gönderilir.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/big-shoulders-stencil-display-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Ayyo Stencil";font-weight:800;font-display:swap;src:url(fonts/big-shoulders-stencil-display-latin-800-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Ayyo Stencil";font-weight:800;font-display:swap;src:url(fonts/big-shoulders-stencil-display-latin-ext-800-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Schibsted Grotesk";font-weight:400;font-display:swap;src:url(fonts/schibsted-grotesk-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Schibsted Grotesk";font-weight:400;font-display:swap;src:url(fonts/schibsted-grotesk-latin-ext-400-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Schibsted Grotesk";font-weight:500;font-display:swap;src:url(fonts/schibsted-grotesk-latin-500-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Schibsted Grotesk";font-weight:500;font-display:swap;src:url(fonts/schibsted-grotesk-latin-ext-500-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Schibsted Grotesk";font-weight:600;font-display:swap;src:url(fonts/schibsted-grotesk-latin-600-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Schibsted Grotesk";font-weight:600;font-display:swap;src:url(fonts/schibsted-grotesk-latin-ext-600-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+
+:root{
+  /* Bodrum: kireç badanalı duvar, lacivert kapı, begonvil; malzeme: huş kontrplak.
+     Düzen: sola yaslı tek kolon akış; ürünler katalog satırları, şablon tipinde etiketler. */
+  --kirec:#F1F2EE;
+  --panel:#E9EAE5;
+  --lacivert:#1D2A44;
+  --soluk:#55607A;
+  --begonvil:#A8285B;
+  --begonvil-koyu:#8A1F4A;
+  --hus:#D5BF98;
+  --cizgi:#CFD3CC;
+  --f-stencil:"Ayyo Stencil","Arial Narrow","Roboto Condensed",sans-serif;
+  --f-govde:"Schibsted Grotesk","Segoe UI",Helvetica,Arial,sans-serif;
+  --olcek-0:0.875rem; --olcek-1:1rem; --olcek-2:1.25rem; --olcek-3:1.75rem; --olcek-4:2.5rem; --olcek-5:3.5rem;
+  --kenar:clamp(16px,4vw,56px);
+  --genislik:1360px;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--kirec);color:var(--lacivert);font-family:var(--f-govde);font-size:var(--olcek-1);line-height:1.55;font-feature-settings:"kern"}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-underline-offset:.18em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:2px solid var(--begonvil);outline-offset:3px}
+h1,h2,h3{margin:0;font-weight:600;line-height:1.12;text-wrap:balance;letter-spacing:-.01em}
+p{margin:0}
+.kap{max-width:var(--genislik);margin:0 auto;padding:0 var(--kenar)}
+.stencil{font-family:var(--f-stencil);font-weight:800;letter-spacing:.01em;line-height:.9}
+.fiyat{font-weight:600}
+[hidden]{display:none!important}
+.gizli{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ---- düğmeler */
+.dug{display:inline-flex;align-items:center;justify-content:center;gap:.5em;min-height:46px;padding:0 1.25rem;border:1.5px solid var(--lacivert);background:transparent;color:var(--lacivert);font:inherit;font-weight:600;border-radius:3px;cursor:pointer;text-decoration:none;white-space:nowrap}
+.dug:hover{background:var(--lacivert);color:var(--kirec)}
+.dug-ana{background:var(--begonvil);border-color:var(--begonvil);color:#fff}
+.dug-ana:hover{background:var(--begonvil-koyu);border-color:var(--begonvil-koyu);color:#fff}
+.dug[disabled]{opacity:.5;cursor:not-allowed}
+.dug-yalin{border:0;background:none;padding:0;min-height:0;color:inherit;font:inherit;cursor:pointer;text-decoration:underline;text-underline-offset:.18em}
+
+/* ---- üst bar */
+.ust{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--kirec) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--cizgi)}
+.ust .kap{display:flex;align-items:center;gap:2rem;min-height:64px}
+.logo{font-size:2rem;text-decoration:none;display:inline-flex;align-items:baseline;gap:.35rem}
+.logo small{font-family:var(--f-govde);font-size:.75rem;font-weight:500;color:var(--soluk);letter-spacing:0}
+.menu{display:flex;gap:1.5rem;margin-left:auto}
+.menu a{text-decoration:none;font-weight:500}
+.menu a:hover{text-decoration:underline}
+.sepet-dug{display:inline-flex;align-items:center;gap:.5rem;font:inherit;font-weight:600;background:none;border:0;color:inherit;cursor:pointer;padding:.5rem 0}
+.sepet-say{display:inline-grid;place-items:center;min-width:1.6rem;height:1.6rem;padding:0 .35rem;border-radius:999px;background:var(--lacivert);color:var(--kirec);font-size:.8rem}
+.sepet-say.dolu{background:var(--begonvil)}
+
+/* ---- giriş */
+.giris{padding:clamp(40px,7vw,96px) 0 0}
+.giris h1{font-size:clamp(2.25rem,5.2vw,4.25rem);max-width:16ch}
+.giris .alt{margin-top:1.25rem;max-width:56ch;font-size:var(--olcek-2);color:var(--soluk);line-height:1.5}
+.giris .eylem{margin-top:2rem;display:flex;gap:.75rem;flex-wrap:wrap}
+.sahne{position:relative;margin-top:clamp(28px,4vw,48px);background:var(--panel)}
+.sahne img{width:100%}
+.sahne a.isim{position:absolute;transform:translate(-50%,0);font-size:clamp(1.1rem,2.3vw,2.1rem);text-decoration:none;white-space:nowrap;padding:.15em .3em}
+.sahne a.isim:hover{color:var(--begonvil)}
+.sahne a.isim span{display:block;font-family:var(--f-govde);font-weight:500;font-size:.8rem;letter-spacing:0;color:var(--soluk);text-align:center;margin-top:.2rem}
+
+/* ---- bölüm başlıkları */
+.bolum{padding:clamp(56px,8vw,112px) 0 0}
+.bolum-bas{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;flex-wrap:wrap;border-bottom:1.5px solid var(--lacivert);padding-bottom:.9rem}
+.bolum-bas h2{font-size:var(--olcek-4)}
+.bolum-bas p{color:var(--soluk);max-width:52ch}
+
+/* ---- ürün satırları */
+.satirlar{list-style:none;margin:0;padding:0}
+.satir{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,4vw,64px);padding:clamp(24px,3.5vw,40px) 0;border-bottom:1px solid var(--cizgi)}
+.satir .gorsel{background:var(--panel);display:block}
+.satir .gorsel img{aspect-ratio:5/4;object-fit:cover;width:100%}
+.satir .bilgi{display:flex;flex-direction:column;gap:1rem;padding-top:.5rem}
+.satir .ad{font-size:clamp(3rem,7.5vw,6.5rem);text-decoration:none;display:block}
+.satir .ad:hover{color:var(--begonvil)}
+.satir .tur{font-size:var(--olcek-2);font-weight:600}
+.satir .kisa{color:var(--soluk);max-width:46ch}
+.ozet{display:grid;grid-template-columns:repeat(3,max-content);gap:.25rem 2.5rem;margin:0}
+.ozet div{display:flex;flex-direction:column}
+.ozet dt{font-size:var(--olcek-0);color:var(--soluk)}
+.ozet dd{margin:0;font-weight:500}
+.satir .alt-sira{margin-top:auto;display:flex;align-items:center;gap:1rem;flex-wrap:wrap;padding-top:.5rem}
+.satir .fiyat{font-size:var(--olcek-3);margin-right:auto}
+
+/* ---- kurulum */
+.adimlar{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,2vw,28px);counter-reset:adim;margin-top:2rem}
+.adimlar li{counter-increment:adim;display:flex;flex-direction:column;gap:.9rem}
+.adimlar figure{margin:0;background:var(--panel)}
+.adimlar p{max-width:34ch}
+.adimlar p::before{content:counter(adim);font-family:var(--f-stencil);font-weight:800;font-size:2.75rem;display:block;line-height:1;margin-bottom:.35rem;color:var(--begonvil)}
+.not{margin-top:1.5rem;color:var(--soluk);max-width:70ch}
+
+/* ---- atölye */
+.atolye{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(24px,5vw,80px);margin-top:2rem;align-items:start}
+.atolye .metin{display:flex;flex-direction:column;gap:1.1rem;max-width:58ch;font-size:1.0625rem}
+.ozellik{display:grid;grid-template-columns:max-content 1fr;gap:.6rem 1.5rem;margin:.75rem 0 0;padding-top:1.1rem;border-top:1px solid var(--cizgi)}
+.ozellik dt{color:var(--soluk)}
+.ozellik dd{margin:0;font-weight:500}
+.plan{margin:0;background:var(--panel);padding:clamp(16px,2.5vw,32px)}
+.plan .kutu{max-width:320px;margin:0 auto}
+svg.kesim{width:100%;height:auto;display:block}
+svg.kesim .plaka{fill:#F6F6F2;stroke:var(--lacivert);stroke-width:4}
+svg.kesim path{fill:var(--hus);fill-opacity:.55;stroke:var(--lacivert);stroke-width:3;fill-rule:evenodd}
+.plan figcaption{margin-top:1rem;font-size:var(--olcek-0);color:var(--soluk);text-align:center}
+
+/* ---- teslimat */
+.uclu{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,48px);margin-top:2rem}
+.uclu h3{font-size:var(--olcek-2);margin-bottom:.5rem}
+.uclu p{color:var(--soluk);max-width:38ch}
+
+/* ---- sorular */
+.sorular{margin-top:1rem;max-width:860px}
+.sorular details{border-bottom:1px solid var(--cizgi)}
+.sorular summary{cursor:pointer;list-style:none;padding:1.15rem 2.5rem 1.15rem 0;font-weight:600;font-size:1.0625rem;position:relative}
+.sorular summary::-webkit-details-marker{display:none}
+.sorular summary::after{content:"+";position:absolute;right:.25rem;top:50%;transform:translateY(-50%);font-size:1.5rem;font-weight:400}
+.sorular details[open] summary::after{content:"−"}
+.sorular details p{padding:0 0 1.25rem;color:var(--soluk);max-width:64ch}
+
+/* ---- alt bilgi */
+.alt-bilgi{margin-top:clamp(64px,9vw,128px);background:var(--lacivert);color:#E7EAF0;padding:clamp(40px,5vw,64px) 0 32px}
+.alt-bilgi .kap{display:grid;grid-template-columns:2fr 1fr 1fr;gap:2rem}
+.alt-bilgi .logo{color:#fff;font-size:2.5rem}
+.alt-bilgi p{color:#B9C1D2;max-width:42ch;margin-top:.75rem}
+.alt-bilgi h2{font-size:var(--olcek-1);margin-bottom:.75rem;color:#fff}
+.alt-bilgi ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.alt-bilgi a{color:#E7EAF0;text-decoration:none}
+.alt-bilgi a:hover{text-decoration:underline}
+.alt-bilgi .dip{grid-column:1/-1;border-top:1px solid #3A4763;padding-top:1.25rem;margin-top:1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:var(--olcek-0);color:#B9C1D2}
+
+/* ---- ürün sayfası */
+.urun{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,72px);padding-top:clamp(20px,3vw,40px)}
+.geri{display:inline-block;margin:clamp(20px,3vw,32px) 0 0;font-weight:500}
+.galeri .ana{background:var(--panel)}
+.galeri .ana img{aspect-ratio:1/1;width:100%;object-fit:cover}
+.kucukler{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:10px}
+.kucukler button{padding:0;border:1.5px solid transparent;background:var(--panel);cursor:pointer}
+.kucukler button[aria-pressed="true"]{border-color:var(--lacivert)}
+.kucukler img{aspect-ratio:1/1;object-fit:cover;width:100%}
+.urun-bilgi{display:flex;flex-direction:column;gap:1.25rem;position:sticky;top:88px;align-self:start}
+.urun-bilgi .ad{font-size:clamp(4rem,9vw,8.5rem)}
+.urun-bilgi .tur{font-size:var(--olcek-3);font-weight:600;margin-top:-.25rem}
+.urun-bilgi .fiyat{font-size:var(--olcek-3)}
+.urun-bilgi .aciklama{display:grid;gap:.85rem;color:var(--lacivert);max-width:52ch}
+.adet{display:inline-flex;align-items:center;border:1.5px solid var(--lacivert);border-radius:3px;height:46px}
+.adet button{width:42px;height:100%;border:0;background:none;font:inherit;font-size:1.25rem;cursor:pointer;color:inherit}
+.adet output{min-width:2.2rem;text-align:center;font-weight:600}
+.satin{display:flex;gap:.75rem;flex-wrap:wrap;align-items:center}
+.satin .dug-ana{flex:1 1 200px}
+.tablo{width:100%;border-collapse:collapse}
+.tablo caption{text-align:left;font-weight:600;font-size:var(--olcek-2);padding-bottom:.5rem}
+.tablo th,.tablo td{text-align:left;padding:.6rem 0;border-top:1px solid var(--cizgi);vertical-align:top}
+.tablo th{font-weight:400;color:var(--soluk);width:46%;padding-right:1rem}
+.tablo td{font-weight:500}
+.guven{font-size:var(--olcek-0);color:var(--soluk)}
+
+/* ---- sepet */
+dialog.sepet{margin:0 0 0 auto;height:100%;max-height:none;width:min(440px,100%);max-width:100%;border:0;padding:0;background:var(--kirec);color:var(--lacivert);box-shadow:-24px 0 48px rgba(29,42,68,.18)}
+dialog.sepet::backdrop{background:rgba(29,42,68,.35)}
+dialog.sepet[open]{animation:kay .28s cubic-bezier(.2,.7,.2,1)}
+@keyframes kay{from{transform:translateX(100%)}to{transform:none}}
+.sepet-ic{display:flex;flex-direction:column;height:100%}
+.sepet-bas{display:flex;align-items:center;justify-content:space-between;padding:1.25rem 1.5rem;border-bottom:1px solid var(--cizgi)}
+.sepet-bas h2{font-size:var(--olcek-2)}
+.kapat{border:0;background:none;font:inherit;font-size:1.75rem;line-height:1;cursor:pointer;color:inherit;width:44px;height:44px}
+.sepet-liste{list-style:none;margin:0;padding:0 1.5rem;overflow:auto;flex:1}
+.kalem{display:grid;grid-template-columns:84px 1fr auto;gap:1rem;padding:1.1rem 0;border-bottom:1px solid var(--cizgi);align-items:start}
+.kalem img{background:var(--panel)}
+.kalem .k-ad{font-family:var(--f-stencil);font-weight:800;font-size:1.6rem;line-height:1}
+.kalem .k-tur{font-size:var(--olcek-0);color:var(--soluk)}
+.kalem .adet{height:36px;margin-top:.6rem}
+.kalem .adet button{width:34px;font-size:1.05rem}
+.kalem .sag{display:flex;flex-direction:column;align-items:flex-end;gap:.6rem}
+.kalem .dug-yalin{font-size:var(--olcek-0);color:var(--soluk)}
+.bos{padding:2.5rem 0;color:var(--soluk)}
+.bos .dug{margin-top:1rem}
+.sepet-alt{padding:1.25rem 1.5rem 1.5rem;border-top:1.5px solid var(--lacivert);display:grid;gap:.5rem}
+.toplam-sira{display:flex;justify-content:space-between}
+.toplam-sira.buyuk{font-size:var(--olcek-2);font-weight:600;margin-top:.25rem}
+.sepet-alt .dug{margin-top:.75rem;width:100%}
+
+/* ---- bildirim */
+.bildirim{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--lacivert);color:#fff;padding:.85rem 1rem .85rem 1.25rem;border-radius:3px;display:flex;gap:1.25rem;align-items:center;z-index:40;box-shadow:0 10px 30px rgba(29,42,68,.25);max-width:calc(100% - 32px)}
+.bildirim .dug-yalin{color:#fff;font-weight:600}
+
+/* ---- ödeme */
+.odeme{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,72px);padding-top:clamp(24px,3vw,40px)}
+.odeme h1{font-size:var(--olcek-4)}
+.form{display:grid;gap:2rem;margin-top:1.5rem}
+fieldset{border:0;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:1rem 1.25rem}
+legend{font-weight:600;font-size:var(--olcek-2);margin-bottom:1rem;padding:0}
+.alan{display:flex;flex-direction:column;gap:.35rem}
+.alan.tam{grid-column:1/-1}
+.alan label{font-weight:500;font-size:.9375rem}
+.alan .ipucu{font-size:var(--olcek-0);color:var(--soluk)}
+input[type=text],input[type=email],input[type=tel],textarea,select{font:inherit;color:inherit;background:#fff;border:1.5px solid #B9BEB6;border-radius:3px;padding:.7rem .8rem;min-height:46px;width:100%}
+textarea{min-height:96px;resize:vertical}
+input:focus,textarea:focus,select:focus{border-color:var(--lacivert);outline:none;box-shadow:0 0 0 3px rgba(29,42,68,.15)}
+.alan[data-hata] input,.alan[data-hata] textarea{border-color:var(--begonvil)}
+.hata{color:var(--begonvil);font-size:var(--olcek-0);font-weight:500}
+.onay{display:flex;gap:.75rem;align-items:flex-start;grid-column:1/-1}
+.onay input{width:20px;height:20px;margin-top:.15rem;accent-color:var(--lacivert);flex:none}
+.siparis-ozet{background:var(--panel);padding:clamp(20px,2.5vw,32px);position:sticky;top:88px;align-self:start}
+.siparis-ozet h2{font-size:var(--olcek-2);margin-bottom:1rem}
+.siparis-ozet ul{list-style:none;margin:0 0 1rem;padding:0;display:grid;gap:.75rem}
+.siparis-ozet li{display:flex;justify-content:space-between;gap:1rem}
+.uyari{border-left:3px solid var(--begonvil);background:#fff;padding:1rem 1.25rem;margin-top:1rem}
+.uyari strong{display:block;margin-bottom:.25rem}
+
+/* ---- metin sayfaları */
+.metin-sayfa{max-width:780px;padding-top:clamp(24px,3vw,40px)}
+.metin-sayfa h1{font-size:var(--olcek-4);margin-bottom:.5rem}
+.metin-sayfa h2{font-size:var(--olcek-2);margin:2rem 0 .6rem}
+.metin-sayfa p,.metin-sayfa li{max-width:68ch;margin-bottom:.75rem;line-height:1.65}
+.metin-sayfa .tarih{color:var(--soluk)}
+.sonuc{max-width:640px;padding-top:clamp(40px,6vw,96px)}
+.sonuc h1{font-size:clamp(2.25rem,5vw,3.5rem)}
+.sonuc p{margin-top:1rem;font-size:var(--olcek-2);color:var(--soluk)}
+.sonuc .dug{margin-top:2rem}
+
+/* ---- duyarlı */
+@media (max-width:960px){
+  .menu{display:none}
+  .sepet-dug{margin-left:auto}
+  .urun,.odeme,.atolye{grid-template-columns:1fr}
+  .urun-bilgi,.siparis-ozet{position:static}
+  .alt-bilgi .kap{grid-template-columns:1fr 1fr}
+  .alt-bilgi .kap>div:first-child{grid-column:1/-1}
+}
+@media (max-width:720px){
+  .satir{grid-template-columns:1fr}
+  .sahne a.isim{display:none}
+  .adimlar,.uclu{grid-template-columns:1fr}
+  fieldset{grid-template-columns:1fr}
+  .ozet{grid-template-columns:repeat(2,max-content);gap:.5rem 2rem}
+  .kalem{grid-template-columns:64px 1fr auto}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="gizli" href="#icerik">İçeriğe geç</a>
+<header class="ust">
+  <div class="kap">
+    <a class="logo stencil" href="#" aria-label="AYYO ana sayfa">AYYO</a>
+    <nav class="menu" aria-label="Ana menü">
+      <a href="#urunler">Ürünler</a>
+      <a href="#kurulum">Kurulum</a>
+      <a href="#atolye">Atölye</a>
+      <a href="#teslimat">Teslimat</a>
+      <a href="#sorular">Sorular</a>
+    </nav>
+    <button class="sepet-dug" type="button" id="sepet-ac" aria-haspopup="dialog">Sepet <span class="sepet-say" id="sepet-say">0</span><span class="gizli"> ürün</span></button>
+  </div>
+</header>
+
+<main id="icerik">
+<!-- ===================== ANA SAYFA ===================== -->
+<div id="g-ana">
+  <section class="giris">
+    <div class="kap">
+      <h1>Düz kutudan çıkar, dakikalar içinde kurulur.</h1>
+      <p class="alt">Beş mobilya, 18 mm huş kontrplaktan. Parçalar birbirinin içinden geçerek kilitlenir. Hepsini Bodrum'daki atölyemizde CNC ile kesiyoruz.</p>
+      <div class="eylem">
+        <a class="dug dug-ana" href="#urunler">Ürünlere bak</a>
+        <a class="dug" href="#kurulum">Kurulum nasıl yapılır</a>
+      </div>
+    </div>
+    <div class="kap">
+      <div class="sahne">
+        <img src="img/koleksiyon.webp" width="2400" height="830" alt="Beş ürün yan yana: YALI raf, ORTAKENT koltuk, BİTEZ sandalye, TURGUT tabure ve GÜMÜŞLÜK sehpa">
+        {{SAHNE_ISIMLER}}
+      </div>
+    </div>
+  </section>
+
+  <section class="bolum" id="urunler" aria-labelledby="urunler-bas">
+    <div class="kap">
+      <div class="bolum-bas">
+        <h2 id="urunler-bas">Ürünler</h2>
+        <p>Türkiye içi kargo ücretsiz. Siparişler 5 iş günü içinde kargoya verilir.</p>
+      </div>
+      <ul class="satirlar" id="satirlar"></ul>
+    </div>
+  </section>
+
+  <section class="bolum" id="kurulum" aria-labelledby="kurulum-bas">
+    <div class="kap">
+      <div class="bolum-bas">
+        <h2 id="kurulum-bas">Kurulum</h2>
+        <p>Örnek: TURGUT tabure, toplam bir dakika.</p>
+      </div>
+      <ol class="adimlar">
+        <li><figure><img src="img/kurulum-1.webp" width="1000" height="1000" alt="Alttan yuvalı panel, üstten yuvalı panelin üzerine indiriliyor" loading="lazy"></figure>
+          <p>Alttan yuvalı paneli, üstten yuvalı panelin üzerinden aşağı indirin. İki panel ortada çapraz kilitlenir.</p></li>
+        <li><figure><img src="img/kurulum-2.webp" width="1000" height="1000" alt="Oturak, panellerin dört kulağının üzerine yerleştiriliyor" loading="lazy"></figure>
+          <p>Oturaktaki dört yuvayı panellerin kulaklarına denk getirip bastırın.</p></li>
+        <li><figure><img src="img/kurulum-3.webp" width="1000" height="1000" alt="Kurulmuş TURGUT tabure" loading="lazy"></figure>
+          <p>Tabure hazır. Sökmek için aynı adımları tersinden yapın.</p></li>
+      </ol>
+      <p class="not">Her ürünün kutusunda resimli bir kurulum kartı var. BİTEZ için alyan anahtarı kutudan çıkar, ORTAKENT'in pimlerini çakmak için bir çekiç yeterli.</p>
+    </div>
+  </section>
+
+  <section class="bolum" id="atolye" aria-labelledby="atolye-bas">
+    <div class="kap">
+      <div class="bolum-bas">
+        <h2 id="atolye-bas">Atölye</h2>
+        <p>Bodrum, Muğla</p>
+      </div>
+      <div class="atolye">
+        <div class="metin">
+          <p>Parçaları 1250 × 2500 mm'lik huş kontrplak plakalardan CNC ile kesiyoruz. Her plakanın kalınlığını kesimden önce ölçüyor, geçme yuvalarını buna göre 0,4 mm boşlukla açıyoruz. Parçalar zorlamadan girer, yerine oturunca oynamaz.</p>
+          <p>Yuvaların köşelerinde küçük yuvarlak oyuklar göreceksiniz. Freze kare köşe açamadığı için bu oyuklar köşeyi temizler ve parçanın sonuna kadar girmesini sağlar.</p>
+          <p>Plakaları parçalar arasında en az fire kalacak şekilde yerleştiriyoruz. Yandaki plan, bir plakadan beş TURGUT tabure çıkaran yerleşim.</p>
+          <dl class="ozellik">
+            <dt>Malzeme</dt><dd>18 mm, 13 katlı huş kontrplak</dd>
+            <dt>Yüzey</dt><dd>Su bazlı mat vernik</dd>
+            <dt>Kesim</dt><dd>CNC, 6 mm freze</dd>
+            <dt>Paket</dt><dd>Tek kutu, geri dönüştürülmüş karton</dd>
+          </dl>
+        </div>
+        <figure class="plan">
+          <div class="kutu">{{KESIM_SVG}}</div>
+          <figcaption>TURGUT kesim planı: bir plakada 5 tabure (15 parça)</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="bolum" id="teslimat" aria-labelledby="teslimat-bas">
+    <div class="kap">
+      <div class="bolum-bas"><h2 id="teslimat-bas">Teslimat ve iade</h2></div>
+      <div class="uclu">
+        <div><h3>Kargo</h3><p>Siparişler 5 iş günü içinde kargoya verilir. Türkiye içi kargo ücretsizdir; takip numarası e-postanıza gelir.</p></div>
+        <div><h3>Paket</h3><p>Parçalar düz, tek bir kutuda gelir. Kutu ölçüsü ve ağırlığı her ürün sayfasında yazıyor.</p></div>
+        <div><h3>İade</h3><p>Teslim aldıktan sonra 14 gün içinde sebep belirtmeden iade edebilirsiniz. <a href="#iade">İade koşulları</a></p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bolum" id="sorular" aria-labelledby="sorular-bas">
+    <div class="kap">
+      <div class="bolum-bas"><h2 id="sorular-bas">Sorular</h2></div>
+      <div class="sorular">
+        <details><summary>Kurulum için alet gerekiyor mu?</summary><p>TURGUT, GÜMÜŞLÜK ve YALI'da gerekmez. BİTEZ'in vidaları için alyan anahtarı kutudan çıkar. ORTAKENT'in pimlerini çakmak için bir çekiç yeterli.</p></details>
+        <details><summary>Söküp yeniden kurabilir miyim?</summary><p>Evet. Geçmelerde tutkal yok. Taşınırken parçaları ayırıp aynı kutuya geri koyabilirsiniz.</p></details>
+        <details><summary>Dış mekânda kullanılabilir mi?</summary><p>Hayır. Kontrplak ve vernik iç mekân için. Yağmur ve uzun süre doğrudan güneş yüzeye zarar verir.</p></details>
+        <details><summary>Nasıl temizlerim?</summary><p>Hafif nemli bir bezle silin, ardından kurulayın. Aşındırıcı temizlik ürünü kullanmayın.</p></details>
+        <details><summary>Ödemeyi nasıl yapıyorum?</summary><p>Kredi kartı veya banka kartıyla, iyzico'nun güvenli ödeme sayfasında. Kart bilgileriniz bize ulaşmaz. Taksit seçenekleri ödeme sayfasında görünür.</p></details>
+        <details><summary>Fatura alabilir miyim?</summary><p>Her siparişe e-arşiv fatura düzenlenir ve e-posta adresinize gönderilir. Kurumsal fatura için sipariş notuna vergi bilgilerinizi yazın.</p></details>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ===================== ÜRÜN ===================== -->
+<div id="g-urun" hidden></div>
+
+<!-- ===================== ÖDEME ===================== -->
+<div id="g-odeme" hidden>
+  <div class="kap">
+    <a class="geri" href="#urunler">Alışverişe dön</a>
+    <div class="odeme">
+      <div>
+        <h1>Teslimat ve ödeme</h1>
+        <form class="form" id="odeme-form" novalidate>
+          <fieldset>
+            <legend>İletişim</legend>
+            <div class="alan"><label for="f-ad">Ad</label><input type="text" id="f-ad" name="ad" autocomplete="given-name" required></div>
+            <div class="alan"><label for="f-soyad">Soyad</label><input type="text" id="f-soyad" name="soyad" autocomplete="family-name" required></div>
+            <div class="alan"><label for="f-eposta">E-posta</label><input type="email" id="f-eposta" name="eposta" autocomplete="email" required></div>
+            <div class="alan"><label for="f-tel">Cep telefonu</label><input type="tel" id="f-tel" name="telefon" autocomplete="tel" inputmode="tel" placeholder="05xx xxx xx xx" required></div>
+          </fieldset>
+          <fieldset>
+            <legend>Teslimat adresi</legend>
+            <div class="alan"><label for="f-il">İl</label><input type="text" id="f-il" name="il" autocomplete="address-level1" required></div>
+            <div class="alan"><label for="f-ilce">İlçe</label><input type="text" id="f-ilce" name="ilce" autocomplete="address-level2" required></div>
+            <div class="alan tam"><label for="f-adres">Açık adres</label><textarea id="f-adres" name="adres" autocomplete="street-address" required></textarea></div>
+            <div class="alan tam"><label for="f-tckn">TC kimlik no <span class="ipucu">(isteğe bağlı, fatura için)</span></label><input type="text" id="f-tckn" name="tckn" inputmode="numeric" maxlength="11"></div>
+            <div class="alan tam"><label for="f-not">Sipariş notu <span class="ipucu">(isteğe bağlı)</span></label><input type="text" id="f-not" name="not"></div>
+          </fieldset>
+          <div class="onay">
+            <input type="checkbox" id="f-onay" name="onay" required>
+            <label for="f-onay"><a href="#on-bilgilendirme">Ön bilgilendirme formunu</a> ve <a href="#mesafeli-satis">mesafeli satış sözleşmesini</a> okudum, onaylıyorum.</label>
+          </div>
+          <p class="hata" id="form-hata" role="alert" hidden></p>
+        </form>
+      </div>
+      <aside class="siparis-ozet" aria-labelledby="ozet-bas">
+        <h2 id="ozet-bas">Sipariş özeti</h2>
+        <ul id="ozet-liste"></ul>
+        <div class="toplam-sira"><span>Ara toplam</span><span id="ozet-ara"></span></div>
+        <div class="toplam-sira"><span>Kargo</span><span>Ücretsiz</span></div>
+        <div class="toplam-sira buyuk"><span>Toplam</span><span id="ozet-toplam"></span></div>
+        <button class="dug dug-ana" type="submit" form="odeme-form" id="ode-dug" style="width:100%;margin-top:1.25rem">Kartla öde</button>
+        <p class="guven" style="margin-top:.85rem">Ödeme iyzico'nun güvenli sayfasında alınır. Kart bilgileriniz AYYO'ya ulaşmaz. Taksit seçenekleri o sayfada görünür.</p>
+        <div class="uyari" id="onizleme-uyari" role="status" hidden><strong>Bu bir önizleme, ödeme alınmadı.</strong>Site yayına alındığında bu düğme sizi iyzico'nun güvenli ödeme sayfasına götürür.</div>
+      </aside>
+    </div>
+  </div>
+</div>
+
+<!-- ===================== METİN / SONUÇ ===================== -->
+<div id="g-metin" hidden><div class="kap"><a class="geri" href="#">Ana sayfa</a><article class="metin-sayfa" id="metin-icerik"></article></div></div>
+<div id="g-sonuc" hidden><div class="kap"><div class="sonuc" id="sonuc-icerik"></div></div></div>
+</main>
+
+<footer class="alt-bilgi">
+  <div class="kap">
+    <div>
+      <a class="logo stencil" href="#">AYYO</a>
+      <p>Birbirine geçen huş kontrplak mobilyalar. Bodrum'daki atölyemizde kesilir, düz kutuda gönderilir.</p>
+      <p>[Firma unvanı]<br>[Atölye adresi], Bodrum / Muğla<br>[merhaba@alanadi.com] &nbsp; [0 252 000 00 00]</p>
+    </div>
+    <div>
+      <h2>Mağaza</h2>
+      <ul><li><a href="#urunler">Ürünler</a></li><li><a href="#kurulum">Kurulum</a></li><li><a href="#teslimat">Teslimat ve iade</a></li><li><a href="#sorular">Sorular</a></li></ul>
+    </div>
+    <div>
+      <h2>Sözleşmeler</h2>
+      <ul><li><a href="#mesafeli-satis">Mesafeli satış sözleşmesi</a></li><li><a href="#on-bilgilendirme">Ön bilgilendirme formu</a></li><li><a href="#iade">İade ve cayma hakkı</a></li><li><a href="#kvkk">KVKK aydınlatma metni</a></li><li><a href="#gizlilik">Gizlilik ve çerezler</a></li></ul>
+    </div>
+    <div class="dip">
+      <span>Ödemeler iyzico altyapısıyla alınır. Visa, Mastercard, Troy ve American Express kabul edilir.</span>
+      <span>© 2026 AYYO</span>
+    </div>
+  </div>
+</footer>
+
+<dialog class="sepet" id="sepet" aria-labelledby="sepet-bas">
+  <div class="sepet-ic">
+    <div class="sepet-bas"><h2 id="sepet-bas">Sepet</h2><button class="kapat" type="button" id="sepet-kapat" aria-label="Sepeti kapat">×</button></div>
+    <ul class="sepet-liste" id="sepet-liste"></ul>
+    <div class="sepet-alt" id="sepet-alt">
+      <div class="toplam-sira"><span>Ara toplam</span><span id="sepet-ara"></span></div>
+      <div class="toplam-sira"><span>Kargo</span><span>Ücretsiz</span></div>
+      <div class="toplam-sira buyuk"><span>Toplam</span><span id="sepet-toplam"></span></div>
+      <a class="dug dug-ana" href="#odeme" id="odemeye-gec">Ödemeye geç</a>
+    </div>
+  </div>
+</dialog>
+
+<div class="bildirim" id="bildirim" role="status" aria-live="polite" hidden><span id="bildirim-metin"></span><button class="dug-yalin" type="button" id="bildirim-sepet">Sepeti aç</button></div>
+
+<form name="siparis" data-netlify="true" netlify-honeypot="bot-alani" hidden>
+  <input name="bot-alani"><input name="siparis_no"><input name="durum"><input name="ad_soyad"><input name="eposta"><input name="telefon"><input name="adres"><input name="urunler"><input name="tutar"><input name="not">
+</form>
+
+<script>
+const URUNLER = {{URUNLER_JSON}};
+const METINLER = {{METINLER_JSON}};
+const BUL = Object.fromEntries(URUNLER.map(u => [u.id, u]));
+const TL = n => new Intl.NumberFormat('tr-TR').format(n) + ' TL';
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+/* ---------- sepet (tarayıcıda saklanır) */
+const ANAHTAR = 'ayyo-sepet';
+let sepet = {};
+try { sepet = JSON.parse(localStorage.getItem(ANAHTAR)) || {}; } catch (e) { sepet = {}; }
+for (const k of Object.keys(sepet)) if (!BUL[k] || !(sepet[k] > 0)) delete sepet[k];
+function kaydet() { try { localStorage.setItem(ANAHTAR, JSON.stringify(sepet)); } catch (e) {} }
+function adetToplam() { return Object.values(sepet).reduce((a, b) => a + b, 0); }
+function tutar() { return Object.entries(sepet).reduce((a, [k, n]) => a + BUL[k].fiyat * n, 0); }
+function sepeteEkle(id, n) {
+  sepet[id] = Math.min(20, (sepet[id] || 0) + n); kaydet(); ciz();
+  bildir(`${BUL[id].ad} sepete eklendi.`);
+}
+function adetAyarla(id, n) {
+  if (n <= 0) delete sepet[id]; else sepet[id] = Math.min(20, n);
+  kaydet(); ciz();
+}
+
+/* ---------- çizim */
+function ozetHtml(u) {
+  return `<dl class="ozet">
+    <div><dt>Ölçü</dt><dd>${esc(u.olcu.slice(0, 3).map(o => o[1].replace(' cm', '').replace(/ \\(.*\\)/, '')).join(' × '))} cm</dd></div>
+    <div><dt>Ağırlık</dt><dd>${esc(u.kg)}</dd></div>
+    <div><dt>Kurulum</dt><dd>${esc(u.kurulum)}</dd></div></dl>`;
+}
+function satirlariCiz() {
+  $('#satirlar').innerHTML = URUNLER.map((u, i) => `
+    <li class="satir">
+      <a class="gorsel" href="#urun-${u.id}" tabindex="-1" aria-hidden="true"><img src="img/${u.id}-1.webp" width="1400" height="1400" alt="" ${i > 0 ? 'loading="lazy"' : ''}></a>
+      <div class="bilgi">
+        <a class="ad stencil" href="#urun-${u.id}">${esc(u.ad)}</a>
+        <p class="tur">${esc(u.tur)}</p>
+        <p class="kisa">${esc(u.kisa)}</p>
+        ${ozetHtml(u)}
+        <div class="alt-sira">
+          <span class="fiyat">${TL(u.fiyat)}</span>
+          <a class="dug" href="#urun-${u.id}">İncele</a>
+          <button class="dug dug-ana" type="button" data-ekle="${u.id}">Sepete ekle</button>
+        </div>
+      </div>
+    </li>`).join('');
+}
+function sepetCiz() {
+  const n = adetToplam();
+  const say = $('#sepet-say'); say.textContent = n; say.classList.toggle('dolu', n > 0);
+  const liste = $('#sepet-liste');
+  if (!n) {
+    liste.innerHTML = `<li class="bos"><p>Sepetiniz boş.</p><a class="dug" href="#urunler" data-kapat>Ürünlere bak</a></li>`;
+    $('#sepet-alt').hidden = true; return;
+  }
+  $('#sepet-alt').hidden = false;
+  liste.innerHTML = Object.entries(sepet).map(([id, adet]) => { const u = BUL[id]; return `
+    <li class="kalem">
+      <img src="img/${id}-1.webp" width="84" height="84" alt="">
+      <div><div class="k-ad">${esc(u.ad)}</div><div class="k-tur">${esc(u.tur)}</div>
+        <div class="adet" role="group" aria-label="${esc(u.ad)} adedi">
+          <button type="button" data-azalt="${id}" aria-label="Bir azalt">−</button><output aria-live="polite">${adet}</output><button type="button" data-arttir="${id}" aria-label="Bir artır">+</button>
+        </div></div>
+      <div class="sag"><span class="fiyat">${TL(u.fiyat * adet)}</span><button class="dug-yalin" type="button" data-sil="${id}">Kaldır</button></div>
+    </li>`; }).join('');
+  $('#sepet-ara').textContent = TL(tutar());
+  $('#sepet-toplam').textContent = TL(tutar());
+}
+function ozetCiz() {
+  $('#ozet-liste').innerHTML = Object.entries(sepet).map(([id, a]) => `<li><span>${a} × ${esc(BUL[id].ad)} ${esc(BUL[id].tur.toLocaleLowerCase('tr'))}</span><span>${TL(BUL[id].fiyat * a)}</span></li>`).join('') || '<li>Sepetiniz boş.</li>';
+  $('#ozet-ara').textContent = TL(tutar()); $('#ozet-toplam').textContent = TL(tutar());
+  $('#ode-dug').disabled = adetToplam() === 0;
+}
+function ciz() { sepetCiz(); ozetCiz(); }
+
+function urunCiz(u) {
+  const resim = [1, 2, 3].map(i => `img/${u.id}-${i}.webp`);
+  const alt = [`${u.ad} ${u.tur.toLocaleLowerCase('tr')}, önden`, `${u.ad}, arkadan`, `${u.ad}, kutudan çıkan parçalar`];
+  const satir = (a, b) => `<tr><th scope="row">${esc(a)}</th><td>${esc(b)}</td></tr>`;
+  $('#g-urun').innerHTML = `<div class="kap">
+    <a class="geri" href="#urunler">Tüm ürünler</a>
+    <div class="urun">
+      <div class="galeri">
+        <div class="ana"><img id="ana-resim" src="${resim[0]}" width="1400" height="1400" alt="${esc(alt[0])}"></div>
+        <div class="kucukler" role="group" aria-label="Görseller">
+          ${resim.map((r, i) => `<button type="button" data-resim="${i}" aria-pressed="${i === 0}" aria-label="${esc(alt[i])}"><img src="${r}" width="300" height="300" alt=""></button>`).join('')}
+        </div>
+      </div>
+      <div class="urun-bilgi">
+        <div><h1 class="ad stencil">${esc(u.ad)}</h1><p class="tur">${esc(u.tur)}</p></div>
+        <p class="fiyat">${TL(u.fiyat)}</p>
+        <div class="satin">
+          <div class="adet" role="group" aria-label="Adet"><button type="button" id="u-azalt" aria-label="Bir azalt">−</button><output id="u-adet" aria-live="polite">1</output><button type="button" id="u-arttir" aria-label="Bir artır">+</button></div>
+          <button class="dug dug-ana" type="button" id="u-ekle">Sepete ekle</button>
+        </div>
+        <p class="guven">Ücretsiz kargo. 5 iş günü içinde kargoda. 14 gün içinde iade.</p>
+        <div class="aciklama">${u.aciklama.map(p => `<p>${esc(p)}</p>`).join('')}</div>
+        <table class="tablo"><caption>Ölçüler</caption><tbody>${u.olcu.map(o => satir(o[0], o[1])).join('')}</tbody></table>
+        <table class="tablo"><caption>Kutuda</caption><tbody>
+          ${satir('Parça', u.parca)}${satir('Kutu ölçüsü', u.kutu)}${satir('Ağırlık', u.kg)}${satir('Kurulum süresi', u.kurulum)}${satir('Gereken alet', u.alet)}${satir('Malzeme', '18 mm huş kontrplak, mat vernik')}
+        </tbody></table>
+      </div>
+    </div></div>`;
+  let adet = 1;
+  const yaz = () => { $('#u-adet').textContent = adet; };
+  $('#u-azalt').onclick = () => { adet = Math.max(1, adet - 1); yaz(); };
+  $('#u-arttir').onclick = () => { adet = Math.min(20, adet + 1); yaz(); };
+  $('#u-ekle').onclick = () => sepeteEkle(u.id, adet);
+  document.querySelectorAll('[data-resim]').forEach(b => b.onclick = () => {
+    const i = +b.dataset.resim; $('#ana-resim').src = resim[i]; $('#ana-resim').alt = alt[i];
+    document.querySelectorAll('[data-resim]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  });
+  document.title = `${u.ad} ${u.tur.toLocaleLowerCase('tr')} · AYYO`;
+}
+
+/* ---------- bildirim */
+let bildirimZaman;
+function bildir(metin) {
+  $('#bildirim-metin').textContent = metin; $('#bildirim').hidden = false;
+  clearTimeout(bildirimZaman); bildirimZaman = setTimeout(() => { $('#bildirim').hidden = true; }, 4000);
+}
+
+/* ---------- sepet çekmecesi */
+const dlg = $('#sepet');
+function sepetAc() { $('#bildirim').hidden = true; sepetCiz(); if (!dlg.open) dlg.showModal(); }
+$('#sepet-ac').onclick = sepetAc;
+$('#bildirim-sepet').onclick = sepetAc;
+$('#sepet-kapat').onclick = () => dlg.close();
+dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+$('#odemeye-gec').addEventListener('click', () => dlg.close());
+
+document.addEventListener('click', e => {
+  const t = e.target.closest('[data-ekle],[data-arttir],[data-azalt],[data-sil],[data-kapat]');
+  if (!t) return;
+  if (t.dataset.ekle) sepeteEkle(t.dataset.ekle, 1);
+  if (t.dataset.arttir) adetAyarla(t.dataset.arttir, sepet[t.dataset.arttir] + 1);
+  if (t.dataset.azalt) adetAyarla(t.dataset.azalt, sepet[t.dataset.azalt] - 1);
+  if (t.dataset.sil) adetAyarla(t.dataset.sil, 0);
+  if ('kapat' in t.dataset) dlg.close();
+});
+
+/* ---------- yönlendirme (#ad) */
+const GORUNUMLER = ['g-ana', 'g-urun', 'g-odeme', 'g-metin', 'g-sonuc'];
+function goster(id) { GORUNUMLER.forEach(g => { document.getElementById(g).hidden = g !== id; }); }
+function yonlendir() {
+  const h = decodeURIComponent(location.hash.slice(1));
+  document.title = 'AYYO Mobilya';
+  if (h.startsWith('urun-') && BUL[h.slice(5)]) { urunCiz(BUL[h.slice(5)]); goster('g-urun'); window.scrollTo(0, 0); return; }
+  if (h === 'odeme') { ozetCiz(); goster('g-odeme'); window.scrollTo(0, 0); return; }
+  if (METINLER[h]) { $('#metin-icerik').innerHTML = METINLER[h]; goster('g-metin'); window.scrollTo(0, 0); return; }
+  if (h === 'siparis-tamam' || h === 'odeme-hata') { sonucCiz(h); goster('g-sonuc'); window.scrollTo(0, 0); return; }
+  goster('g-ana');
+  const hedef = h && document.getElementById(h);
+  if (hedef) hedef.scrollIntoView(); else window.scrollTo(0, 0);
+}
+window.addEventListener('hashchange', yonlendir);
+
+function sonucCiz(h) {
+  let bekleyen = null;
+  try { bekleyen = JSON.parse(localStorage.getItem('ayyo-bekleyen')); } catch (e) {}
+  if (h === 'siparis-tamam') {
+    sepet = {}; kaydet(); ciz();
+    try { localStorage.removeItem('ayyo-bekleyen'); } catch (e) {}
+    $('#sonuc-icerik').innerHTML = `<h1>Siparişiniz alındı.</h1>
+      <p>${bekleyen ? `Sipariş numaranız <strong>${esc(bekleyen.no)}</strong>. ` : ''}Onay e-postası birkaç dakika içinde gelir. Kutunuz 5 iş günü içinde kargoya verilir.</p>
+      <a class="dug" href="#">Ana sayfaya dön</a>`;
+  } else {
+    $('#sonuc-icerik').innerHTML = `<h1>Ödeme tamamlanmadı.</h1>
+      <p>Kartınızdan para çekilmedi. Kart bilgilerini kontrol edip yeniden deneyebilir ya da başka bir kart kullanabilirsiniz. Sepetiniz duruyor.</p>
+      <a class="dug dug-ana" href="#odeme">Ödemeyi yeniden dene</a>`;
+  }
+}
+
+/* ---------- ödeme */
+function telNormal(t) {
+  const d = t.replace(/\\D/g, '');
+  if (/^05\\d{9}$/.test(d)) return '+9' + d;
+  if (/^5\\d{9}$/.test(d)) return '+90' + d;
+  if (/^905\\d{9}$/.test(d)) return '+' + d;
+  return null;
+}
+$('#odeme-form').addEventListener('submit', async e => {
+  e.preventDefault();
+  const f = e.target, hata = $('#form-hata');
+  f.querySelectorAll('.alan').forEach(a => a.removeAttribute('data-hata'));
+  const eksik = [...f.querySelectorAll('[required]')].filter(i => i.type === 'checkbox' ? !i.checked : !i.value.trim());
+  const tel = telNormal(f.telefon.value);
+  const sorun = [];
+  if (eksik.length) sorun.push('Kırmızı işaretli alanları doldurun.');
+  if (f.eposta.value && !/^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$/.test(f.eposta.value)) { sorun.push('E-posta adresini kontrol edin.'); eksik.push(f.eposta); }
+  if (f.telefon.value && !tel) { sorun.push('Cep telefonunu 05xx xxx xx xx biçiminde yazın.'); eksik.push(f.telefon); }
+  if (f.tckn.value && !/^\\d{11}$/.test(f.tckn.value)) { sorun.push('TC kimlik no 11 haneli olmalı.'); eksik.push(f.tckn); }
+  if (!f.onay.checked) sorun.push('Devam etmek için sözleşmeleri onaylayın.');
+  eksik.forEach(i => i.closest('.alan')?.setAttribute('data-hata', ''));
+  if (sorun.length) { hata.textContent = sorun.join(' '); hata.hidden = false; (eksik[0] || f.onay).focus(); return; }
+  hata.hidden = true;
+  const dug = $('#ode-dug'); dug.disabled = true; dug.textContent = 'Ödeme sayfası açılıyor';
+  const istek = {
+    sepet: Object.entries(sepet).map(([id, adet]) => ({ id, adet })),
+    alici: { ad: f.ad.value.trim(), soyad: f.soyad.value.trim(), eposta: f.eposta.value.trim(), telefon: tel, tckn: f.tckn.value.trim(),
+             il: f.il.value.trim(), ilce: f.ilce.value.trim(), adres: f.adres.value.trim(), not: f.not.value.trim() }
+  };
+  try {
+    const r = await fetch('/api/odeme-baslat', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(istek) });
+    const j = await r.json();
+    if (!r.ok || !j.odemeSayfasi) throw new Error(j.hata || 'Ödeme başlatılamadı.');
+    try { localStorage.setItem('ayyo-bekleyen', JSON.stringify({ no: j.siparisNo })); } catch (e2) {}
+    location.href = j.odemeSayfasi;
+  } catch (err) {
+    dug.disabled = false; dug.textContent = 'Kartla öde';
+    if (err instanceof TypeError || err instanceof SyntaxError) { $('#onizleme-uyari').hidden = false; }
+    else { hata.textContent = err.message + ' Bir süre sonra yeniden deneyin.'; hata.hidden = false; }
+  }
+});
+
+satirlariCiz(); ciz(); yonlendir();
+</script>
+</body>
+</html>

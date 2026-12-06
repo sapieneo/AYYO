@@ -1,0 +1,10 @@
+{
+  "name": "ayyo-mobilya",
+  "private": true,
+  "type": "module",
+  "description": "AYYO mobilya satış sitesi: statik site + iyzico ödeme fonksiyonları (Netlify)",
+  "dependencies": {
+    "@netlify/blobs": "^11.1.9",
+    "iyzipay": "^2.0.71"
+  }
+}
