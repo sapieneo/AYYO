@@ -32,12 +32,43 @@ URUNLER = [
                    'Sırtlık dikeyden 15 derece geriye yatık, oturak 5 derece eğimli. Yan paneller kolçak yüksekliğinde ve üstlerinde birer taşıma tutamağı var.'],
          olcu=[['Genişlik', '60 cm (dillerle 65 cm)'], ['Derinlik', '62 cm'], ['Yükseklik', '81 cm'], ['Oturma yüksekliği', '40 cm'], ['Kolçak yüksekliği', '64 cm']],
          kutu='68 × 65 × 10 cm', kg='15 kg', parca='4 parça, 8 kayın pim', kurulum='10 dakika', alet='Çekiç'),
+    dict(id='katlanir-sandalye', ad='KATLANIR', tur='Sandalye', fiyat=5900,
+         kisa='Tek panelden açılan sandalye. Kapatınca 18 mm kalınlığında.',
+         aciklama=['Dış çerçeve ön ayakları ve sırtlığı, iç çerçeve arka ayakları oluşturur. İki çerçeve ve oturak dört çelik pimle birbirine bağlıdır. Oturağı indirdiğinizde iç çerçevenin iki dili oturaktaki yuvalara girer ve sandalye açık konumda kilitlenir.',
+                   'Katlamak için oturağın ön kenarını kaldırın ve çerçeveleri kapatın. Sandalye 44 × 94 cm’lik tek bir panele döner; üstteki tutamaktan taşınır, duvara asılabilir.',
+                   'Oturağın üst yüzü begonvil renginde HPL kaplıdır.'],
+         olcu=[['Genişlik', '44 cm'], ['Derinlik', '56 cm'], ['Yükseklik', '79 cm'], ['Oturma yüksekliği', '45–47 cm'], ['Katlı', '44 × 94 × 1,8 cm']],
+         kutu='97 × 47 × 4 cm', kg='3,7 kg', parca='3 parça, 4 pim (kurulu gelir)', kurulum='Açmak 5 saniye', alet='Gerekmez',
+         alt=['Açık KATLANIR sandalye', 'KATLANIR sandalye katlanırken', 'Katlanmış sandalye: tek panel']),
+    dict(id='katlanir-tabure', ad='KATLANIR', tur='Tabure', fiyat=4400,
+         kisa='Açınca 45 cm tabure, kapatınca tek panel.',
+         aciklama=['İki çerçeve çapraz durur. Oturak dış çerçevenin uçlarına pimle bağlıdır; indirdiğinizde iç çerçevenin iki dili oturaktaki yuvalara girer ve tabure kilitlenir.',
+                   'Oturaktaki tutamak katlıyken panelin üst kenarında kalır, tabureyi bir elle taşırsınız.',
+                   'Oturağın üst yüzü begonvil renginde HPL kaplıdır.'],
+         olcu=[['Genişlik', '44 cm'], ['Derinlik', '51 cm'], ['Yükseklik', '46 cm'], ['Oturak', '44 × 30 cm'], ['Oturma yüksekliği', '45 cm'], ['Katlı', '44 × 90 × 1,8 cm']],
+         kutu='93 × 47 × 4 cm', kg='3,3 kg', parca='3 parça, 4 pim (kurulu gelir)', kurulum='Açmak 5 saniye', alet='Gerekmez',
+         alt=['Açık KATLANIR tabure', 'KATLANIR tabure katlanırken', 'Katlanmış tabure: tek panel']),
+    dict(id='katlanir-bar', ad='KATLANIR', tur='Bar taburesi', fiyat=5400,
+         kisa='65 cm oturak ve ayaklık. Kapatınca tek panel.',
+         aciklama=['Taburedeki mekanizmanın aynısı: çapraz iki çerçeve, pimle bağlı oturak ve oturağı kilitleyen iki dil. Öndeki çerçevede 27 cm yükseklikte bir ayaklık var.',
+                   'Oturma yüksekliği 90 cm’lik mutfak tezgâhlarına ve bar masalarına uygun.',
+                   'Oturağın üst yüzü begonvil renginde HPL kaplıdır.'],
+         olcu=[['Genişlik', '44 cm'], ['Derinlik', '56 cm'], ['Yükseklik', '66 cm'], ['Oturak', '44 × 33 cm'], ['Oturma yüksekliği', '65 cm'], ['Ayaklık yüksekliği', '27 cm'], ['Katlı', '44 × 112 × 1,8 cm']],
+         kutu='115 × 47 × 4 cm', kg='3,9 kg', parca='3 parça, 4 pim (kurulu gelir)', kurulum='Açmak 5 saniye', alet='Gerekmez',
+         alt=['Açık KATLANIR bar taburesi', 'KATLANIR bar taburesi katlanırken', 'Katlanmış bar taburesi: tek panel']),
+    dict(id='kanat', ad='KANAT', tur='Koltuk', fiyat=12900,
+         kisa='Kanat biçimli iki yan panel, geçmeli oturak ve sırtlık.',
+         aciklama=['Oturağın ve sırtlığın dilleri yan panellerdeki yuvalardan geçer ve dış yüzle aynı hizada biter. Yan panellerin üst kenarı kolçak olur ve sırta doğru yükselir.',
+                   'Her yan panel, dillerin arasından oturağa ve sırtlığa ikişer konfirmat vidayla bağlanır. Vida başları ahşap tapayla kapanır.',
+                   'Oturak 5 derece, sırtlık dikeyden 13 derece geriye eğimli.'],
+         olcu=[['Genişlik', '54 cm'], ['Derinlik', '61 cm'], ['Yükseklik', '79 cm'], ['Oturma yüksekliği', '43 cm'], ['Kolçak yüksekliği', '60 cm (önde)']],
+         kutu='82 × 64 × 9 cm', kg='12,3 kg', parca='4 parça, 8 vida', kurulum='10 dakika', alet='Alyan anahtarı (kutuda)'),
 ]
 
 if __name__ == '__main__':
-    json.dump(URUNLER, open('urunler.json', 'w'), ensure_ascii=False, indent=1)
+    json.dump(URUNLER, open('/home/claude/site/urunler.json', 'w'), ensure_ascii=False, indent=1)
     fiyat = {u['id']: dict(ad=f"{u['ad']} {u['tur'].lower()}", fiyat=u['fiyat'], kategori=u['tur']) for u in URUNLER}
-    open('../netlify/functions/fiyat.mjs', 'w').write(
+    open('/home/claude/site/fiyat.mjs', 'w').write(
         '// Sunucu tarafı fiyat listesi. Fiyat değiştirince urunler.py ile birlikte güncelleyin.\n'
         'export const URUNLER = ' + json.dumps(fiyat, ensure_ascii=False, indent=1) + ';\n')
     print('ok')
