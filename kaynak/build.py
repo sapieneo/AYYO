@@ -2,8 +2,8 @@ import json, shutil, os, html
 from urunler import URUNLER
 from metinler import METINLER
 
-ROOT = '/home/claude/site'
-PUB = f'{ROOT}/proje/public'
+ROOT = __import__('os').path.dirname(__import__('os').path.abspath(__file__))
+PUB = f'{ROOT}/../public'
 os.makedirs(PUB, exist_ok=True)
 for d in ('img', 'fonts'):
     shutil.copytree(f'{ROOT}/{d}', f'{PUB}/{d}', dirs_exist_ok=True)
@@ -11,7 +11,7 @@ for d in ('img', 'fonts'):
 pos = json.load(open(f'{ROOT}/hero_pos.json'))
 isimler = '\n        '.join(
     f'<a class="isim stencil" href="#urun-{u["id"]}" style="left:{pos[u["id"]][0]}%;top:{pos[u["id"]][1] + 2}%">{html.escape(u["ad"])}<span>{html.escape(u["tur"])}</span></a>'
-    for u in URUNLER if u['id'] in pos)
+    for u in URUNLER)
 
 t = open(f'{ROOT}/index.tpl.html', encoding='utf-8').read()
 s_start = t.index('<script>')
