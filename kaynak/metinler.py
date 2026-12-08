@@ -16,7 +16,7 @@ METINLER = {
 <h2>4. Teslimat</h2>
 <p>Ürün, ödemenin onaylanmasından sonra en geç 5 iş günü içinde kargoya verilir ve Alıcının bildirdiği adrese teslim edilir. Teslim süresi yasal 30 günlük süreyi aşamaz. Teslimat sırasında hasarlı görülen paket için kargo görevlisine tutanak tutturulmalıdır.</p>
 <h2>5. Cayma hakkı</h2>
-<p>Alıcı, ürünü teslim aldığı tarihten itibaren 14 gün içinde herhangi bir gerekçe göstermeden ve cezai şart ödemeden sözleşmeden cayabilir. Cayma bildirimi [merhaba@alanadi.com] adresine yazılı olarak yapılır. Ürün, bildirimden itibaren 10 gün içinde, kurulmamış ya da sökülmüş halde, tüm parçalarıyla ve mümkünse orijinal kutusunda iade edilir. Satıcı, iade ürünün kendisine ulaşmasından itibaren 14 gün içinde ödemeyi Alıcının kullandığı karta iade eder.</p>
+<p>Alıcı, ürünü teslim aldığı tarihten itibaren 14 gün içinde herhangi bir gerekçe göstermeden ve cezai şart ödemeden sözleşmeden cayabilir. Cayma bildirimi [merhaba@alanadi.com] adresine yazılı olarak yapılır. Ürün, bildirimden itibaren 10 gün içinde, katlanmış halde ve mümkünse orijinal kutusunda iade edilir. Satıcı, iade ürünün kendisine ulaşmasından itibaren 14 gün içinde ödemeyi Alıcının kullandığı karta iade eder.</p>
 <h2>6. Garanti ve ayıplı mal</h2>
 <p>Ürünler üretim hatalarına karşı 2 yıl garantilidir. Ayıplı ürün durumunda Alıcı, 6502 sayılı Kanun'un 11. maddesindeki seçimlik haklarını kullanabilir. Kullanım hatası, dış mekânda kullanım, neme veya darbeye bağlı hasarlar garanti kapsamında değildir.</p>
 <h2>7. Uyuşmazlık</h2>
@@ -28,9 +28,9 @@ METINLER = {
 <p class="tarih">Son güncelleme: [gg.aa.2026]</p>
 <h2>Satıcı bilgileri</h2>{SATICI}
 <h2>Ürünün temel nitelikleri</h2>
-<p>Ürünlerin ölçüleri, malzemesi, parça sayısı ve kutu bilgileri ilgili ürün sayfasında yer alır. Tüm ürünler 18 mm huş kontrplaktan üretilir ve kurulmamış olarak, düz kutuda gönderilir.</p>
+<p>Ürünün ölçüleri ve malzemesi ürün sayfasında yer alır. AYYO Katlanır Sandalye 24 mm huş kontrplaktan üretilir; kurulu ve katlanmış olarak, düz kutuda gönderilir.</p>
 <h2>Fiyat ve ödeme</h2>
-<p>Ürün sayfalarında ve sipariş özetinde gösterilen fiyatlara KDV dahildir. Türkiye içi kargo ücretsizdir. Ödeme, iyzico güvenli ödeme sayfasında kredi kartı veya banka kartıyla yapılır; taksit seçenekleri ödeme sayfasında gösterilir.</p>
+<p>Ürün sayfasında ve sipariş özetinde gösterilen fiyatlara KDV dahildir. Türkiye içi kargo ücretsizdir. Ödeme, iyzico güvenli ödeme sayfasında kredi kartı veya banka kartıyla yapılır; taksit seçenekleri ödeme sayfasında gösterilir.</p>
 <h2>Teslimat</h2>
 <p>Sipariş, ödeme onayından sonra en geç 5 iş günü içinde kargoya verilir. Kargo takip numarası e-posta ile bildirilir.</p>
 <h2>Cayma hakkı</h2>
@@ -43,7 +43,7 @@ METINLER = {
 <h2>14 gün içinde iade</h2>
 <p>Ürünü teslim aldığınız günden itibaren 14 gün içinde, sebep belirtmeden iade edebilirsiniz. Bunun için [merhaba@alanadi.com] adresine sipariş numaranızla birlikte yazmanız yeterli.</p>
 <h2>Ürünü nasıl gönderirim?</h2>
-<p>Ürünü söküp tüm parçalarıyla, mümkünse geldiği kutuya koyun. Size bir kargo iade kodu göndeririz; iade kargosu ücretsizdir.</p>
+<p>Sandalyeyi katlayıp mümkünse geldiği kutuya koyun. Size bir kargo iade kodu göndeririz; iade kargosu ücretsizdir.</p>
 <h2>Paranız ne zaman iade edilir?</h2>
 <p>Ürün atölyemize ulaştıktan sonra en geç 14 gün içinde, ödemeyi yaptığınız karta iade edilir. Paranın hesabınıza geçme süresi bankanıza bağlıdır.</p>
 <h2>Hasarlı veya eksik parça</h2>
@@ -64,7 +64,7 @@ METINLER = {
 
 'gizlilik': """<h1>Gizlilik ve çerezler</h1>
 <p class="tarih">Son güncelleme: [gg.aa.2026]</p>
-<p>Bu site reklam veya takip çerezi kullanmaz. Sepetinizdeki ürünler yalnızca tarayıcınızda, siz siparişi tamamlayana kadar saklanır.</p>
+<p>Bu site reklam veya takip çerezi kullanmaz. Ödeme sonucunu gösterebilmek için sipariş numaranız yalnızca tarayıcınızda, kısa bir süre saklanır.</p>
 <p>Ödeme sırasında iyzico'nun ödeme sayfası, güvenlik ve dolandırıcılık önleme amacıyla kendi zorunlu çerezlerini kullanabilir.</p>
 <p>Yazı tipleri ve görseller kendi sunucumuzdan yüklenir; ziyaretiniz üçüncü taraf sunuculara bildirilmez.</p>""",
 }

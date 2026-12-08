@@ -1,19 +1,19 @@
-# AYYO mobilya sitesi
+# AYYO Katlanır Sandalye sitesi
 
-Statik site (`public/`) ve kartla ödeme için iki Netlify fonksiyonu (`netlify/functions/`).
+Tek ürünlü statik site (`public/`): AYYO Katlanır Sandalye. Kartla ödeme için iki Netlify fonksiyonu (`netlify/functions/`).
 Ödemeyi iyzico Checkout Form alır. Kart bilgisi sitemize hiç gelmez.
 
 ## Klasörler
 
 | Yol | Ne işe yarar |
 |---|---|
-| `public/index.html` | Site: ana sayfa, ürün sayfaları, sepet, ödeme formu, sözleşmeler |
-| `public/img/` | Ürün görselleri (her ürün için 1: önden, 2: arkadan, 3: kutudaki parçalar) |
+| `public/index.html` | Site: ürün tanıtımı, sipariş ve ödeme formu, sözleşmeler (kaynak/build.py üretir) |
+| `public/img/` | Ürün görselleri (Runware ile üretilmiş fotogerçekçi çekimler, WebP, birkaç boyutta) |
 | `public/fonts/` | Yazı tipleri (OFL lisanslı, kendi sunucumuzdan yüklenir) |
 | `netlify/functions/fiyat.mjs` | **Sunucudaki fiyat listesi.** Ödeme tutarı buradan hesaplanır |
 | `netlify/functions/odeme-baslat.mjs` | Sepeti doğrular, iyzico ödeme sayfasını açar, siparişi kaydeder |
 | `netlify/functions/odeme-sonuc.mjs` | iyzico dönüşünü doğrular, siparişi "ödendi" yapar, bildirim yollar |
-| `kaynak/` | Siteyi üreten Python dosyaları (ürün verisi, metinler, şablon) |
+| `kaynak/` | Siteyi üreten dosyalar: `index.tpl.html` (şablon), `metinler.py` (sözleşmeler), `cizim.svg` (ölçü çizimi), `build.py`. Değişiklikten sonra `python3 kaynak/build.py` |
 
 ## Yayına alma (Netlify)
 
@@ -49,8 +49,8 @@ Statik site (`public/`) ve kartla ödeme için iki Netlify fonksiyonu (`netlify/
 ## Fiyat değiştirmek
 
 Fiyat iki yerde durur ve **ikisi aynı olmalı**:
-`public/index.html` içindeki `URUNLER` listesi (sitede görünen) ve `netlify/functions/fiyat.mjs` (tahsil edilen).
-En kolayı `kaynak/urunler.py` içinde değiştirip `python3 urunler.py && python3 build.py` çalıştırmak.
+`kaynak/build.py` içindeki `FIYAT` (sitede görünen) ve `netlify/functions/fiyat.mjs` (tahsil edilen).
+İkisini de değiştirip `python3 kaynak/build.py` çalıştırın.
 
 ## Marka adını değiştirmek
 

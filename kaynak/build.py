@@ -1,30 +1,16 @@
-import json, shutil, os, html
-from urunler import URUNLER
+# AYYO tek ürün sitesi: şablon + yasal metinler + ölçü çizimi -> public/index.html
+import json, sys, pathlib
+KOK = pathlib.Path(__file__).resolve().parent
+sys.path.insert(0, str(KOK))
 from metinler import METINLER
-
-ROOT = '/home/claude/site'
-PUB = f'{ROOT}/proje/public'
-os.makedirs(PUB, exist_ok=True)
-for d in ('img', 'fonts'):
-    shutil.copytree(f'{ROOT}/{d}', f'{PUB}/{d}', dirs_exist_ok=True)
-
-pos = json.load(open(f'{ROOT}/hero_pos.json'))
-isimler = '\n        '.join(
-    f'<a class="isim stencil" href="#urun-{u["id"]}" style="left:{pos[u["id"]][0]}%;top:{pos[u["id"]][1] + 2}%">{html.escape(u["ad"])}<span>{html.escape(u["tur"])}</span></a>'
-    for u in URUNLER if u['id'] in pos)
-
-t = open(f'{ROOT}/index.tpl.html', encoding='utf-8').read()
-s_start = t.index('<script>')
-t = t[:s_start] + t[s_start:].replace('\\\\', '\\')       # JS regex kacislari
-t = (t.replace('{{SAHNE_ISIMLER}}', isimler)
-      .replace('{{KESIM_SVG}}', open(f'{ROOT}/kesim.svg.txt').read())
-      .replace('{{URUNLER_JSON}}', json.dumps(URUNLER, ensure_ascii=False))
-      .replace('{{METINLER_JSON}}', json.dumps(METINLER, ensure_ascii=False)))
-assert '{{' not in t
-open(f'{PUB}/index.html', 'w', encoding='utf-8').write(t)
-
-open(f'{PUB}/favicon.svg', 'w').write(
-    '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="8" fill="#1D2A44"/>'
-    '<path d="M25 11h14l12 42H41l-2.4-9H25.4L23 53H13zm3 25h8l-4-16z" fill="#F1F2EE" fill-rule="evenodd"/>'
-    '<rect x="12" y="28" width="40" height="3.5" fill="#1D2A44"/></svg>')
-print('ok', len(t) // 1024, 'KB')
+URUN_ID, FIYAT = 'katlanir-sandalye', 5900
+s = (KOK / 'index.tpl.html').read_text(encoding='utf-8')
+s = (s.replace('{{METINLER}}', json.dumps(METINLER, ensure_ascii=False))
+      .replace('{{CIZIM}}', (KOK / 'cizim.svg').read_text(encoding='utf-8'))
+      .replace('{{URUN_ID}}', URUN_ID)
+      .replace('{{FIYAT_SAYI}}', str(FIYAT))
+      .replace('{{FIYAT}}', f'{FIYAT:,}'.replace(',', '.')))
+assert '{{' not in s
+hedef = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else KOK.parent / 'public' / 'index.html'
+hedef.write_text(s, encoding='utf-8')
+print('yazıldı', hedef, len(s))

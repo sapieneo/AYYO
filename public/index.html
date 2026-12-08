@@ -1,12 +1,19 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="tr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AYYO Mobilya</title>
-<meta name="description" content="Birbirine geçen huş kontrplak mobilyalar. Bodrum'da CNC ile kesilir, düz kutuda gönderilir.">
+<title>AYYO Katlanır Sandalye | 24 mm huş kontrplak, Bodrum</title>
+<meta name="description" content="Açınca sandalye, katlayınca 2,4 cm kalınlığında tek bir plaka. 24 mm huş kontrplaktan, Bodrum'daki atölyemizde CNC ile kesilir. Türkiye içi kargo ücretsiz.">
+<meta property="og:type" content="product">
+<meta property="og:title" content="AYYO Katlanır Sandalye">
+<meta property="og:description" content="Açınca sandalye, katlayınca 2,4 cm. 24 mm huş kontrplak, Bodrum'da kesildi.">
+<meta property="og:image" content="https://ayyodsn.netlify.app/img/kat-og.jpg">
+<meta name="theme-color" content="#F1F2EE">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/schibsted-grotesk-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/big-shoulders-stencil-display-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="img/kat-hero-1400.webp" imagesrcset="img/kat-hero-800.webp 800w, img/kat-hero-1400.webp 1400w, img/kat-hero-2400.webp 2400w" imagesizes="100vw">
 <style>
 @font-face{font-family:"Ayyo Stencil";font-weight:800;font-display:swap;src:url(fonts/big-shoulders-stencil-display-latin-800-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 @font-face{font-family:"Ayyo Stencil";font-weight:800;font-display:swap;src:url(fonts/big-shoulders-stencil-display-latin-ext-800-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
@@ -18,641 +25,578 @@
 @font-face{font-family:"Schibsted Grotesk";font-weight:600;font-display:swap;src:url(fonts/schibsted-grotesk-latin-ext-600-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
 
 :root{
-  /* Bodrum: kireç badanalı duvar, lacivert kapı, begonvil; malzeme: huş kontrplak.
-     Düzen: sola yaslı tek kolon akış; ürünler katalog satırları, şablon tipinde etiketler. */
+  /* Bodrum: kireç badanalı duvar, lacivert kapı, begonvil. Malzeme: huş kontrplak.
+     Tek ürün: büyük fotoğraf, sakin tipografi; tek gösterişli an "Açık / Katlı" bölümündeki stencil rakamlar. */
   --kirec:#F1F2EE;
-  --panel:#E9EAE5;
+  --panel:#E7E8E3;
+  --murekkep:#1A2233;
+  --soluk:#566074;
   --lacivert:#1D2A44;
-  --soluk:#55607A;
+  --lacivert-2:#25365A;
   --begonvil:#A8285B;
   --begonvil-koyu:#8A1F4A;
   --hus:#D5BF98;
-  --cizgi:#CFD3CC;
+  --cizgi:#D3D6CF;
   --f-stencil:"Ayyo Stencil","Arial Narrow","Roboto Condensed",sans-serif;
   --f-govde:"Schibsted Grotesk","Segoe UI",Helvetica,Arial,sans-serif;
-  --olcek-0:0.875rem; --olcek-1:1rem; --olcek-2:1.25rem; --olcek-3:1.75rem; --olcek-4:2.5rem; --olcek-5:3.5rem;
-  --kenar:clamp(16px,4vw,56px);
-  --genislik:1360px;
+  --kenar:clamp(18px,4.5vw,64px);
+  --genislik:1400px;
+  --bosluk:clamp(88px,12vw,176px);
   color-scheme:light;
 }
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--kirec);color:var(--lacivert);font-family:var(--f-govde);font-size:var(--olcek-1);line-height:1.55;font-feature-settings:"kern"}
-img{max-width:100%;height:auto;display:block}
-a{color:inherit;text-underline-offset:.18em;text-decoration-thickness:1px}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--kirec);color:var(--murekkep);font-family:var(--f-govde);font-size:1.0625rem;line-height:1.6;font-feature-settings:"kern"}
+img,svg{max-width:100%;height:auto;display:block}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}
 a:hover{text-decoration-thickness:2px}
 :focus-visible{outline:2px solid var(--begonvil);outline-offset:3px}
-h1,h2,h3{margin:0;font-weight:600;line-height:1.12;text-wrap:balance;letter-spacing:-.01em}
+h1,h2,h3{margin:0;font-weight:600;line-height:1.1;text-wrap:balance;letter-spacing:-.02em}
 p{margin:0}
-.kap{max-width:var(--genislik);margin:0 auto;padding:0 var(--kenar)}
-.stencil{font-family:var(--f-stencil);font-weight:800;letter-spacing:.01em;line-height:.9}
-.fiyat{font-weight:600}
 [hidden]{display:none!important}
 .gizli{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.atla{position:absolute;left:12px;top:-60px;z-index:50;background:var(--murekkep);color:var(--kirec);padding:10px 14px;border-radius:3px}
+.atla:focus{top:12px}
+.kap{max-width:var(--genislik);margin:0 auto;padding:0 var(--kenar)}
+.stencil{font-family:var(--f-stencil);font-weight:800;line-height:.86;letter-spacing:.005em}
+.h2{font-size:clamp(1.9rem,3.6vw,3rem)}
+.giris{font-size:clamp(1.125rem,1.5vw,1.3rem);line-height:1.55;color:var(--soluk);max-width:34em}
+.alt-yazi{font-size:.9375rem;color:var(--soluk)}
 
-/* ---- düğmeler */
-.dug{display:inline-flex;align-items:center;justify-content:center;gap:.5em;min-height:46px;padding:0 1.25rem;border:1.5px solid var(--lacivert);background:transparent;color:var(--lacivert);font:inherit;font-weight:600;border-radius:3px;cursor:pointer;text-decoration:none;white-space:nowrap}
-.dug:hover{background:var(--lacivert);color:var(--kirec)}
+/* düğmeler */
+.dug{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 1.5rem;border:1.5px solid currentColor;background:transparent;color:inherit;font:inherit;font-weight:600;border-radius:3px;cursor:pointer;text-decoration:none;white-space:nowrap;transition:background-color .2s,color .2s,border-color .2s}
 .dug-ana{background:var(--begonvil);border-color:var(--begonvil);color:#fff}
-.dug-ana:hover{background:var(--begonvil-koyu);border-color:var(--begonvil-koyu);color:#fff}
-.dug[disabled]{opacity:.5;cursor:not-allowed}
-.dug-yalin{border:0;background:none;padding:0;min-height:0;color:inherit;font:inherit;cursor:pointer;text-decoration:underline;text-underline-offset:.18em}
+.dug-ana:hover{background:var(--begonvil-koyu);border-color:var(--begonvil-koyu)}
+.dug[disabled]{opacity:.55;cursor:progress}
 
-/* ---- üst bar */
-.ust{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--kirec) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--cizgi)}
-.ust .kap{display:flex;align-items:center;gap:2rem;min-height:64px}
-.logo{font-size:2rem;text-decoration:none;display:inline-flex;align-items:baseline;gap:.35rem}
-.logo small{font-family:var(--f-govde);font-size:.75rem;font-weight:500;color:var(--soluk);letter-spacing:0}
-.menu{display:flex;gap:1.5rem;margin-left:auto}
-.menu a{text-decoration:none;font-weight:500}
-.menu a:hover{text-decoration:underline}
-.sepet-dug{display:inline-flex;align-items:center;gap:.5rem;font:inherit;font-weight:600;background:none;border:0;color:inherit;cursor:pointer;padding:.5rem 0}
-.sepet-say{display:inline-grid;place-items:center;min-width:1.6rem;height:1.6rem;padding:0 .35rem;border-radius:999px;background:var(--lacivert);color:var(--kirec);font-size:.8rem}
-.sepet-say.dolu{background:var(--begonvil)}
+/* üst şerit */
+.ust{position:fixed;inset:0 0 auto 0;z-index:20;transition:background-color .3s,box-shadow .3s}
+.ust .kap{display:flex;align-items:center;gap:clamp(16px,3vw,40px);height:68px}
+.ust .marka{font-family:var(--f-stencil);font-weight:800;font-size:2rem;line-height:1;text-decoration:none;letter-spacing:.02em}
+.ust nav{display:flex;gap:clamp(14px,2.2vw,32px);margin-left:auto;font-size:.9375rem;font-weight:500}
+.ust nav a{text-decoration:none}
+.ust nav a:hover{text-decoration:underline}
+.ust .dug{min-height:42px;padding:0 1.1rem;font-size:.9375rem}
+.ust[data-dolu]{background:rgba(241,242,238,.94);box-shadow:0 1px 0 var(--cizgi);-webkit-backdrop-filter:saturate(1.2) blur(8px);backdrop-filter:saturate(1.2) blur(8px)}
+@media (max-width:820px){.ust nav{display:none}.ust .dug{margin-left:auto}}
 
-/* ---- giriş */
-.giris{padding:clamp(40px,7vw,96px) 0 0}
-.giris h1{font-size:clamp(2.25rem,5.2vw,4.25rem);max-width:16ch}
-.giris .alt{margin-top:1.25rem;max-width:56ch;font-size:var(--olcek-2);color:var(--soluk);line-height:1.5}
-.giris .eylem{margin-top:2rem;display:flex;gap:.75rem;flex-wrap:wrap}
-.sahne{position:relative;margin-top:clamp(28px,4vw,48px);background:var(--panel)}
-.sahne img{width:100%}
-.sahne a.isim{position:absolute;transform:translate(-50%,0);font-size:clamp(1.1rem,2.3vw,2.1rem);text-decoration:none;white-space:nowrap;padding:.15em .3em}
-.sahne a.isim:hover{color:var(--begonvil)}
-.sahne a.isim span{display:block;font-family:var(--f-govde);font-weight:500;font-size:.8rem;letter-spacing:0;color:var(--soluk);text-align:center;margin-top:.2rem}
+/* açılış */
+.acilis{position:relative;min-height:100svh;display:grid;align-items:end;overflow:hidden;background:#b9b1a6}
+.acilis picture,.acilis img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 60%}
+.acilis::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(241,242,238,.55) 0%,rgba(241,242,238,.22) 38%,rgba(241,242,238,0) 60%);pointer-events:none}
+.acilis .kap{position:relative;z-index:1;width:100%;padding-bottom:clamp(40px,8vh,96px);padding-top:120px}
+.acilis h1{font-family:var(--f-stencil);font-weight:800;font-size:clamp(4.2rem,11.5vw,10.5rem);line-height:.84;letter-spacing:0;text-transform:none}
+.acilis h1 span{display:block}
+.acilis .giris{color:var(--murekkep);margin-top:2rem;max-width:25em}
+.satin{display:flex;flex-wrap:wrap;align-items:center;gap:14px 26px;margin-top:2rem}
+.satin .fiyat{font-size:1.5rem;font-weight:600;letter-spacing:-.01em}
+.satin .not{font-size:.9375rem;color:var(--murekkep);opacity:.8}
+@media (max-width:700px){
+  .acilis{min-height:auto;display:block;background:var(--kirec)}
+  .acilis picture{position:relative;display:block;aspect-ratio:4/5}
+  .acilis picture img{position:absolute;object-position:74% 50%}
+  .acilis::after{display:none}
+  .acilis .kap{padding-top:28px;padding-bottom:56px}
+}
 
-/* ---- bölüm başlıkları */
-.bolum{padding:clamp(56px,8vw,112px) 0 0}
-.bolum-bas{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;flex-wrap:wrap;border-bottom:1.5px solid var(--lacivert);padding-bottom:.9rem}
-.bolum-bas h2{font-size:var(--olcek-4)}
-.bolum-bas p{color:var(--soluk);max-width:52ch}
+/* bölüm */
+.bolum{padding:var(--bosluk) 0}
+.bolum + .bolum{padding-top:0}
 
-/* ---- ürün satırları */
-.satirlar{list-style:none;margin:0;padding:0}
-.satir{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,4vw,64px);padding:clamp(24px,3.5vw,40px) 0;border-bottom:1px solid var(--cizgi)}
-.satir .gorsel{background:var(--panel);display:block}
-.satir .gorsel img{aspect-ratio:5/4;object-fit:cover;width:100%}
-.satir .bilgi{display:flex;flex-direction:column;gap:1rem;padding-top:.5rem}
-.satir .ad{font-size:clamp(3rem,7.5vw,6.5rem);text-decoration:none;display:block}
-.satir .ad:hover{color:var(--begonvil)}
-.satir .tur{font-size:var(--olcek-2);font-weight:600}
-.satir .kisa{color:var(--soluk);max-width:46ch}
-.ozet{display:grid;grid-template-columns:repeat(3,max-content);gap:.25rem 2.5rem;margin:0}
-.ozet div{display:flex;flex-direction:column}
-.ozet dt{font-size:var(--olcek-0);color:var(--soluk)}
-.ozet dd{margin:0;font-weight:500}
-.satir .alt-sira{margin-top:auto;display:flex;align-items:center;gap:1rem;flex-wrap:wrap;padding-top:.5rem}
-.satir .fiyat{font-size:var(--olcek-3);margin-right:auto}
+/* açık / katlı */
+.katla{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,6vw,96px);align-items:center}
+.secici{display:inline-flex;margin:2.2rem 0 0;border:1.5px solid var(--murekkep);border-radius:999px;padding:3px}
+.secici button{font:inherit;font-weight:600;font-size:.9375rem;border:0;background:transparent;color:var(--murekkep);padding:.55rem 1.4rem;border-radius:999px;cursor:pointer;min-height:42px}
+.secici button[aria-pressed="true"]{background:var(--murekkep);color:var(--kirec)}
+.rakam{margin-top:2.2rem;display:grid}
+.rakam > div{grid-area:1/1;transition:opacity .45s ease,transform .45s ease}
+.rakam .sayi{font-family:var(--f-stencil);font-weight:800;font-size:clamp(7rem,16vw,15rem);line-height:.8;letter-spacing:-.01em}
+.rakam .sayi small{font-size:.32em;letter-spacing:.02em;margin-left:.12em}
+.rakam .etiket{display:block;margin-top:1.5rem;font-weight:500}
+.rakam .olcu{display:block;color:var(--soluk);font-size:.9375rem;margin-top:.15rem}
+.katla .metin{margin-top:2rem;display:grid}
+.katla .metin p{grid-area:1/1;max-width:30em;color:var(--soluk);transition:opacity .45s ease}
+.sahne{position:relative;aspect-ratio:4/5;background:#dcd7cd;overflow:hidden;border-radius:2px}
+.sahne img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .6s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+[data-durum="acik"] [data-katli],[data-durum="katli"] [data-acik]{opacity:0}
+[data-durum="acik"] .rakam [data-katli]{transform:translateY(12px)}
+[data-durum="katli"] .rakam [data-acik]{transform:translateY(12px)}
+[data-durum="acik"] .sahne [data-katli]{transform:scale(1.03)}
+[data-durum="katli"] .sahne [data-acik]{transform:scale(1.03)}
+[data-durum="acik"] [data-katli],[data-durum="katli"] [data-acik]{visibility:hidden;transition-property:opacity,transform,visibility;transition-delay:0s,0s,.45s}
+@media (prefers-reduced-motion:reduce){.rakam > div,.katla .metin p,.sahne img{transition:none!important;transform:none!important}}
+@media (max-width:820px){.katla{grid-template-columns:1fr;gap:28px}.katla > div:first-child{display:contents}.katla h2{order:1}.secici{order:2;justify-self:start;margin:0}.sahne{order:3}.rakam{order:4;margin:0}.katla .metin{order:5;margin:0}}
 
-/* ---- kurulum */
-.adimlar{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,2vw,28px);counter-reset:adim;margin-top:2rem}
-.adimlar li{counter-increment:adim;display:flex;flex-direction:column;gap:.9rem}
-.adimlar figure{margin:0;background:var(--panel)}
-.adimlar p{max-width:34ch}
-.adimlar p::before{content:counter(adim);font-family:var(--f-stencil);font-weight:800;font-size:2.75rem;display:block;line-height:1;margin-bottom:.35rem;color:var(--begonvil)}
-.not{margin-top:1.5rem;color:var(--soluk);max-width:70ch}
+/* malzeme */
+.malzeme{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);gap:clamp(28px,5vw,80px);align-items:end}
+.malzeme figure{margin:0}
+.malzeme img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:2px}
+.malzeme ul{list-style:none;padding:0;margin:2rem 0 0;border-top:1px solid var(--cizgi)}
+.malzeme li{padding:.85rem 0;border-bottom:1px solid var(--cizgi);font-weight:500}
+.malzeme li span{display:block;font-weight:400;color:var(--soluk);font-size:.9375rem}
+@media (max-width:820px){.malzeme{grid-template-columns:1fr}}
 
-/* ---- atölye */
-.atolye{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(24px,5vw,80px);margin-top:2rem;align-items:start}
-.atolye .metin{display:flex;flex-direction:column;gap:1.1rem;max-width:58ch;font-size:1.0625rem}
-.ozellik{display:grid;grid-template-columns:max-content 1fr;gap:.6rem 1.5rem;margin:.75rem 0 0;padding-top:1.1rem;border-top:1px solid var(--cizgi)}
-.ozellik dt{color:var(--soluk)}
-.ozellik dd{margin:0;font-weight:500}
-.plan{margin:0;background:var(--panel);padding:clamp(16px,2.5vw,32px)}
-.plan .kutu{max-width:320px;margin:0 auto}
-svg.kesim{width:100%;height:auto;display:block}
-svg.kesim .plaka{fill:#F6F6F2;stroke:var(--lacivert);stroke-width:4}
-svg.kesim path{fill:var(--hus);fill-opacity:.55;stroke:var(--lacivert);stroke-width:3;fill-rule:evenodd}
-.plan figcaption{margin-top:1rem;font-size:var(--olcek-0);color:var(--soluk);text-align:center}
+/* açılar */
+.acilar{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(14px,2vw,28px)}
+.acilar figure{margin:0}
+.acilar img{width:100%;object-fit:cover;border-radius:2px}
+.acilar figcaption{margin-top:.75rem;font-size:.9375rem;color:var(--soluk)}
+.acilar .yan{grid-column:1/8}.acilar .yan img{aspect-ratio:3/2}
+.acilar .arka{grid-column:8/13}.acilar .arka img{aspect-ratio:5/6;height:auto}
+.acilar .ikili{grid-column:1/13}.acilar .ikili img{aspect-ratio:2/1;object-position:50% 55%}
+.acilar-bas{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px 40px;margin-bottom:clamp(28px,4vw,56px)}
+@media (max-width:820px){.acilar .yan,.acilar .arka,.acilar .ikili{grid-column:1/13}.acilar .arka img{aspect-ratio:1/1}.acilar .ikili img{aspect-ratio:3/2}}
 
-/* ---- teslimat */
-.uclu{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,48px);margin-top:2rem}
-.uclu h3{font-size:var(--olcek-2);margin-bottom:.5rem}
-.uclu p{color:var(--soluk);max-width:38ch}
+/* adımlar */
+.adimlar{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(28px,5vw,80px);border-top:1px solid var(--cizgi);padding-top:clamp(36px,5vw,64px)}
+.adimlar-dis{max-width:var(--genislik);margin:0 auto;padding:0 var(--kenar)}
+.adimlar ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,44px);counter-reset:adim}
+.adimlar li{counter-increment:adim}
+.adimlar li::before{content:counter(adim);display:block;font-family:var(--f-stencil);font-weight:800;font-size:4.5rem;line-height:.8;color:var(--hus);margin-bottom:1rem}
+.adimlar li strong{display:block;font-weight:600;margin-bottom:.35rem}
+.adimlar li p{color:var(--soluk)}
+@media (max-width:820px){.adimlar{grid-template-columns:1fr}.adimlar ol{grid-template-columns:1fr}}
 
-/* ---- sorular */
-.sorular{margin-top:1rem;max-width:860px}
+/* yaşam */
+.teras{position:relative;min-height:min(92vh,980px);display:grid;align-items:end;overflow:hidden;color:#fff;background:#8f8478}
+.teras img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 50%}
+.teras::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,22,30,0) 45%,rgba(20,22,30,.55) 100%)}
+.teras .kap{position:relative;z-index:1;width:100%;padding-bottom:clamp(36px,7vh,88px)}
+.teras h2{font-size:clamp(2.2rem,5vw,4.4rem);max-width:12em}
+.teras p{margin-top:1rem;max-width:32em;font-size:1.125rem;opacity:.92}
+.ikiz{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(14px,2vw,28px);align-items:start}
+.ikiz figure{margin:0}
+.ikiz img{width:100%;object-fit:cover;border-radius:2px}
+.ikiz .yemek img{aspect-ratio:4/3}
+.ikiz .hol{margin-top:clamp(0px,12vw,180px)}
+.ikiz .hol img{aspect-ratio:4/5;object-position:30% 50%}
+.ikiz figcaption{margin-top:.85rem;max-width:28em}
+.ikiz figcaption strong{display:block;font-weight:600}
+.ikiz figcaption span{color:var(--soluk);font-size:.9375rem}
+@media (max-width:700px){.ikiz{grid-template-columns:1fr}.ikiz .hol{margin-top:0}}
+
+/* ölçüler */
+.olculer{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,6vw,96px);align-items:start}
+.olculer dl{margin:2rem 0 0;display:grid;grid-template-columns:auto 1fr;border-top:1px solid var(--cizgi)}
+.olculer dt,.olculer dd{padding:.8rem 0;border-bottom:1px solid var(--cizgi);margin:0}
+.olculer dt{color:var(--soluk);padding-right:2rem;font-size:.9375rem;padding-top:.9rem}
+.olculer dd{font-weight:500}
+.cizim{color:var(--murekkep);background:var(--panel);padding:clamp(20px,3.5vw,48px);border-radius:2px}
+.cizim svg{width:100%;height:auto}
+.cizim p{margin-top:1rem;font-size:.875rem;color:var(--soluk)}
+@media (max-width:820px){.olculer{grid-template-columns:1fr}}
+
+/* sipariş */
+.siparis{background:var(--lacivert);color:var(--kirec);padding:var(--bosluk) 0}
+.siparis a{color:inherit}
+.siparis-ic{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,6vw,96px);align-items:start}
+.siparis figure{margin:0;position:sticky;top:96px}
+.siparis figure img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:2px}
+.siparis .h2{color:#fff}
+.urun-satir{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 24px;margin-top:1.6rem;padding-bottom:1.4rem;border-bottom:1px solid rgba(241,242,238,.2)}
+.urun-satir .ad{font-size:1.25rem;font-weight:600}
+.urun-satir .birim{font-size:1.25rem}
+.adet-satir{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding:1.2rem 0;border-bottom:1px solid rgba(241,242,238,.2)}
+.adet{display:inline-flex;align-items:center;border:1.5px solid rgba(241,242,238,.55);border-radius:3px}
+.adet button{width:46px;height:46px;border:0;background:transparent;color:inherit;font:inherit;font-size:1.25rem;cursor:pointer}
+.adet button:hover{background:rgba(241,242,238,.1)}
+.adet output{min-width:2.4em;text-align:center;font-weight:600;font-variant-numeric:tabular-nums}
+.toplam{font-size:1.75rem;font-weight:600;font-variant-numeric:tabular-nums}
+.bilgi{margin-top:1rem;font-size:.9375rem;color:rgba(241,242,238,.78)}
+.form{margin-top:2.6rem}
+.form h3{font-size:1.125rem;margin:0 0 1rem}
+.form fieldset{border:0;margin:0 0 1.8rem;padding:0}
+.form legend{font-weight:600;font-size:1.125rem;margin-bottom:1rem;padding:0}
+.alanlar{display:grid;grid-template-columns:1fr 1fr;gap:14px 18px}
+.alan{display:grid;gap:6px}
+.alan.genis{grid-column:1/-1}
+.alan label{font-size:.9375rem}
+.alan label span{color:rgba(241,242,238,.65)}
+.alan input,.alan textarea{font:inherit;color:var(--murekkep);background:var(--kirec);border:1.5px solid transparent;border-radius:3px;padding:.7rem .8rem;min-height:48px;width:100%}
+.alan textarea{min-height:92px;resize:vertical}
+.alan[data-hata] input,.alan[data-hata] textarea{border-color:#ff8fb6;box-shadow:0 0 0 2px rgba(255,143,182,.35)}
+.onay{display:flex;gap:12px;align-items:flex-start;font-size:.9375rem;margin:.4rem 0 1.4rem}
+.onay input{width:20px;height:20px;margin-top:2px;accent-color:var(--begonvil);flex:none}
+.onay button{border:0;background:none;padding:0;color:inherit;font:inherit;text-decoration:underline;text-underline-offset:.2em;cursor:pointer}
+.hata{background:#fff;color:var(--begonvil-koyu);border-radius:3px;padding:.8rem 1rem;margin-bottom:1rem;font-weight:500}
+.siparis .dug-ana{width:100%;min-height:56px;font-size:1.0625rem}
+.guven{margin-top:1rem;font-size:.875rem;color:rgba(241,242,238,.7)}
+@media (max-width:820px){.siparis-ic{grid-template-columns:1fr}.siparis figure{position:static;max-width:420px}}
+@media (max-width:520px){.alanlar{grid-template-columns:1fr}}
+
+/* sorular */
+.sorular{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(28px,5vw,80px)}
 .sorular details{border-bottom:1px solid var(--cizgi)}
-.sorular summary{cursor:pointer;list-style:none;padding:1.15rem 2.5rem 1.15rem 0;font-weight:600;font-size:1.0625rem;position:relative}
+.sorular details:first-of-type{border-top:1px solid var(--cizgi)}
+.sorular summary{cursor:pointer;list-style:none;padding:1.15rem 2.5rem 1.15rem 0;font-weight:600;position:relative}
 .sorular summary::-webkit-details-marker{display:none}
-.sorular summary::after{content:"+";position:absolute;right:.25rem;top:50%;transform:translateY(-50%);font-size:1.5rem;font-weight:400}
-.sorular details[open] summary::after{content:"−"}
-.sorular details p{padding:0 0 1.25rem;color:var(--soluk);max-width:64ch}
+.sorular summary::after{content:"";position:absolute;right:6px;top:50%;width:11px;height:11px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:translateY(-70%) rotate(45deg);transition:transform .2s}
+.sorular details[open] summary::after{transform:translateY(-30%) rotate(225deg)}
+.sorular details p{padding:0 0 1.2rem;color:var(--soluk);max-width:40em}
+@media (max-width:820px){.sorular{grid-template-columns:1fr}}
 
-/* ---- alt bilgi */
-.alt-bilgi{margin-top:clamp(64px,9vw,128px);background:var(--lacivert);color:#E7EAF0;padding:clamp(40px,5vw,64px) 0 32px}
-.alt-bilgi .kap{display:grid;grid-template-columns:2fr 1fr 1fr;gap:2rem}
-.alt-bilgi .logo{color:#fff;font-size:2.5rem}
-.alt-bilgi p{color:#B9C1D2;max-width:42ch;margin-top:.75rem}
-.alt-bilgi h2{font-size:var(--olcek-1);margin-bottom:.75rem;color:#fff}
-.alt-bilgi ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
-.alt-bilgi a{color:#E7EAF0;text-decoration:none}
-.alt-bilgi a:hover{text-decoration:underline}
-.alt-bilgi .dip{grid-column:1/-1;border-top:1px solid #3A4763;padding-top:1.25rem;margin-top:1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:var(--olcek-0);color:#B9C1D2}
+/* alt */
+.alt{border-top:1px solid var(--cizgi);padding:clamp(48px,7vw,96px) 0 40px}
+.alt-ic{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,3fr) minmax(0,3fr);gap:32px}
+.alt .marka{font-family:var(--f-stencil);font-weight:800;font-size:clamp(5rem,14vw,11rem);line-height:.8;letter-spacing:.01em}
+.alt h2{font-size:.9375rem;font-weight:600;letter-spacing:0;margin-bottom:.8rem}
+.alt ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.9375rem}
+.alt button{border:0;background:none;padding:0;font:inherit;color:inherit;cursor:pointer;text-align:left}
+.alt button:hover{text-decoration:underline;text-underline-offset:.2em}
+.alt address{font-style:normal;font-size:.9375rem;color:var(--soluk);line-height:1.7}
+.alt .son{margin-top:clamp(40px,6vw,72px);font-size:.875rem;color:var(--soluk)}
+@media (max-width:820px){.alt-ic{grid-template-columns:1fr 1fr}.alt .marka-kutu{grid-column:1/-1}}
 
-/* ---- ürün sayfası */
-.urun{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,72px);padding-top:clamp(20px,3vw,40px)}
-.geri{display:inline-block;margin:clamp(20px,3vw,32px) 0 0;font-weight:500}
-.galeri .ana{background:var(--panel)}
-.galeri .ana img{aspect-ratio:1/1;width:100%;object-fit:cover}
-.kucukler{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:10px}
-.kucukler button{padding:0;border:1.5px solid transparent;background:var(--panel);cursor:pointer}
-.kucukler button[aria-pressed="true"]{border-color:var(--lacivert)}
-.kucukler img{aspect-ratio:1/1;object-fit:cover;width:100%}
-.urun-bilgi{display:flex;flex-direction:column;gap:1.25rem;position:sticky;top:88px;align-self:start}
-.urun-bilgi .ad{font-size:clamp(4rem,9vw,8.5rem)}
-.urun-bilgi .tur{font-size:var(--olcek-3);font-weight:600;margin-top:-.25rem}
-.urun-bilgi .fiyat{font-size:var(--olcek-3)}
-.urun-bilgi .aciklama{display:grid;gap:.85rem;color:var(--lacivert);max-width:52ch}
-.adet{display:inline-flex;align-items:center;border:1.5px solid var(--lacivert);border-radius:3px;height:46px}
-.adet button{width:42px;height:100%;border:0;background:none;font:inherit;font-size:1.25rem;cursor:pointer;color:inherit}
-.adet output{min-width:2.2rem;text-align:center;font-weight:600}
-.satin{display:flex;gap:.75rem;flex-wrap:wrap;align-items:center}
-.satin .dug-ana{flex:1 1 200px}
-.tablo{width:100%;border-collapse:collapse}
-.tablo caption{text-align:left;font-weight:600;font-size:var(--olcek-2);padding-bottom:.5rem}
-.tablo th,.tablo td{text-align:left;padding:.6rem 0;border-top:1px solid var(--cizgi);vertical-align:top}
-.tablo th{font-weight:400;color:var(--soluk);width:46%;padding-right:1rem}
-.tablo td{font-weight:500}
-.guven{font-size:var(--olcek-0);color:var(--soluk)}
-
-/* ---- sepet */
-dialog.sepet{margin:0 0 0 auto;height:100%;max-height:none;width:min(440px,100%);max-width:100%;border:0;padding:0;background:var(--kirec);color:var(--lacivert);box-shadow:-24px 0 48px rgba(29,42,68,.18)}
-dialog.sepet::backdrop{background:rgba(29,42,68,.35)}
-dialog.sepet[open]{animation:kay .28s cubic-bezier(.2,.7,.2,1)}
-@keyframes kay{from{transform:translateX(100%)}to{transform:none}}
-.sepet-ic{display:flex;flex-direction:column;height:100%}
-.sepet-bas{display:flex;align-items:center;justify-content:space-between;padding:1.25rem 1.5rem;border-bottom:1px solid var(--cizgi)}
-.sepet-bas h2{font-size:var(--olcek-2)}
-.kapat{border:0;background:none;font:inherit;font-size:1.75rem;line-height:1;cursor:pointer;color:inherit;width:44px;height:44px}
-.sepet-liste{list-style:none;margin:0;padding:0 1.5rem;overflow:auto;flex:1}
-.kalem{display:grid;grid-template-columns:84px 1fr auto;gap:1rem;padding:1.1rem 0;border-bottom:1px solid var(--cizgi);align-items:start}
-.kalem img{background:var(--panel)}
-.kalem .k-ad{font-family:var(--f-stencil);font-weight:800;font-size:1.6rem;line-height:1}
-.kalem .k-tur{font-size:var(--olcek-0);color:var(--soluk)}
-.kalem .adet{height:36px;margin-top:.6rem}
-.kalem .adet button{width:34px;font-size:1.05rem}
-.kalem .sag{display:flex;flex-direction:column;align-items:flex-end;gap:.6rem}
-.kalem .dug-yalin{font-size:var(--olcek-0);color:var(--soluk)}
-.bos{padding:2.5rem 0;color:var(--soluk)}
-.bos .dug{margin-top:1rem}
-.sepet-alt{padding:1.25rem 1.5rem 1.5rem;border-top:1.5px solid var(--lacivert);display:grid;gap:.5rem}
-.toplam-sira{display:flex;justify-content:space-between}
-.toplam-sira.buyuk{font-size:var(--olcek-2);font-weight:600;margin-top:.25rem}
-.sepet-alt .dug{margin-top:.75rem;width:100%}
-
-/* ---- bildirim */
-.bildirim{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--lacivert);color:#fff;padding:.85rem 1rem .85rem 1.25rem;border-radius:3px;display:flex;gap:1.25rem;align-items:center;z-index:40;box-shadow:0 10px 30px rgba(29,42,68,.25);max-width:calc(100% - 32px)}
-.bildirim .dug-yalin{color:#fff;font-weight:600}
-
-/* ---- ödeme */
-.odeme{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,72px);padding-top:clamp(24px,3vw,40px)}
-.odeme h1{font-size:var(--olcek-4)}
-.form{display:grid;gap:2rem;margin-top:1.5rem}
-fieldset{border:0;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:1rem 1.25rem}
-legend{font-weight:600;font-size:var(--olcek-2);margin-bottom:1rem;padding:0}
-.alan{display:flex;flex-direction:column;gap:.35rem}
-.alan.tam{grid-column:1/-1}
-.alan label{font-weight:500;font-size:.9375rem}
-.alan .ipucu{font-size:var(--olcek-0);color:var(--soluk)}
-input[type=text],input[type=email],input[type=tel],textarea,select{font:inherit;color:inherit;background:#fff;border:1.5px solid #B9BEB6;border-radius:3px;padding:.7rem .8rem;min-height:46px;width:100%}
-textarea{min-height:96px;resize:vertical}
-input:focus,textarea:focus,select:focus{border-color:var(--lacivert);outline:none;box-shadow:0 0 0 3px rgba(29,42,68,.15)}
-.alan[data-hata] input,.alan[data-hata] textarea{border-color:var(--begonvil)}
-.hata{color:var(--begonvil);font-size:var(--olcek-0);font-weight:500}
-.onay{display:flex;gap:.75rem;align-items:flex-start;grid-column:1/-1}
-.onay input{width:20px;height:20px;margin-top:.15rem;accent-color:var(--lacivert);flex:none}
-.siparis-ozet{background:var(--panel);padding:clamp(20px,2.5vw,32px);position:sticky;top:88px;align-self:start}
-.siparis-ozet h2{font-size:var(--olcek-2);margin-bottom:1rem}
-.siparis-ozet ul{list-style:none;margin:0 0 1rem;padding:0;display:grid;gap:.75rem}
-.siparis-ozet li{display:flex;justify-content:space-between;gap:1rem}
-.uyari{border-left:3px solid var(--begonvil);background:#fff;padding:1rem 1.25rem;margin-top:1rem}
-.uyari strong{display:block;margin-bottom:.25rem}
-
-/* ---- metin sayfaları */
-.metin-sayfa{max-width:780px;padding-top:clamp(24px,3vw,40px)}
-.metin-sayfa h1{font-size:var(--olcek-4);margin-bottom:.5rem}
-.metin-sayfa h2{font-size:var(--olcek-2);margin:2rem 0 .6rem}
-.metin-sayfa p,.metin-sayfa li{max-width:68ch;margin-bottom:.75rem;line-height:1.65}
-.metin-sayfa .tarih{color:var(--soluk)}
-.sonuc{max-width:640px;padding-top:clamp(40px,6vw,96px)}
-.sonuc h1{font-size:clamp(2.25rem,5vw,3.5rem)}
-.sonuc p{margin-top:1rem;font-size:var(--olcek-2);color:var(--soluk)}
-.sonuc .dug{margin-top:2rem}
-
-/* ---- duyarlı */
-@media (max-width:960px){
-  .menu{display:none}
-  .sepet-dug{margin-left:auto}
-  .urun,.odeme,.atolye{grid-template-columns:1fr}
-  .urun-bilgi,.siparis-ozet{position:static}
-  .alt-bilgi .kap{grid-template-columns:1fr 1fr}
-  .alt-bilgi .kap>div:first-child{grid-column:1/-1}
-}
-@media (max-width:720px){
-  .satir{grid-template-columns:1fr}
-  .sahne a.isim{display:none}
-  .adimlar,.uclu{grid-template-columns:1fr}
-  fieldset{grid-template-columns:1fr}
-  .ozet{grid-template-columns:repeat(2,max-content);gap:.5rem 2rem}
-  .kalem{grid-template-columns:64px 1fr auto}
-}
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+/* pencere */
+dialog{border:0;padding:0;max-width:min(760px,calc(100vw - 24px));width:100%;max-height:calc(100svh - 48px);border-radius:4px;background:var(--kirec);color:var(--murekkep)}
+dialog::backdrop{background:rgba(26,34,51,.55)}
+.pencere{padding:clamp(24px,4vw,48px);overflow:auto}
+.pencere-kapat{position:sticky;top:0;float:right;margin:-8px -8px 0 0;width:44px;height:44px;border:0;background:var(--kirec);color:inherit;font:inherit;font-size:1.6rem;line-height:1;cursor:pointer;border-radius:50%}
+.pencere h1{font-size:1.75rem;margin-bottom:.4rem}
+.pencere h2{font-size:1.0625rem;margin:1.6rem 0 .4rem;letter-spacing:0}
+.pencere p{margin:.5rem 0;color:var(--soluk)}
+.pencere .tarih{font-size:.875rem}
+.pencere .dug{margin-top:1.4rem}
 </style>
 </head>
 <body>
-<a class="gizli" href="#icerik">İçeriğe geç</a>
-<header class="ust">
+<a class="atla" href="#icerik">İçeriğe geç</a>
+
+<header class="ust" id="ust">
   <div class="kap">
-    <a class="logo stencil" href="#" aria-label="AYYO ana sayfa">AYYO</a>
-    <nav class="menu" aria-label="Ana menü">
-      <a href="#urunler">Ürünler</a>
-      <a href="#kurulum">Kurulum</a>
-      <a href="#atolye">Atölye</a>
-      <a href="#teslimat">Teslimat</a>
+    <a class="marka" href="#" aria-label="AYYO, sayfanın başı">AYYO</a>
+    <nav aria-label="Sayfa içi">
+      <a href="#tasarim">Tasarım</a>
+      <a href="#malzeme">Malzeme</a>
+      <a href="#olculer">Ölçüler</a>
       <a href="#sorular">Sorular</a>
     </nav>
-    <button class="sepet-dug" type="button" id="sepet-ac" aria-haspopup="dialog">Sepet <span class="sepet-say" id="sepet-say">0</span><span class="gizli"> ürün</span></button>
+    <a class="dug dug-ana" href="#siparis">Sipariş ver</a>
   </div>
 </header>
 
 <main id="icerik">
-<!-- ===================== ANA SAYFA ===================== -->
-<div id="g-ana">
-  <section class="giris">
-    <div class="kap">
-      <h1>Düz kutudan çıkar, dakikalar içinde kurulur.</h1>
-      <p class="alt">Dokuz mobilya, 18 mm huş kontrplaktan. Parçalar birbirinin içinden geçerek kilitlenir, katlanır seri tek panele kapanır. Hepsini Bodrum'daki atölyemizde CNC ile kesiyoruz.</p>
-      <div class="eylem">
-        <a class="dug dug-ana" href="#urunler">Ürünlere bak</a>
-        <a class="dug" href="#kurulum">Kurulum nasıl yapılır</a>
-      </div>
-    </div>
-    <div class="kap">
-      <div class="sahne">
-        <img src="img/koleksiyon-9.webp" width="2400" height="830" alt="Dokuz ürün: arkada ORTAKENT koltuk, BİTEZ sandalye, KATLANIR sandalye, KATLANIR bar taburesi ve KANAT koltuk; önde YALI raf, TURGUT tabure, KATLANIR tabure ve GÜMÜŞLÜK sehpa">
-        <a class="isim stencil" href="#urun-bitez" style="left:32.45%;top:15.41%">BİTEZ<span>Sandalye</span></a>
-        <a class="isim stencil" href="#urun-yali" style="left:21.05%;top:73.03%">YALI<span>Raf</span></a>
-        <a class="isim stencil" href="#urun-gumusluk" style="left:79.83%;top:69.45%">GÜMÜŞLÜK<span>Orta sehpa</span></a>
-        <a class="isim stencil" href="#urun-turgut" style="left:41.25%;top:70.39%">TURGUT<span>Tabure</span></a>
-        <a class="isim stencil" href="#urun-ortakent" style="left:13.58%;top:15.43%">ORTAKENT<span>Tekli koltuk</span></a>
-        <a class="isim stencil" href="#urun-katlanir-sandalye" style="left:49.76%;top:14.71%">KATLANIR<span>Sandalye</span></a>
-        <a class="isim stencil" href="#urun-katlanir-tabure" style="left:60.77%;top:70.01%">KATLANIR<span>Tabure</span></a>
-        <a class="isim stencil" href="#urun-katlanir-bar" style="left:66.53%;top:18.67%">KATLANIR<span>Bar taburesi</span></a>
-        <a class="isim stencil" href="#urun-kanat" style="left:82.96%;top:12.89%">KANAT<span>Koltuk</span></a>
-      </div>
-    </div>
-  </section>
 
-  <section class="bolum" id="urunler" aria-labelledby="urunler-bas">
-    <div class="kap">
-      <div class="bolum-bas">
-        <h2 id="urunler-bas">Ürünler</h2>
-        <p>Türkiye içi kargo ücretsiz. Siparişler 5 iş günü içinde kargoya verilir.</p>
-      </div>
-      <ul class="satirlar" id="satirlar"></ul>
-    </div>
-  </section>
-
-  <section class="bolum" id="kurulum" aria-labelledby="kurulum-bas">
-    <div class="kap">
-      <div class="bolum-bas">
-        <h2 id="kurulum-bas">Kurulum</h2>
-        <p>Örnek: TURGUT tabure, toplam bir dakika.</p>
-      </div>
-      <ol class="adimlar">
-        <li><figure><img src="img/kurulum-1.webp" width="1000" height="1000" alt="Alttan yuvalı panel, üstten yuvalı panelin üzerine indiriliyor" loading="lazy"></figure>
-          <p>Alttan yuvalı paneli, üstten yuvalı panelin üzerinden aşağı indirin. İki panel ortada çapraz kilitlenir.</p></li>
-        <li><figure><img src="img/kurulum-2.webp" width="1000" height="1000" alt="Oturak, panellerin dört kulağının üzerine yerleştiriliyor" loading="lazy"></figure>
-          <p>Oturaktaki dört yuvayı panellerin kulaklarına denk getirip bastırın.</p></li>
-        <li><figure><img src="img/kurulum-3.webp" width="1000" height="1000" alt="Kurulmuş TURGUT tabure" loading="lazy"></figure>
-          <p>Tabure hazır. Sökmek için aynı adımları tersinden yapın.</p></li>
-      </ol>
-      <p class="not">Her ürünün kutusunda resimli bir kurulum kartı var. BİTEZ için alyan anahtarı kutudan çıkar, ORTAKENT'in pimlerini çakmak için bir çekiç yeterli.</p>
-    </div>
-  </section>
-
-  <section class="bolum" id="atolye" aria-labelledby="atolye-bas">
-    <div class="kap">
-      <div class="bolum-bas">
-        <h2 id="atolye-bas">Atölye</h2>
-        <p>Bodrum, Muğla</p>
-      </div>
-      <div class="atolye">
-        <div class="metin">
-          <p>Parçaları 1250 × 2500 mm'lik huş kontrplak plakalardan CNC ile kesiyoruz. Her plakanın kalınlığını kesimden önce ölçüyor, geçme yuvalarını buna göre 0,4 mm boşlukla açıyoruz. Parçalar zorlamadan girer, yerine oturunca oynamaz.</p>
-          <p>Yuvaların köşelerinde küçük yuvarlak oyuklar göreceksiniz. Freze kare köşe açamadığı için bu oyuklar köşeyi temizler ve parçanın sonuna kadar girmesini sağlar.</p>
-          <p>Plakaları parçalar arasında en az fire kalacak şekilde yerleştiriyoruz. Yandaki plan, bir plakadan beş TURGUT tabure çıkaran yerleşim.</p>
-          <dl class="ozellik">
-            <dt>Malzeme</dt><dd>18 mm, 13 katlı huş kontrplak</dd>
-            <dt>Yüzey</dt><dd>Su bazlı mat vernik</dd>
-            <dt>Kesim</dt><dd>CNC, 6 mm freze</dd>
-            <dt>Paket</dt><dd>Tek kutu, geri dönüştürülmüş karton</dd>
-          </dl>
-        </div>
-        <figure class="plan">
-          <div class="kutu"><svg class="kesim" viewBox="-20 -20 1290 2540" role="img" aria-labelledby="kesim-baslik"><title id="kesim-baslik">TURGUT tabure kesim planı: 1250 × 2500 mm plakada 5 takım</title><rect x="0" y="0" width="1250" height="2500" class="plaka"/><path d="M29.4 2486.8 L26.8 2484.3 L25.7 2477.0 L20.7 2435.2 L17.1 2395.2 L13.7 2333.0 L13.1 2270.7 L14.8 2216.5 L18.6 2162.4 L25.0 2104.6 L34.1 2045.0 L34.8 2028.8 L37.7 2027.0 L54.3 2027.7 L56.1 2030.6 L56.1 2040.6 L55.2 2043.4 L56.2 2045.1 L58.1 2045.9 L60.5 2045.0 L337.7 2045.0 L339.9 2045.9 L341.9 2045.1 L342.9 2043.4 L342.1 2040.6 L342.1 2031.0 L343.6 2027.9 L346.1 2027.0 L362.3 2027.7 L364.1 2030.6 L364.1 2045.0 L372.4 2098.6 L378.7 2152.4 L382.8 2206.5 L384.9 2260.7 L384.8 2318.9 L382.5 2375.1 L377.5 2435.2 L370.9 2485.3 L367.6 2487.0 L312.4 2486.6 L310.5 2484.3 L303.5 2464.2 L295.9 2450.2 L286.3 2437.3 L273.6 2424.5 L259.1 2413.9 L243.0 2405.8 L225.9 2400.2 L208.3 2397.4 L208.3 2338.5 L223.9 2335.2 L237.7 2329.3 L250.3 2321.0 L261.2 2310.6 L269.9 2298.3 L276.3 2284.6 L280.2 2269.0 L281.0 2254.0 L280.0 2244.0 L277.8 2234.2 L274.5 2224.7 L269.9 2215.7 L204.1 2115.7 L201.9 2113.7 L199.1 2113.0 L196.3 2113.7 L194.1 2115.7 L128.2 2215.7 L123.7 2224.7 L120.3 2234.2 L118.1 2244.0 L117.1 2254.0 L118.0 2269.0 L121.9 2284.6 L128.2 2298.3 L137.0 2310.6 L147.9 2321.0 L160.4 2329.3 L174.3 2335.2 L189.9 2338.5 L189.9 2397.4 L172.3 2400.2 L155.1 2405.8 L139.1 2413.9 L124.5 2424.5 L111.8 2437.3 L102.3 2450.2 L94.7 2464.2 L87.7 2484.3 L85.8 2486.6 Z"/><path d="M848.8 2470.6 L846.3 2473.2 L839.1 2474.3 L797.2 2479.3 L757.2 2482.9 L695.0 2486.3 L632.7 2486.9 L578.5 2485.2 L524.4 2481.4 L466.6 2475.0 L407.0 2465.9 L390.8 2465.2 L389.0 2462.3 L389.7 2445.7 L392.6 2443.9 L402.6 2443.9 L405.4 2444.8 L407.1 2443.8 L407.9 2441.9 L407.0 2439.5 L407.0 2162.3 L407.9 2160.1 L407.1 2158.1 L405.4 2157.1 L402.6 2157.9 L393.0 2157.9 L389.9 2156.4 L389.0 2153.9 L389.7 2137.7 L392.6 2135.9 L407.0 2135.9 L460.6 2127.6 L514.4 2121.3 L568.5 2117.2 L622.7 2115.1 L680.9 2115.2 L737.1 2117.5 L797.2 2122.5 L847.3 2129.1 L849.0 2132.4 L848.6 2187.6 L846.3 2189.5 L826.2 2196.5 L812.2 2204.1 L799.3 2213.7 L786.5 2226.4 L775.9 2240.9 L767.8 2257.0 L762.2 2274.1 L759.4 2291.7 L700.5 2291.7 L697.2 2276.1 L691.3 2262.3 L683.0 2249.7 L672.6 2238.8 L660.3 2230.1 L646.6 2223.7 L631.0 2219.8 L616.0 2219.0 L606.0 2220.0 L596.2 2222.2 L586.7 2225.5 L577.7 2230.1 L477.7 2295.9 L475.7 2298.1 L475.0 2300.9 L475.7 2303.7 L477.7 2305.9 L577.7 2371.8 L586.7 2376.3 L596.2 2379.7 L606.0 2381.9 L616.0 2382.9 L631.0 2382.0 L646.6 2378.1 L660.3 2371.8 L672.6 2363.0 L683.0 2352.1 L691.3 2339.6 L697.2 2325.7 L700.5 2310.1 L759.4 2310.1 L762.2 2327.7 L767.8 2344.9 L775.9 2360.9 L786.5 2375.5 L799.3 2388.2 L812.2 2397.7 L826.2 2405.3 L846.3 2412.3 L848.6 2414.2 Z"/><path d="M1212.7 2486.8 L1215.4 2484.3 L1216.5 2477.0 L1221.5 2435.2 L1225.1 2395.2 L1228.5 2333.0 L1229.1 2270.7 L1227.4 2216.5 L1223.6 2162.4 L1217.2 2104.6 L1208.1 2045.0 L1207.4 2028.8 L1204.5 2027.0 L1187.9 2027.7 L1186.1 2030.6 L1186.1 2040.6 L1186.9 2043.4 L1185.9 2045.1 L1184.1 2045.9 L1181.7 2045.0 L904.5 2045.0 L902.3 2045.9 L900.2 2045.1 L899.2 2043.4 L900.1 2040.6 L900.1 2031.0 L898.6 2027.9 L896.1 2027.0 L879.9 2027.7 L878.1 2030.6 L878.1 2045.0 L869.8 2098.6 L863.5 2152.4 L859.4 2206.5 L857.3 2260.7 L857.3 2318.9 L859.7 2375.1 L864.7 2435.2 L871.3 2485.3 L874.6 2487.0 L929.8 2486.6 L931.7 2484.3 L938.7 2464.2 L946.3 2450.2 L955.8 2437.3 L968.5 2424.5 L983.1 2413.9 L999.1 2405.8 L1016.3 2400.2 L1033.9 2397.4 L1033.9 2338.5 L1018.3 2335.2 L1004.4 2329.3 L991.9 2321.0 L981.0 2310.6 L972.2 2298.3 L965.9 2284.6 L962.0 2269.0 L961.1 2254.0 L962.1 2244.0 L964.3 2234.2 L967.7 2224.7 L972.2 2215.7 L1038.1 2115.7 L1040.3 2113.7 L1043.1 2113.0 L1045.9 2113.7 L1048.1 2115.7 L1113.9 2215.7 L1118.5 2224.7 L1121.8 2234.2 L1124.0 2244.0 L1125.0 2254.0 L1124.2 2269.0 L1120.3 2284.6 L1113.9 2298.3 L1105.2 2310.6 L1094.3 2321.0 L1081.7 2329.3 L1067.9 2335.2 L1052.3 2338.5 L1052.3 2397.4 L1069.9 2400.2 L1087.0 2405.8 L1103.1 2413.9 L1117.6 2424.5 L1130.3 2437.3 L1139.9 2450.2 L1147.5 2464.2 L1154.5 2484.3 L1156.4 2486.6 Z"/><path d="M796.7 1651.2 L799.4 1653.7 L800.5 1660.9 L805.5 1702.8 L809.1 1742.8 L812.5 1805.0 L813.1 1867.3 L811.4 1921.5 L807.6 1975.6 L801.2 2033.4 L792.1 2093.0 L791.4 2109.2 L788.5 2111.0 L771.9 2110.3 L770.1 2107.4 L770.1 2097.4 L770.9 2094.6 L769.9 2092.9 L768.1 2092.1 L765.7 2093.0 L488.5 2093.0 L486.3 2092.1 L484.2 2092.9 L483.2 2094.6 L484.1 2097.4 L484.1 2107.0 L482.6 2110.1 L480.1 2111.0 L463.9 2110.3 L462.1 2107.4 L462.1 2093.0 L453.8 2039.4 L447.5 1985.6 L443.4 1931.5 L441.3 1877.3 L441.3 1819.1 L443.7 1762.9 L448.7 1702.8 L455.3 1652.7 L458.6 1651.0 L513.8 1651.4 L515.7 1653.7 L522.7 1673.8 L530.3 1687.8 L539.8 1700.7 L552.5 1713.5 L567.1 1724.1 L583.1 1732.2 L600.3 1737.8 L617.9 1740.6 L617.9 1799.5 L602.3 1802.8 L588.4 1808.7 L575.9 1817.0 L565.0 1827.4 L556.2 1839.7 L549.9 1853.4 L546.0 1869.0 L545.1 1884.0 L546.1 1894.0 L548.3 1903.8 L551.7 1913.3 L556.2 1922.3 L622.1 2022.3 L624.3 2024.3 L627.1 2025.0 L629.9 2024.3 L632.1 2022.3 L697.9 1922.3 L702.5 1913.3 L705.8 1903.8 L708.0 1894.0 L709.0 1884.0 L708.2 1869.0 L704.3 1853.4 L697.9 1839.7 L689.2 1827.4 L678.3 1817.0 L665.7 1808.7 L651.9 1802.8 L636.3 1799.5 L636.3 1740.6 L653.9 1737.8 L671.0 1732.2 L687.1 1724.1 L701.6 1713.5 L714.3 1700.7 L723.9 1687.8 L731.5 1673.8 L738.5 1653.7 L740.4 1651.4 Z"/><path d="M402.7 1573.2 L405.4 1575.7 L406.5 1582.9 L411.5 1624.8 L415.1 1664.8 L418.5 1727.0 L419.1 1789.3 L417.4 1843.5 L413.6 1897.6 L407.2 1955.4 L398.1 2015.0 L397.4 2031.2 L394.5 2033.0 L377.9 2032.3 L376.1 2029.4 L376.1 2019.4 L376.9 2016.6 L375.9 2014.9 L374.1 2014.1 L371.7 2015.0 L94.5 2015.0 L92.3 2014.1 L90.2 2014.9 L89.2 2016.6 L90.1 2019.4 L90.1 2029.0 L88.6 2032.1 L86.1 2033.0 L69.9 2032.3 L68.1 2029.4 L68.1 2015.0 L59.8 1961.4 L53.5 1907.6 L49.4 1853.5 L47.3 1799.3 L47.3 1741.1 L49.7 1684.9 L54.7 1624.8 L61.3 1574.7 L64.6 1573.0 L119.8 1573.4 L121.7 1575.7 L128.7 1595.8 L136.3 1609.8 L145.8 1622.7 L158.5 1635.5 L173.1 1646.1 L189.1 1654.2 L206.3 1659.8 L223.9 1662.6 L223.9 1721.5 L208.3 1724.8 L194.4 1730.7 L181.9 1739.0 L171.0 1749.4 L162.2 1761.7 L155.9 1775.4 L152.0 1791.0 L151.1 1806.0 L152.1 1816.0 L154.3 1825.8 L157.7 1835.3 L162.2 1844.3 L228.1 1944.3 L230.3 1946.3 L233.1 1947.0 L235.9 1946.3 L238.1 1944.3 L303.9 1844.3 L308.5 1835.3 L311.8 1825.8 L314.0 1816.0 L315.0 1806.0 L314.2 1791.0 L310.3 1775.4 L303.9 1761.7 L295.2 1749.4 L284.3 1739.0 L271.7 1730.7 L257.9 1724.8 L242.3 1721.5 L242.3 1662.6 L259.9 1659.8 L277.0 1654.2 L293.1 1646.1 L307.6 1635.5 L320.3 1622.7 L329.9 1609.8 L337.5 1595.8 L344.5 1575.7 L346.4 1573.4 Z"/><path d="M1180.7 1567.2 L1183.4 1569.7 L1184.5 1576.9 L1189.5 1618.8 L1193.1 1658.8 L1196.5 1721.0 L1197.1 1783.3 L1195.4 1837.5 L1191.6 1891.6 L1185.2 1949.4 L1176.1 2009.0 L1175.4 2025.2 L1172.5 2027.0 L1155.9 2026.3 L1154.1 2023.4 L1154.1 2013.4 L1154.9 2010.6 L1152.3 2008.1 L1149.7 2009.0 L1020.3 2009.0 L1020.3 1932.0 L1083.4 1835.7 L1088.0 1825.6 L1090.9 1815.9 L1092.7 1805.0 L1093.0 1794.0 L1090.9 1778.1 L1086.1 1763.8 L1078.1 1749.8 L1068.4 1738.3 L1055.8 1728.3 L1041.5 1720.9 L1026.1 1716.4 L1011.1 1715.0 L996.1 1716.4 L980.6 1720.9 L966.4 1728.3 L953.8 1738.3 L944.0 1749.8 L936.1 1763.8 L931.3 1778.1 L929.1 1794.0 L929.5 1805.0 L931.3 1815.9 L934.2 1825.6 L938.8 1835.7 L1001.9 1932.0 L1001.9 2009.0 L872.5 2009.0 L869.9 2008.1 L867.2 2010.6 L868.1 2013.4 L868.1 2023.0 L866.6 2026.1 L864.1 2027.0 L847.9 2026.3 L846.1 2023.4 L846.1 2009.0 L837.8 1955.4 L831.5 1901.6 L827.4 1847.5 L825.3 1793.3 L825.3 1735.1 L827.7 1678.9 L832.7 1618.8 L839.3 1568.7 L842.6 1567.0 L897.8 1567.4 L899.7 1569.7 L906.7 1589.8 L915.4 1605.5 L926.5 1619.7 L939.7 1632.0 L956.3 1643.1 L972.8 1650.4 L992.1 1655.4 L1012.1 1657.0 L1030.1 1655.4 L1049.4 1650.4 L1065.9 1643.1 L1082.6 1632.0 L1095.7 1619.7 L1106.8 1605.5 L1115.5 1589.8 L1122.5 1569.7 L1124.4 1567.4 Z"/><path d="M183.4 1638.8 L180.8 1636.3 L179.7 1629.0 L174.7 1587.2 L171.1 1547.2 L167.7 1485.0 L167.1 1422.7 L168.8 1368.5 L172.6 1314.4 L179.0 1256.6 L188.1 1197.0 L188.8 1180.8 L191.7 1179.0 L208.3 1179.7 L210.1 1182.6 L210.1 1192.6 L209.2 1195.4 L211.9 1197.9 L214.5 1197.0 L343.9 1197.0 L343.9 1274.0 L280.8 1370.3 L276.2 1380.4 L273.3 1390.1 L271.5 1401.0 L271.1 1412.0 L273.3 1427.9 L278.1 1442.2 L286.0 1456.2 L295.8 1467.7 L308.4 1477.7 L322.6 1485.1 L338.1 1489.6 L353.1 1491.0 L368.1 1489.6 L383.5 1485.1 L397.8 1477.7 L410.4 1467.7 L420.1 1456.2 L428.1 1442.2 L432.9 1427.9 L435.0 1412.0 L434.7 1401.0 L432.9 1390.1 L430.0 1380.4 L425.4 1370.3 L362.3 1274.0 L362.3 1197.0 L491.7 1197.0 L494.3 1197.9 L496.9 1195.4 L496.1 1192.6 L496.1 1183.0 L497.6 1179.9 L500.1 1179.0 L516.3 1179.7 L518.1 1182.6 L518.1 1197.0 L526.4 1250.6 L532.7 1304.4 L536.8 1358.5 L538.9 1412.7 L538.8 1470.9 L536.5 1527.1 L531.5 1587.2 L524.9 1637.3 L521.6 1639.0 L466.4 1638.6 L464.5 1636.3 L457.5 1616.2 L448.8 1600.5 L437.7 1586.3 L424.5 1574.0 L407.9 1562.9 L391.4 1555.6 L372.1 1550.6 L352.1 1549.0 L334.1 1550.6 L314.8 1555.6 L298.3 1562.9 L281.6 1574.0 L268.5 1586.3 L257.4 1600.5 L248.7 1616.2 L241.7 1636.3 L239.8 1638.6 Z"/><path d="M693.4 1638.8 L690.8 1636.3 L689.7 1629.0 L684.7 1587.2 L681.1 1547.2 L677.7 1485.0 L677.1 1422.7 L678.8 1368.5 L682.6 1314.4 L689.0 1256.6 L698.1 1197.0 L698.8 1180.8 L701.7 1179.0 L718.3 1179.7 L720.1 1182.6 L720.1 1192.6 L719.2 1195.4 L721.9 1197.9 L724.5 1197.0 L853.9 1197.0 L853.9 1274.0 L790.8 1370.3 L786.2 1380.4 L783.3 1390.1 L781.5 1401.0 L781.1 1412.0 L783.3 1427.9 L788.1 1442.2 L796.0 1456.2 L805.8 1467.7 L818.4 1477.7 L832.6 1485.1 L848.1 1489.6 L863.1 1491.0 L878.1 1489.6 L893.5 1485.1 L907.8 1477.7 L920.4 1467.7 L930.1 1456.2 L938.1 1442.2 L942.9 1427.9 L945.0 1412.0 L944.7 1401.0 L942.9 1390.1 L940.0 1380.4 L935.4 1370.3 L872.3 1274.0 L872.3 1197.0 L1001.7 1197.0 L1004.3 1197.9 L1006.9 1195.4 L1006.1 1192.6 L1006.1 1183.0 L1007.6 1179.9 L1010.1 1179.0 L1026.3 1179.7 L1028.1 1182.6 L1028.1 1197.0 L1036.4 1250.6 L1042.7 1304.4 L1046.8 1358.5 L1048.9 1412.7 L1048.8 1470.9 L1046.5 1527.1 L1041.5 1587.2 L1034.9 1637.3 L1031.6 1639.0 L976.4 1638.6 L974.5 1636.3 L967.5 1616.2 L958.8 1600.5 L947.7 1586.3 L934.5 1574.0 L917.9 1562.9 L901.4 1555.6 L882.1 1550.6 L862.1 1549.0 L844.1 1550.6 L824.8 1555.6 L808.3 1562.9 L791.6 1574.0 L778.5 1586.3 L767.4 1600.5 L758.7 1616.2 L751.7 1636.3 L749.8 1638.6 Z"/><path d="M29.4 1184.8 L26.8 1182.3 L25.7 1175.0 L20.7 1133.2 L17.1 1093.2 L13.7 1031.0 L13.1 968.7 L14.8 914.5 L18.6 860.4 L25.0 802.6 L34.1 743.0 L34.8 726.8 L37.7 725.0 L54.3 725.7 L56.1 728.6 L56.1 738.6 L55.2 741.4 L57.9 743.9 L60.5 743.0 L189.9 743.0 L189.9 820.0 L126.8 916.3 L122.2 926.4 L119.3 936.1 L117.5 947.0 L117.1 958.0 L119.3 973.9 L124.1 988.2 L132.0 1002.2 L141.8 1013.7 L154.4 1023.7 L168.6 1031.1 L184.1 1035.6 L199.1 1037.0 L214.1 1035.6 L229.5 1031.1 L243.8 1023.7 L256.4 1013.7 L266.1 1002.2 L274.1 988.2 L278.9 973.9 L281.0 958.0 L280.7 947.0 L278.9 936.1 L276.0 926.4 L271.4 916.3 L208.3 820.0 L208.3 743.0 L337.7 743.0 L340.3 743.9 L342.9 741.4 L342.1 738.6 L342.1 729.0 L343.6 725.9 L346.1 725.0 L362.3 725.7 L364.1 728.6 L364.1 743.0 L372.4 796.6 L378.7 850.4 L382.8 904.5 L384.9 958.7 L384.8 1016.9 L382.5 1073.1 L377.5 1133.2 L370.9 1183.3 L367.6 1185.0 L312.4 1184.6 L310.5 1182.3 L303.5 1162.2 L294.8 1146.5 L283.7 1132.3 L270.5 1120.0 L253.9 1108.9 L237.4 1101.6 L218.1 1096.6 L198.1 1095.0 L180.1 1096.6 L160.8 1101.6 L144.3 1108.9 L127.6 1120.0 L114.5 1132.3 L103.4 1146.5 L94.7 1162.2 L87.7 1182.3 L85.8 1184.6 Z"/><path d="M758.7 725.2 L761.4 727.7 L762.5 734.9 L767.5 776.8 L771.1 816.8 L774.5 879.0 L775.1 941.3 L773.4 995.5 L769.6 1049.6 L763.2 1107.4 L754.1 1167.0 L753.4 1183.2 L750.5 1185.0 L733.9 1184.3 L732.1 1181.4 L732.1 1171.4 L732.9 1168.6 L730.3 1166.1 L727.7 1167.0 L598.3 1167.0 L598.3 1090.0 L661.4 993.7 L666.0 983.6 L668.9 973.9 L670.7 963.0 L671.0 952.0 L668.9 936.1 L664.1 921.8 L656.1 907.8 L646.4 896.3 L633.8 886.3 L619.5 878.9 L604.1 874.4 L589.1 873.0 L574.1 874.4 L558.6 878.9 L544.4 886.3 L531.8 896.3 L522.0 907.8 L514.1 921.8 L509.3 936.1 L507.1 952.0 L507.5 963.0 L509.3 973.9 L512.2 983.6 L516.8 993.7 L579.9 1090.0 L579.9 1167.0 L450.5 1167.0 L447.9 1166.1 L445.2 1168.6 L446.1 1171.4 L446.1 1181.0 L444.6 1184.1 L442.1 1185.0 L425.9 1184.3 L424.1 1181.4 L424.1 1167.0 L415.8 1113.4 L409.5 1059.6 L405.4 1005.5 L403.3 951.3 L403.3 893.1 L405.7 836.9 L410.7 776.8 L417.3 726.7 L420.6 725.0 L475.8 725.4 L477.7 727.7 L484.7 747.8 L493.4 763.5 L504.5 777.7 L517.7 790.0 L534.3 801.1 L550.8 808.4 L570.1 813.4 L590.1 815.0 L608.1 813.4 L627.4 808.4 L643.9 801.1 L660.6 790.0 L673.7 777.7 L684.8 763.5 L693.5 747.8 L700.5 727.7 L702.4 725.4 Z"/><path d="M959.3 849.1 L979.7 851.5 L995.4 855.2 L1010.8 860.4 L1025.5 867.1 L1039.6 875.2 L1052.7 884.6 L1064.9 895.3 L1076.0 907.1 L1090.3 926.7 L1101.0 947.0 L1108.8 968.6 L1113.5 991.0 L1114.9 1004.7 L1097.3 1004.7 L1095.1 1003.7 L1092.6 1005.1 L1092.9 1018.7 L1092.2 1021.9 L1094.9 1024.0 L1097.3 1023.1 L1114.9 1023.1 L1114.6 1027.3 L1112.5 1043.4 L1108.8 1059.2 L1103.6 1074.5 L1096.9 1089.2 L1088.8 1103.3 L1079.4 1116.4 L1068.7 1128.6 L1056.9 1139.7 L1038.4 1153.3 L1017.0 1164.7 L995.4 1172.5 L973.0 1177.3 L959.3 1178.6 L959.3 1161.0 L960.3 1158.8 L958.9 1156.3 L945.3 1156.7 L942.1 1155.9 L940.0 1158.6 L940.9 1161.0 L940.9 1178.6 L936.7 1178.3 L920.6 1176.2 L904.8 1172.5 L889.5 1167.3 L874.8 1160.6 L860.7 1152.5 L847.6 1143.1 L835.4 1132.4 L824.3 1120.6 L810.0 1101.0 L799.3 1080.7 L791.5 1059.2 L786.7 1036.7 L785.4 1023.1 L803.0 1023.1 L805.2 1024.0 L807.7 1022.6 L807.3 1009.0 L808.1 1005.9 L805.4 1003.8 L803.0 1004.7 L785.4 1004.7 L785.7 1000.4 L787.8 984.3 L791.5 968.6 L796.7 953.2 L803.4 938.5 L811.5 924.4 L820.9 911.3 L831.6 899.1 L843.4 888.0 L861.9 874.5 L883.3 863.0 L904.8 855.2 L927.3 850.5 L940.9 849.1 L940.9 866.7 L940.0 868.9 L941.4 871.4 L955.0 871.1 L958.1 871.8 L960.2 869.1 L959.3 866.7 Z"/><path d="M1075.3 858.6 L1095.7 856.2 L1111.4 852.5 L1126.8 847.3 L1141.5 840.6 L1155.6 832.5 L1168.7 823.1 L1180.9 812.4 L1192.0 800.6 L1206.3 781.0 L1217.0 760.7 L1224.8 739.2 L1229.5 716.7 L1230.9 703.1 L1213.3 703.1 L1211.1 704.0 L1208.6 702.6 L1208.9 689.0 L1208.2 685.9 L1210.9 683.8 L1213.3 684.7 L1230.9 684.7 L1230.6 680.4 L1228.5 664.3 L1224.8 648.6 L1219.6 633.2 L1212.9 618.5 L1204.8 604.4 L1195.4 591.3 L1184.7 579.1 L1172.9 568.0 L1154.4 554.5 L1133.0 543.0 L1111.4 535.2 L1089.0 530.5 L1075.3 529.1 L1075.3 546.7 L1076.3 548.9 L1074.9 551.4 L1061.3 551.1 L1058.1 551.8 L1056.0 549.1 L1056.9 546.7 L1056.9 529.1 L1052.7 529.4 L1036.6 531.5 L1020.8 535.2 L1005.5 540.4 L990.8 547.1 L976.7 555.2 L963.6 564.6 L951.4 575.3 L940.3 587.1 L926.0 606.7 L915.3 627.0 L907.5 648.6 L902.7 671.0 L901.4 684.7 L919.0 684.7 L921.2 683.7 L923.7 685.1 L923.3 698.7 L924.1 701.9 L921.4 704.0 L919.0 703.1 L901.4 703.1 L901.7 707.3 L903.8 723.4 L907.5 739.2 L912.7 754.5 L919.4 769.2 L927.5 783.3 L936.9 796.4 L947.6 808.6 L959.4 819.7 L977.9 833.3 L999.3 844.7 L1020.8 852.5 L1043.3 857.3 L1056.9 858.6 L1056.9 841.0 L1056.0 838.8 L1057.4 836.3 L1071.0 836.7 L1074.1 835.9 L1076.2 838.6 L1075.3 841.0 Z"/><path d="M752.9 599.1 L750.5 619.4 L746.8 635.2 L741.6 650.5 L734.9 665.2 L726.8 679.3 L717.4 692.4 L706.7 704.6 L694.9 715.7 L675.3 730.0 L655.0 740.7 L633.4 748.5 L611.0 753.3 L597.3 754.6 L597.3 737.0 L598.3 734.8 L596.9 732.3 L583.3 732.7 L580.1 731.9 L578.0 734.6 L578.9 737.0 L578.9 754.6 L574.7 754.3 L558.6 752.2 L542.8 748.5 L527.5 743.3 L512.8 736.6 L498.7 728.5 L485.6 719.1 L473.4 708.4 L462.3 696.6 L448.7 678.1 L437.3 656.7 L429.5 635.2 L424.7 612.7 L423.4 599.1 L441.0 599.1 L443.2 600.0 L445.7 598.6 L445.3 585.0 L446.1 581.9 L443.4 579.8 L441.0 580.7 L423.4 580.7 L423.7 576.4 L425.8 560.3 L429.5 544.6 L434.7 529.2 L441.4 514.5 L449.5 500.4 L458.9 487.3 L469.6 475.1 L481.4 464.0 L501.0 449.7 L521.3 439.0 L542.8 431.2 L565.3 426.5 L578.9 425.1 L578.9 442.7 L578.0 444.9 L579.4 447.4 L593.0 447.1 L596.1 447.8 L598.2 445.1 L597.3 442.7 L597.3 425.1 L601.6 425.4 L617.7 427.5 L633.4 431.2 L648.8 436.4 L663.5 443.1 L677.6 451.2 L690.7 460.6 L702.9 471.3 L714.0 483.1 L727.5 501.6 L739.0 523.0 L746.8 544.6 L751.5 567.0 L752.9 580.7 L735.3 580.7 L733.1 579.7 L730.6 581.1 L730.9 594.7 L730.2 597.9 L732.9 600.0 L735.3 599.1 Z"/><path d="M342.9 575.1 L340.5 595.4 L336.8 611.2 L331.6 626.5 L324.9 641.2 L316.8 655.3 L307.4 668.4 L296.7 680.6 L284.9 691.7 L265.3 706.0 L245.0 716.7 L223.4 724.5 L201.0 729.3 L187.3 730.6 L187.3 713.0 L188.3 710.8 L186.9 708.3 L173.3 708.7 L170.1 707.9 L168.0 710.6 L168.9 713.0 L168.9 730.6 L164.7 730.3 L148.6 728.2 L132.8 724.5 L117.5 719.3 L102.8 712.6 L88.7 704.5 L75.6 695.1 L63.4 684.4 L52.3 672.6 L38.7 654.1 L27.3 632.7 L19.5 611.2 L14.7 588.7 L13.4 575.1 L31.0 575.1 L33.2 576.0 L35.7 574.6 L35.3 561.0 L36.1 557.9 L33.4 555.8 L31.0 556.7 L13.4 556.7 L13.7 552.4 L15.8 536.3 L19.5 520.6 L24.7 505.2 L31.4 490.5 L39.5 476.4 L48.9 463.3 L59.6 451.1 L71.4 440.0 L91.0 425.7 L111.3 415.0 L132.8 407.2 L155.3 402.5 L168.9 401.1 L168.9 418.7 L168.0 420.9 L169.4 423.4 L183.0 423.1 L186.1 423.8 L188.2 421.1 L187.3 418.7 L187.3 401.1 L191.6 401.4 L207.7 403.5 L223.4 407.2 L238.8 412.4 L253.5 419.1 L267.6 427.2 L280.7 436.6 L292.9 447.3 L304.0 459.1 L317.5 477.6 L329.0 499.0 L336.8 520.6 L341.5 543.0 L342.9 556.7 L325.3 556.7 L323.1 555.7 L320.6 557.1 L320.9 570.7 L320.2 573.9 L322.9 576.0 L325.3 575.1 Z"/><path d="M1042.9 417.1 L1040.5 437.4 L1036.8 453.2 L1031.6 468.5 L1024.9 483.2 L1016.8 497.3 L1007.4 510.4 L996.7 522.6 L984.9 533.7 L965.3 548.0 L945.0 558.7 L923.4 566.5 L901.0 571.3 L887.3 572.6 L887.3 555.0 L888.3 552.8 L886.9 550.3 L873.3 550.7 L870.1 549.9 L868.0 552.6 L868.9 555.0 L868.9 572.6 L864.7 572.3 L848.6 570.2 L832.8 566.5 L817.5 561.3 L802.8 554.6 L788.7 546.5 L775.6 537.1 L763.4 526.4 L752.3 514.6 L738.7 496.1 L727.3 474.7 L719.5 453.2 L714.7 430.7 L713.4 417.1 L731.0 417.1 L733.2 418.0 L735.7 416.6 L735.3 403.0 L736.1 399.9 L733.4 397.8 L731.0 398.7 L713.4 398.7 L713.7 394.4 L715.8 378.3 L719.5 362.6 L724.7 347.2 L731.4 332.5 L739.5 318.4 L748.9 305.3 L759.6 293.1 L771.4 282.0 L791.0 267.7 L811.3 257.0 L832.8 249.2 L855.3 244.5 L868.9 243.1 L868.9 260.7 L868.0 262.9 L869.4 265.4 L883.0 265.1 L886.1 265.8 L888.2 263.1 L887.3 260.7 L887.3 243.1 L891.6 243.4 L907.7 245.5 L923.4 249.2 L938.8 254.4 L953.5 261.1 L967.6 269.2 L980.7 278.6 L992.9 289.3 L1004.0 301.1 L1017.5 319.6 L1029.0 341.0 L1036.8 362.6 L1041.5 385.0 L1042.9 398.7 L1025.3 398.7 L1023.1 397.7 L1020.6 399.1 L1020.9 412.7 L1020.2 415.9 L1022.9 418.0 L1025.3 417.1 Z"/></svg></div>
-          <figcaption>TURGUT kesim planı: bir plakada 5 tabure (15 parça)</figcaption>
-        </figure>
-      </div>
-    </div>
-  </section>
-
-  <section class="bolum" id="teslimat" aria-labelledby="teslimat-bas">
-    <div class="kap">
-      <div class="bolum-bas"><h2 id="teslimat-bas">Teslimat ve iade</h2></div>
-      <div class="uclu">
-        <div><h3>Kargo</h3><p>Siparişler 5 iş günü içinde kargoya verilir. Türkiye içi kargo ücretsizdir; takip numarası e-postanıza gelir.</p></div>
-        <div><h3>Paket</h3><p>Parçalar düz, tek bir kutuda gelir. Kutu ölçüsü ve ağırlığı her ürün sayfasında yazıyor.</p></div>
-        <div><h3>İade</h3><p>Teslim aldıktan sonra 14 gün içinde sebep belirtmeden iade edebilirsiniz. <a href="#iade">İade koşulları</a></p></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="bolum" id="sorular" aria-labelledby="sorular-bas">
-    <div class="kap">
-      <div class="bolum-bas"><h2 id="sorular-bas">Sorular</h2></div>
-      <div class="sorular">
-        <details><summary>Kurulum için alet gerekiyor mu?</summary><p>TURGUT, GÜMÜŞLÜK ve YALI'da gerekmez. BİTEZ'in vidaları için alyan anahtarı kutudan çıkar. ORTAKENT'in pimlerini çakmak için bir çekiç yeterli.</p></details>
-        <details><summary>Söküp yeniden kurabilir miyim?</summary><p>Evet. Geçmelerde tutkal yok. Taşınırken parçaları ayırıp aynı kutuya geri koyabilirsiniz.</p></details>
-        <details><summary>Dış mekânda kullanılabilir mi?</summary><p>Hayır. Kontrplak ve vernik iç mekân için. Yağmur ve uzun süre doğrudan güneş yüzeye zarar verir.</p></details>
-        <details><summary>Nasıl temizlerim?</summary><p>Hafif nemli bir bezle silin, ardından kurulayın. Aşındırıcı temizlik ürünü kullanmayın.</p></details>
-        <details><summary>Ödemeyi nasıl yapıyorum?</summary><p>Kredi kartı veya banka kartıyla, iyzico'nun güvenli ödeme sayfasında. Kart bilgileriniz bize ulaşmaz. Taksit seçenekleri ödeme sayfasında görünür.</p></details>
-        <details><summary>Fatura alabilir miyim?</summary><p>Her siparişe e-arşiv fatura düzenlenir ve e-posta adresinize gönderilir. Kurumsal fatura için sipariş notuna vergi bilgilerinizi yazın.</p></details>
-      </div>
-    </div>
-  </section>
-</div>
-
-<!-- ===================== ÜRÜN ===================== -->
-<div id="g-urun" hidden></div>
-
-<!-- ===================== ÖDEME ===================== -->
-<div id="g-odeme" hidden>
+<section class="acilis" id="acilis" aria-labelledby="urun-adi">
+  <picture>
+    <source type="image/webp" srcset="img/kat-hero-800.webp 800w, img/kat-hero-1400.webp 1400w, img/kat-hero-2400.webp 2400w" sizes="100vw">
+    <img src="img/kat-hero-1400.webp" width="2720" height="1530" alt="Huş kontrplak katlanır sandalye, öğleden sonra güneşinin vurduğu sade bir odada" fetchpriority="high">
+  </picture>
   <div class="kap">
-    <a class="geri" href="#urunler">Alışverişe dön</a>
-    <div class="odeme">
-      <div>
-        <h1>Teslimat ve ödeme</h1>
-        <form class="form" id="odeme-form" novalidate>
-          <fieldset>
-            <legend>İletişim</legend>
-            <div class="alan"><label for="f-ad">Ad</label><input type="text" id="f-ad" name="ad" autocomplete="given-name" required></div>
-            <div class="alan"><label for="f-soyad">Soyad</label><input type="text" id="f-soyad" name="soyad" autocomplete="family-name" required></div>
-            <div class="alan"><label for="f-eposta">E-posta</label><input type="email" id="f-eposta" name="eposta" autocomplete="email" required></div>
-            <div class="alan"><label for="f-tel">Cep telefonu</label><input type="tel" id="f-tel" name="telefon" autocomplete="tel" inputmode="tel" placeholder="05xx xxx xx xx" required></div>
-          </fieldset>
-          <fieldset>
-            <legend>Teslimat adresi</legend>
-            <div class="alan"><label for="f-il">İl</label><input type="text" id="f-il" name="il" autocomplete="address-level1" required></div>
-            <div class="alan"><label for="f-ilce">İlçe</label><input type="text" id="f-ilce" name="ilce" autocomplete="address-level2" required></div>
-            <div class="alan tam"><label for="f-adres">Açık adres</label><textarea id="f-adres" name="adres" autocomplete="street-address" required></textarea></div>
-            <div class="alan tam"><label for="f-tckn">TC kimlik no <span class="ipucu">(isteğe bağlı, fatura için)</span></label><input type="text" id="f-tckn" name="tckn" inputmode="numeric" maxlength="11"></div>
-            <div class="alan tam"><label for="f-not">Sipariş notu <span class="ipucu">(isteğe bağlı)</span></label><input type="text" id="f-not" name="not"></div>
-          </fieldset>
-          <div class="onay">
-            <input type="checkbox" id="f-onay" name="onay" required>
-            <label for="f-onay"><a href="#on-bilgilendirme">Ön bilgilendirme formunu</a> ve <a href="#mesafeli-satis">mesafeli satış sözleşmesini</a> okudum, onaylıyorum.</label>
-          </div>
-          <p class="hata" id="form-hata" role="alert" hidden></p>
-        </form>
-      </div>
-      <aside class="siparis-ozet" aria-labelledby="ozet-bas">
-        <h2 id="ozet-bas">Sipariş özeti</h2>
-        <ul id="ozet-liste"></ul>
-        <div class="toplam-sira"><span>Ara toplam</span><span id="ozet-ara"></span></div>
-        <div class="toplam-sira"><span>Kargo</span><span>Ücretsiz</span></div>
-        <div class="toplam-sira buyuk"><span>Toplam</span><span id="ozet-toplam"></span></div>
-        <button class="dug dug-ana" type="submit" form="odeme-form" id="ode-dug" style="width:100%;margin-top:1.25rem">Kartla öde</button>
-        <p class="guven" style="margin-top:.85rem">Ödeme iyzico'nun güvenli sayfasında alınır. Kart bilgileriniz AYYO'ya ulaşmaz. Taksit seçenekleri o sayfada görünür.</p>
-        <div class="uyari" id="onizleme-uyari" role="status" hidden><strong>Bu bir önizleme, ödeme alınmadı.</strong>Site yayına alındığında bu düğme sizi iyzico'nun güvenli ödeme sayfasına götürür.</div>
-      </aside>
+    <h1 id="urun-adi"><span>Katlanır</span><span>Sandalye</span></h1>
+    <p class="giris">Açınca sandalye, katlayınca 2,4 santimlik tek bir plaka. 24&nbsp;mm huş kontrplaktan, Bodrum’daki atölyemizde kesiliyor.</p>
+    <div class="satin">
+      <span class="fiyat">5.900 TL</span>
+      <a class="dug dug-ana" href="#siparis">Sipariş ver</a>
+      <span class="not">Türkiye içi kargo ücretsiz</span>
     </div>
   </div>
-</div>
+</section>
 
-<!-- ===================== METİN / SONUÇ ===================== -->
-<div id="g-metin" hidden><div class="kap"><a class="geri" href="#">Ana sayfa</a><article class="metin-sayfa" id="metin-icerik"></article></div></div>
-<div id="g-sonuc" hidden><div class="kap"><div class="sonuc" id="sonuc-icerik"></div></div></div>
+<section class="bolum" id="tasarim" aria-labelledby="tasarim-bas" data-durum="acik">
+  <div class="kap katla">
+    <div>
+      <h2 class="h2" id="tasarim-bas">Bir hareketle açılır, bir hareketle kapanır.</h2>
+      <div class="secici" role="group" aria-label="Sandalyenin durumu">
+        <button type="button" aria-pressed="true" data-sec="acik">Açık</button>
+        <button type="button" aria-pressed="false" data-sec="katli">Katlı</button>
+      </div>
+      <div class="rakam" aria-live="polite">
+        <div data-acik><span class="sayi">86<small>cm</small></span><span class="etiket">Açıkken yükseklik</span><span class="olcu">54 × 53 cm taban, 48 cm oturma yüksekliği</span></div>
+        <div data-katli><span class="sayi">2,4<small>cm</small></span><span class="etiket">Katlıyken kalınlık</span><span class="olcu">54 × 91 cm’lik tek bir plaka</span></div>
+      </div>
+      <div class="metin">
+        <p data-acik>Yuvarlak köşeli dış çerçeve ön ayakları ve sırtlığı, kum saati biçimli iç çerçeve arka ayakları taşır. Oturak iki çerçevenin arasına yerleşir ve sandalyeyi açık tutar.</p>
+        <p data-katli>Oturağı kaldırıp çerçeveleri kapattığınızda bütün parçalar birbirinin içine girer. Sandalye kapı arkasında, dolap yanında 2,4 santim yer kaplar.</p>
+      </div>
+    </div>
+    <div class="sahne">
+      <img data-acik src="img/kat-acik-1200.webp" srcset="img/kat-acik-700.webp 700w, img/kat-acik-1200.webp 1200w" sizes="(max-width:820px) 92vw, 56vw" width="1638" height="2048" alt="Açık katlanır sandalye, stüdyo çekimi" loading="lazy" decoding="async">
+      <img data-katli src="img/kat-katli-1200.webp" srcset="img/kat-katli-700.webp 700w, img/kat-katli-1200.webp 1200w" sizes="(max-width:820px) 92vw, 56vw" width="1752" height="2190" alt="Katlanmış sandalye: iç içe geçmiş parçalardan oluşan tek bir huş plaka" loading="lazy" decoding="async">
+    </div>
+  </div>
+</section>
+
+<section class="bolum" id="malzeme" aria-labelledby="malzeme-bas">
+  <div class="kap malzeme">
+    <figure>
+      <img src="img/kat-detay-1200.webp" srcset="img/kat-detay-700.webp 700w, img/kat-detay-1200.webp 1200w, img/kat-detay-2000.webp 2000w" sizes="(max-width:820px) 92vw, 64vw" width="2496" height="1664" alt="Oturak kenarının yakın çekimi: huş kontrplağın açık ve koyu katmanları ve çelik pim başı" loading="lazy" decoding="async">
+    </figure>
+    <div>
+      <h2 class="h2" id="malzeme-bas">Kenarı da yüzü kadar güzel.</h2>
+      <p class="giris" style="margin-top:1.2rem">Huş kaplamalar kat kat preslenerek 24&nbsp;milimetrelik bir plakaya dönüşür. Kenarları yuvarlatıp mat yağla bitiriyoruz; katmanlar kesimin her yerinde görünür kalır.</p>
+      <ul>
+        <li>24 mm Baltık huş kontrplak<span>Sıkı dokulu, eğilmeye dayanıklı</span></li>
+        <li>Mat, şeffaf yağ<span>Ahşabın rengini değiştirmez, dokusunu açık bırakır</span></li>
+        <li>Paslanmaz çelik pimler<span>Çerçeveleri ve oturağı birbirine bağlar</span></li>
+        <li>CNC kesim, Bodrum<span>Her parça atölyemizde CNC ile kesilir</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="bolum" aria-labelledby="acilar-bas">
+  <div class="kap">
+    <div class="acilar-bas">
+      <h2 class="h2" id="acilar-bas">Her açıdan aynı sadelik.</h2>
+      <p class="giris" style="max-width:26em">Kumaş yok, plastik yok. Huş kontrplak ve paslanmaz çelik.</p>
+    </div>
+    <div class="acilar">
+      <figure class="yan">
+        <img src="img/kat-yan-1400.webp" srcset="img/kat-yan-800.webp 800w, img/kat-yan-1400.webp 1400w" sizes="(max-width:820px) 92vw, 56vw" width="2496" height="1664" alt="Sandalyenin yandan görünüşü: iki çerçeve ince bir A çizer" loading="lazy" decoding="async">
+        <figcaption>Yandan bakınca iki çerçeve ince bir A çizer.</figcaption>
+      </figure>
+      <figure class="arka">
+        <img src="img/kat-arka-1200.webp" srcset="img/kat-arka-700.webp 700w, img/kat-arka-1200.webp 1200w" sizes="(max-width:820px) 92vw, 40vw" width="2048" height="2048" alt="Sandalyenin arkadan görünüşü: kum saati biçimli iç çerçeve" loading="lazy" decoding="async">
+        <figcaption>Arkada kum saati biçimli iç çerçeve.</figcaption>
+      </figure>
+      <figure class="ikili">
+        <img src="img/kat-ikili-1200.webp" srcset="img/kat-ikili-700.webp 700w, img/kat-ikili-1200.webp 1200w, img/kat-ikili-2000.webp 2000w" sizes="(max-width:1400px) 92vw, 1300px" width="2496" height="1664" alt="Aynı sandalye yan yana: solda katlanmış, sağda açık" loading="lazy" decoding="async">
+        <figcaption>Aynı sandalye: solda katlı, sağda açık.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="bolum" aria-labelledby="adim-bas">
+  <div class="adimlar-dis"><div class="adimlar">
+    <div>
+      <h2 class="h2" id="adim-bas">Nasıl katlanır?</h2>
+      <p class="alt-yazi" style="margin-top:1rem">Alet gerekmez. Açmak için aynı adımları tersinden yapın.</p>
+    </div>
+    <ol>
+      <li><strong>Oturağı kaldırın</strong><p>Oturağın ön kenarından tutup yukarı doğru kaldırın.</p></li>
+      <li><strong>Çerçeveleri kapatın</strong><p>Ön ve arka çerçeveyi birbirine doğru itin; parçalar tek düzleme iner.</p></li>
+      <li><strong>Kaldırın</strong><p>Sırtlıktaki yuvadan tutup taşıyın, duvara yaslayın ya da bir askıya asın.</p></li>
+    </ol>
+  </div></div>
+</section>
+
+<section class="teras" aria-labelledby="teras-bas">
+  <img src="img/kat-teras-1400.webp" srcset="img/kat-teras-800.webp 800w, img/kat-teras-1400.webp 1400w, img/kat-teras-2400.webp 2400w" sizes="100vw" width="2720" height="1530" alt="Bodrum’da beyaz badanalı bir terasta, zeytin gölgesinde katlanır sandalye" loading="lazy" decoding="async">
+  <div class="kap">
+    <h2 id="teras-bas">Bodrum’da çizildi, Bodrum’da kesildi.</h2>
+    <p>Kireç badanalı duvarların, dar sokakların ve küçük terasların şehrinde, yer kaplamayan bir sandalye.</p>
+  </div>
+</section>
+
+<section class="bolum" aria-label="Evde kullanım">
+  <div class="kap ikiz">
+    <figure class="yemek">
+      <img src="img/kat-yemek-1600.webp" srcset="img/kat-yemek-900.webp 900w, img/kat-yemek-1600.webp 1600w" sizes="(max-width:700px) 92vw, 56vw" width="2496" height="1664" alt="Gün ışığı alan bir yemek köşesinde, yuvarlak meşe masanın yanında katlanır sandalye" loading="lazy" decoding="async">
+      <figcaption><strong>Yedek sandalye değil, asıl sandalye.</strong><span>Her gün oturmak için yapıldı; misafir gelince bir tane daha açarsınız.</span></figcaption>
+    </figure>
+    <figure class="hol">
+      <img src="img/kat-hol-900.webp" srcset="img/kat-hol-900.webp 900w, img/kat-hol-1600.webp 1600w" sizes="(max-width:700px) 92vw, 40vw" width="2720" height="1530" alt="Katlanmış sandalye, girişte askılığın yanında duvara yaslanmış" loading="lazy" decoding="async">
+      <figcaption><strong>Misafir gidince duvara yaslanır.</strong><span>Katlıyken bir kitap kalınlığında.</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="bolum" id="olculer" aria-labelledby="olcu-bas">
+  <div class="kap olculer">
+    <div>
+      <h2 class="h2" id="olcu-bas">Ölçüler ve ayrıntılar</h2>
+      <dl>
+        <dt>Açık</dt><dd>54 × 53 × 86 cm</dd>
+        <dt>Oturma yüksekliği</dt><dd>48 cm</dd>
+        <dt>Katlı</dt><dd>54 × 91 × 2,4 cm</dd>
+        <dt>Malzeme</dt><dd>24 mm Baltık huş kontrplak</dd>
+        <dt>Yüzey</dt><dd>Mat, şeffaf yağ</dd>
+        <dt>Bağlantı</dt><dd>Paslanmaz çelik pimler</dd>
+        <dt>Teslimat</dt><dd>Kurulu ve katlı, düz kutuda</dd>
+        <dt>Garanti</dt><dd>2 yıl</dd>
+      </dl>
+    </div>
+    <figure class="cizim" style="margin:0">
+      <svg viewBox="0 0 648 473" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="cizim-bas">
+<title id="cizim-bas">Önden ve yandan ölçü çizimi: genişlik 54 cm, derinlik 53 cm, yükseklik 86 cm, oturma yüksekliği 48 cm</title>
+<g fill="none" stroke="currentColor" stroke-width="1.1" stroke-linejoin="round"><path d="M40.0 79.3 L40.8 71.6 L43.2 64.2 L46.0 59.0 L50.9 52.8 L57.0 47.6 L64.0 43.6 L69.8 41.5 L77.9 40.0 L228.9 40.0 L235.0 41.0 L239.0 42.1 L242.8 43.6 L248.1 46.5 L254.5 51.4 L257.3 54.3 L260.8 59.0 L262.8 62.4 L265.0 67.9 L266.3 73.5 L266.8 79.3 L266.8 365.3 L266.3 369.2 L265.0 374.8 L261.8 382.0 L258.5 386.9 L255.9 389.9 L251.5 393.9 L248.2 396.2 L244.6 398.2 L238.9 400.6 L233.0 402.1 L226.8 402.8 L79.9 402.8 L73.8 402.1 L69.8 401.2 L64.1 399.1 L60.4 397.3 L55.4 393.9 L52.3 391.3 L49.5 388.4 L46.0 383.7 L43.2 378.5 L41.8 374.8 L40.5 369.2 L40.0 363.4 L40.0 79.3 Z M58.6 92.6 L58.6 206.2 L59.3 207.2 L60.5 207.7 L82.5 207.7 L82.5 215.2 L84.9 215.2 L84.9 207.7 L88.7 207.9 L89.6 208.6 L90.0 209.7 L90.0 219.7 L89.6 220.8 L58.5 250.0 L58.5 361.6 L59.4 367.5 L61.6 372.1 L64.9 376.1 L69.1 379.2 L74.0 381.2 L79.3 382.0 L226.5 382.1 L232.9 381.2 L238.7 378.6 L242.6 375.4 L245.2 372.1 L247.4 367.5 L248.3 362.6 L248.3 250.0 L217.2 220.8 L216.8 219.7 L216.8 209.6 L217.2 208.6 L218.1 207.8 L221.9 207.7 L221.9 215.2 L224.3 215.2 L224.3 207.7 L246.3 207.7 L247.5 207.2 L248.2 206.2 L248.3 93.2 L248.0 92.0 L247.1 91.2 L245.8 90.9 L202.2 90.9 L189.0 94.1 L177.6 96.2 L165.0 97.6 L152.4 98.0 L139.8 97.4 L128.3 96.1 L116.9 93.9 L104.8 90.9 L61.0 90.9 L59.5 91.3 L58.6 92.6 Z M151.9 72.8 L150.7 73.7 L150.1 75.0 L150.1 81.5 L151.5 83.5 L154.1 84.0 L155.7 83.2 L156.7 81.7 L156.7 75.0 L156.1 73.7 L154.9 72.8 L153.4 72.5 L151.9 72.8 Z M40.8 371.1 L40.8 371.1 L40.8 371.1 L40.8 371.1 Z M41.3 373.0 L41.3 373.0 L41.3 373.0 L41.3 373.0 Z M41.8 374.9 L41.8 374.9 L41.8 374.9 L41.8 374.9 Z M42.4 376.7 L42.4 376.7 L42.4 376.7 L42.4 376.7 Z M42.5 376.7 L42.5 376.7 L42.5 376.7 L42.5 376.7 Z M43.2 378.5 L43.2 378.5 L43.2 378.5 L43.2 378.5 Z M44.0 380.3 L44.0 380.3 L44.0 380.3 L44.0 380.3 Z M44.9 382.0 L44.9 382.0 L44.9 382.0 L44.9 382.0 Z M45.0 382.0 L45.0 382.0 L45.0 382.0 L45.0 382.0 Z M46.0 383.7 L46.0 383.7 L46.0 383.7 L46.0 383.7 Z M47.1 385.4 L47.1 385.4 L47.1 385.4 L47.1 385.4 Z M49.5 388.4 L49.5 388.4 L49.5 388.4 L49.5 388.4 Z M50.9 389.9 L50.9 389.9 L50.9 389.9 L50.9 389.9 Z M52.3 391.3 L52.3 391.3 L52.3 391.3 L52.3 391.3 Z M52.3 391.3 L52.3 391.3 L52.3 391.3 L52.3 391.3 Z M55.3 393.9 L55.3 393.9 L55.3 393.9 L55.3 393.9 Z M55.4 393.9 L55.4 393.9 L55.4 393.9 L55.4 393.9 Z M69.8 401.2 L69.8 401.2 L69.8 401.2 L69.8 401.2 Z M226.9 402.8 L226.9 402.8 L226.9 402.8 L226.9 402.8 Z M231.0 402.4 L231.0 402.4 L231.0 402.4 L231.0 402.4 Z M233.0 402.1 L233.0 402.1 L233.0 402.1 L233.0 402.1 Z M235.0 401.7 L235.0 401.7 L235.0 401.7 L235.0 401.7 Z M235.0 401.7 L235.0 401.7 L235.0 401.7 L235.0 401.7 Z M237.0 401.2 L237.0 401.2 L237.0 401.2 L237.0 401.2 Z M242.8 399.1 L242.8 399.1 L242.8 399.1 L242.8 399.1 Z M244.6 398.2 L244.6 398.2 L244.6 398.2 L244.6 398.2 Z M246.4 397.3 L246.4 397.3 L246.4 397.3 L246.4 397.3 Z M248.2 396.2 L248.2 396.2 L248.2 396.2 L248.2 396.2 Z M249.8 395.1 L249.8 395.1 L249.8 395.1 L249.8 395.1 Z M249.8 395.1 L249.8 395.1 L249.8 395.1 L249.8 395.1 Z M253.0 392.7 L253.0 392.7 L253.0 392.7 L253.0 392.7 Z M253.0 392.6 L253.0 392.6 L253.0 392.6 L253.0 392.6 Z M254.5 391.3 L254.5 391.3 L254.5 391.3 L254.5 391.3 Z M254.5 391.3 L254.5 391.3 L254.5 391.3 L254.5 391.3 Z M255.9 389.9 L255.9 389.9 L255.9 389.9 L255.9 389.9 Z M257.2 388.5 L257.2 388.5 L257.2 388.5 L257.2 388.5 Z M257.3 388.4 L257.3 388.4 L257.3 388.4 L257.3 388.4 Z M258.5 386.9 L258.5 386.9 L258.5 386.9 L258.5 386.9 Z M258.5 386.9 L258.5 386.9 L258.5 386.9 L258.5 386.9 Z M259.7 385.4 L259.7 385.4 L259.7 385.4 L259.7 385.4 Z M259.7 385.3 L259.7 385.3 L259.7 385.3 L259.7 385.3 Z M260.8 383.7 L260.8 383.7 L260.8 383.7 L260.8 383.7 Z M261.8 382.0 L261.8 382.0 L261.8 382.0 L261.8 382.0 Z M261.9 382.0 L261.9 382.0 L261.9 382.0 L261.9 382.0 Z M262.8 380.3 L262.8 380.3 L262.8 380.3 L262.8 380.3 Z M264.3 376.7 L264.3 376.7 L264.3 376.7 L264.3 376.7 Z M264.4 376.7 L264.4 376.7 L264.4 376.7 L264.4 376.7 Z M265.5 373.0 L265.5 373.0 L265.5 373.0 L265.5 373.0 Z M265.5 373.0 L265.5 373.0 L265.5 373.0 L265.5 373.0 Z M266.3 369.2 L266.3 369.2 L266.3 369.2 L266.3 369.2 Z M266.7 365.4 L266.7 365.4 L266.7 365.4 L266.7 365.4 Z M266.6 75.4 L266.6 75.4 L266.6 75.4 L266.6 75.4 Z M266.0 71.6 L266.0 71.6 L266.0 71.6 L266.0 71.6 Z M265.5 69.7 L265.5 69.7 L265.5 69.7 L265.5 69.7 Z M265.0 67.8 L265.0 67.8 L265.0 67.8 L265.0 67.8 Z M264.4 66.0 L264.4 66.0 L264.4 66.0 L264.4 66.0 Z M264.3 66.0 L264.3 66.0 L264.3 66.0 L264.3 66.0 Z M263.6 64.2 L263.6 64.2 L263.6 64.2 L263.6 64.2 Z M262.8 62.4 L262.8 62.4 L262.8 62.4 L262.8 62.4 Z M262.8 62.4 L262.8 62.4 L262.8 62.4 L262.8 62.4 Z M261.9 60.7 L261.9 60.7 L261.9 60.7 L261.9 60.7 Z M261.8 60.7 L261.8 60.7 L261.8 60.7 L261.8 60.7 Z M259.7 57.4 L259.7 57.4 L259.7 57.4 L259.7 57.4 Z M259.7 57.4 L259.7 57.4 L259.7 57.4 L259.7 57.4 Z M257.3 54.3 L257.3 54.3 L257.3 54.3 L257.3 54.3 Z M257.2 54.2 L257.2 54.2 L257.2 54.2 L257.2 54.2 Z M254.5 51.4 L254.5 51.4 L254.5 51.4 L254.5 51.4 Z M254.5 51.4 L254.5 51.4 L254.5 51.4 L254.5 51.4 Z M253.0 50.1 L253.0 50.1 L253.0 50.1 L253.0 50.1 Z M253.0 50.0 L253.0 50.0 L253.0 50.0 L253.0 50.0 Z M251.4 48.8 L251.4 48.8 L251.4 48.8 L251.4 48.8 Z M249.8 47.6 L249.8 47.6 L249.8 47.6 L249.8 47.6 Z M249.8 47.6 L249.8 47.6 L249.8 47.6 L249.8 47.6 Z M248.2 46.5 L248.2 46.5 L248.2 46.5 L248.2 46.5 Z M248.1 46.5 L248.1 46.5 L248.1 46.5 L248.1 46.5 Z M244.6 44.5 L244.6 44.5 L244.6 44.5 L244.6 44.5 Z M244.6 44.5 L244.6 44.5 L244.6 44.5 L244.6 44.5 Z M242.8 43.6 L242.8 43.6 L242.8 43.6 L242.8 43.6 Z M242.7 43.6 L242.7 43.6 L242.7 43.6 L242.7 43.6 Z M240.8 42.8 L240.8 42.8 L240.8 42.8 L240.8 42.8 Z M239.0 42.1 L239.0 42.1 L239.0 42.1 L239.0 42.1 Z M238.9 42.1 L238.9 42.1 L238.9 42.1 L238.9 42.1 Z M237.0 41.5 L237.0 41.5 L237.0 41.5 L237.0 41.5 Z M237.0 41.5 L237.0 41.5 L237.0 41.5 L237.0 41.5 Z M235.0 41.0 L235.0 41.0 L235.0 41.0 L235.0 41.0 Z M235.0 41.0 L235.0 41.0 L235.0 41.0 L235.0 41.0 Z M233.0 40.6 L233.0 40.6 L233.0 40.6 L233.0 40.6 Z M233.0 40.6 L233.0 40.6 L233.0 40.6 L233.0 40.6 Z M231.0 40.3 L231.0 40.3 L231.0 40.3 L231.0 40.3 Z M230.9 40.3 L230.9 40.3 L230.9 40.3 L230.9 40.3 Z M226.9 39.9 L226.9 39.9 L226.9 39.9 L226.9 39.9 Z M226.8 39.9 L226.8 39.9 L226.8 39.9 L226.8 39.9 Z M75.9 40.3 L75.9 40.3 L75.9 40.3 L75.9 40.3 Z M75.8 40.3 L75.8 40.3 L75.8 40.3 L75.8 40.3 Z M71.8 41.0 L71.8 41.0 L71.8 41.0 L71.8 41.0 Z M71.8 41.0 L71.8 41.0 L71.8 41.0 L71.8 41.0 Z M69.8 41.5 L69.8 41.5 L69.8 41.5 L69.8 41.5 Z M69.8 41.5 L69.8 41.5 L69.8 41.5 L69.8 41.5 Z M67.9 42.1 L67.9 42.1 L67.9 42.1 L67.9 42.1 Z M67.8 42.1 L67.8 42.1 L67.8 42.1 L67.8 42.1 Z M66.0 42.8 L66.0 42.8 L66.0 42.8 L66.0 42.8 Z M64.0 43.6 L64.0 43.6 L64.0 43.6 L64.0 43.6 Z M60.4 45.5 L60.4 45.5 L60.4 45.5 L60.4 45.5 Z M58.7 46.5 L58.7 46.5 L58.7 46.5 L58.7 46.5 Z M57.0 47.6 L57.0 47.6 L57.0 47.6 L57.0 47.6 Z M55.4 48.8 L55.4 48.8 L55.4 48.8 L55.4 48.8 Z M53.8 50.1 L53.8 50.1 L53.8 50.1 L53.8 50.1 Z M52.3 51.4 L52.3 51.4 L52.3 51.4 L52.3 51.4 Z M52.3 51.4 L52.3 51.4 L52.3 51.4 L52.3 51.4 Z M49.6 54.2 L49.6 54.2 L49.6 54.2 L49.6 54.2 Z M49.5 54.3 L49.5 54.3 L49.5 54.3 L49.5 54.3 Z M48.3 55.8 L48.3 55.8 L48.3 55.8 L48.3 55.8 Z M48.3 55.8 L48.3 55.8 L48.3 55.8 L48.3 55.8 Z M46.0 59.0 L46.0 59.0 L46.0 59.0 L46.0 59.0 Z M46.0 59.0 L46.0 59.0 L46.0 59.0 L46.0 59.0 Z M45.0 60.7 L45.0 60.7 L45.0 60.7 L45.0 60.7 Z M43.2 64.2 L43.2 64.2 L43.2 64.2 L43.2 64.2 Z M43.2 64.2 L43.2 64.2 L43.2 64.2 L43.2 64.2 Z M42.5 66.0 L42.5 66.0 L42.5 66.0 L42.5 66.0 Z M42.4 66.0 L42.4 66.0 L42.4 66.0 L42.4 66.0 Z M41.3 69.7 L41.3 69.7 L41.3 69.7 L41.3 69.7 Z M41.3 69.7 L41.3 69.7 L41.3 69.7 L41.3 69.7 Z M44.9 60.7 L44.9 60.7 L44.9 60.7 L44.9 60.7 Z M55.3 48.8 L55.3 48.8 L55.3 48.8 L55.3 48.8 Z M58.6 46.5 L58.6 46.5 L58.6 46.5 L58.6 46.5 Z M65.9 42.8 L65.9 42.8 L65.9 42.8 L65.9 42.8 Z M79.9 39.9 L79.9 39.9 L79.9 39.9 L79.9 39.9 Z M75.9 402.5 L75.9 402.5 L75.9 402.5 L75.9 402.5 Z M71.8 401.7 L71.8 401.7 L71.8 401.7 L71.8 401.7 Z M67.9 400.6 L67.9 400.6 L67.9 400.6 L67.9 400.6 Z M66.0 399.9 L66.0 399.9 L66.0 399.9 L66.0 399.9 Z M62.2 398.2 L62.2 398.2 L62.2 398.2 L62.2 398.2 Z M58.7 396.2 L58.7 396.2 L58.7 396.2 L58.7 396.2 Z M40.2 367.3 L40.2 367.3 L40.2 367.3 L40.2 367.3 Z M88.0 207.7 L88.0 207.7 L88.0 207.7 L88.0 207.7 Z M88.1 207.7 L88.1 207.7 L88.1 207.7 L88.1 207.7 Z M88.1 207.7 L88.1 207.7 L88.1 207.7 L88.1 207.7 Z M88.2 207.7 L88.2 207.7 L88.2 207.7 L88.2 207.7 Z M88.2 207.7 L88.2 207.7 L88.2 207.7 L88.2 207.7 Z M88.3 207.7 L88.3 207.7 L88.3 207.7 L88.3 207.7 Z M88.3 207.7 L88.3 207.7 L88.3 207.7 L88.3 207.7 Z M88.4 207.8 L88.4 207.8 L88.4 207.8 L88.4 207.8 Z M88.4 207.8 L88.4 207.8 L88.4 207.8 L88.4 207.8 Z M88.5 207.8 L88.5 207.8 L88.5 207.8 L88.5 207.8 Z M88.5 207.8 L88.5 207.8 L88.5 207.8 L88.5 207.8 Z M88.6 207.8 L88.6 207.8 L88.6 207.8 L88.6 207.8 Z M88.6 207.8 L88.6 207.8 L88.6 207.8 L88.6 207.8 Z M88.7 207.8 L88.7 207.8 L88.7 207.8 L88.7 207.8 Z M88.7 207.9 L88.7 207.9 L88.7 207.9 L88.7 207.9 Z M88.8 207.9 L88.8 207.9 L88.8 207.9 L88.8 207.9 Z M88.8 207.9 L88.8 207.9 L88.8 207.9 L88.8 207.9 Z M88.8 207.9 L88.8 207.9 L88.8 207.9 L88.8 207.9 Z M88.9 207.9 L88.9 207.9 L88.9 207.9 L88.9 207.9 Z M88.9 208.0 L88.9 208.0 L88.9 208.0 L88.9 208.0 Z M89.0 208.0 L89.0 208.0 L89.0 208.0 L89.0 208.0 Z M89.0 208.0 L89.0 208.0 L89.0 208.0 L89.0 208.0 Z M89.1 208.0 L89.1 208.0 L89.1 208.0 L89.1 208.0 Z M89.1 208.1 L89.1 208.1 L89.1 208.1 L89.1 208.1 Z M89.2 208.1 L89.2 208.1 L89.2 208.1 L89.2 208.1 Z M89.2 208.1 L89.2 208.1 L89.2 208.1 L89.2 208.1 Z M89.2 208.2 L89.2 208.2 L89.2 208.2 L89.2 208.2 Z M89.3 208.2 L89.3 208.2 L89.3 208.2 L89.3 208.2 Z M89.3 208.2 L89.3 208.2 L89.3 208.2 L89.3 208.2 Z M89.3 208.3 L89.3 208.3 L89.3 208.3 L89.3 208.3 Z M89.4 208.3 L89.4 208.3 L89.4 208.3 L89.4 208.3 Z M89.5 208.4 L89.5 208.4 L89.5 208.4 L89.5 208.4 Z M89.5 208.4 L89.5 208.4 L89.5 208.4 L89.5 208.4 Z M89.6 208.6 L89.6 208.6 L89.6 208.6 L89.6 208.6 Z M89.6 208.6 L89.6 208.6 L89.6 208.6 L89.6 208.6 Z M89.7 208.7 L89.7 208.7 L89.7 208.7 L89.7 208.7 Z M89.7 208.7 L89.7 208.7 L89.7 208.7 L89.7 208.7 Z M89.7 208.8 L89.7 208.8 L89.7 208.8 L89.7 208.8 Z M89.8 208.8 L89.8 208.8 L89.8 208.8 L89.8 208.8 Z M89.8 208.8 L89.8 208.8 L89.8 208.8 L89.8 208.8 Z M89.8 208.9 L89.8 208.9 L89.8 208.9 L89.8 208.9 Z M89.9 209.0 L89.9 209.0 L89.9 209.0 L89.9 209.0 Z M89.9 209.1 L89.9 209.1 L89.9 209.1 L89.9 209.1 Z M89.9 209.2 L89.9 209.2 L89.9 209.2 L89.9 209.2 Z M89.9 209.3 L89.9 209.3 L89.9 209.3 L89.9 209.3 Z M90.0 209.5 L90.0 209.5 L90.0 209.5 L90.0 209.5 Z M90.0 219.9 L90.0 219.9 L90.0 219.9 L90.0 219.9 Z M89.9 220.1 L89.9 220.1 L89.9 220.1 L89.9 220.1 Z M89.9 220.1 L89.9 220.1 L89.9 220.1 L89.9 220.1 Z M89.9 220.3 L89.9 220.3 L89.9 220.3 L89.9 220.3 Z M89.8 220.3 L89.8 220.3 L89.8 220.3 L89.8 220.3 Z M89.8 220.4 L89.8 220.4 L89.8 220.4 L89.8 220.4 Z M89.8 220.5 L89.8 220.5 L89.8 220.5 L89.8 220.5 Z M89.7 220.6 L89.7 220.6 L89.7 220.6 L89.7 220.6 Z M89.7 220.6 L89.7 220.6 L89.7 220.6 L89.7 220.6 Z M89.7 220.7 L89.7 220.7 L89.7 220.7 L89.7 220.7 Z M89.6 220.7 L89.6 220.7 L89.6 220.7 L89.6 220.7 Z M89.6 220.7 L89.6 220.7 L89.6 220.7 L89.6 220.7 Z M89.6 220.8 L89.6 220.8 L89.6 220.8 L89.6 220.8 Z M89.6 220.8 L89.6 220.8 L89.6 220.8 L89.6 220.8 Z M89.5 220.9 L89.5 220.9 L89.5 220.9 L89.5 220.9 Z M89.5 220.9 L89.5 220.9 L89.5 220.9 L89.5 220.9 Z M89.5 220.9 L89.5 220.9 L89.5 220.9 L89.5 220.9 Z M89.4 221.0 L89.4 221.0 L89.4 221.0 L89.4 221.0 Z M89.4 221.0 L89.4 221.0 L89.4 221.0 L89.4 221.0 Z M217.3 220.9 L217.3 220.9 L217.3 220.9 L217.3 220.9 Z M217.3 220.9 L217.3 220.9 L217.3 220.9 L217.3 220.9 Z M217.2 220.8 L217.2 220.8 L217.2 220.8 L217.2 220.8 Z M217.1 220.6 L217.1 220.6 L217.1 220.6 L217.1 220.6 Z M217.1 220.6 L217.1 220.6 L217.1 220.6 L217.1 220.6 Z M217.0 220.4 L217.0 220.4 L217.0 220.4 L217.0 220.4 Z M217.0 220.4 L217.0 220.4 L217.0 220.4 L217.0 220.4 Z M216.9 220.3 L216.9 220.3 L216.9 220.3 L216.9 220.3 Z M216.9 220.2 L216.9 220.2 L216.9 220.2 L216.9 220.2 Z M216.9 220.0 L216.9 220.0 L216.9 220.0 L216.9 220.0 Z M216.8 219.9 L216.8 219.9 L216.8 219.9 L216.8 219.9 Z M216.8 219.8 L216.8 219.8 L216.8 219.8 L216.8 219.8 Z M216.8 209.5 L216.8 209.5 L216.8 209.5 L216.8 209.5 Z M216.8 209.4 L216.8 209.4 L216.8 209.4 L216.8 209.4 Z M216.9 209.2 L216.9 209.2 L216.9 209.2 L216.9 209.2 Z M216.9 209.2 L216.9 209.2 L216.9 209.2 L216.9 209.2 Z M216.9 209.0 L216.9 209.0 L216.9 209.0 L216.9 209.0 Z M217.0 209.0 L217.0 209.0 L217.0 209.0 L217.0 209.0 Z M217.0 208.9 L217.0 208.9 L217.0 208.9 L217.0 208.9 Z M217.0 208.9 L217.0 208.9 L217.0 208.9 L217.0 208.9 Z M217.0 208.8 L217.0 208.8 L217.0 208.8 L217.0 208.8 Z M217.1 208.7 L217.1 208.7 L217.1 208.7 L217.1 208.7 Z M217.1 208.7 L217.1 208.7 L217.1 208.7 L217.1 208.7 Z M217.2 208.6 L217.2 208.6 L217.2 208.6 L217.2 208.6 Z M217.2 208.5 L217.2 208.5 L217.2 208.5 L217.2 208.5 Z M217.3 208.4 L217.3 208.4 L217.3 208.4 L217.3 208.4 Z M217.5 208.3 L217.5 208.3 L217.5 208.3 L217.5 208.3 Z M217.5 208.2 L217.5 208.2 L217.5 208.2 L217.5 208.2 Z M217.5 208.2 L217.5 208.2 L217.5 208.2 L217.5 208.2 Z M217.6 208.2 L217.6 208.2 L217.6 208.2 L217.6 208.2 Z M217.6 208.1 L217.6 208.1 L217.6 208.1 L217.6 208.1 Z M217.6 208.1 L217.6 208.1 L217.6 208.1 L217.6 208.1 Z M217.7 208.1 L217.7 208.1 L217.7 208.1 L217.7 208.1 Z M217.7 208.0 L217.7 208.0 L217.7 208.0 L217.7 208.0 Z M217.8 208.0 L217.8 208.0 L217.8 208.0 L217.8 208.0 Z M217.8 208.0 L217.8 208.0 L217.8 208.0 L217.8 208.0 Z M217.9 208.0 L217.9 208.0 L217.9 208.0 L217.9 208.0 Z M217.9 207.9 L217.9 207.9 L217.9 207.9 L217.9 207.9 Z M218.0 207.9 L218.0 207.9 L218.0 207.9 L218.0 207.9 Z M218.0 207.9 L218.0 207.9 L218.0 207.9 L218.0 207.9 Z M218.0 207.9 L218.0 207.9 L218.0 207.9 L218.0 207.9 Z M218.1 207.9 L218.1 207.9 L218.1 207.9 L218.1 207.9 Z M218.1 207.8 L218.1 207.8 L218.1 207.8 L218.1 207.8 Z M218.2 207.8 L218.2 207.8 L218.2 207.8 L218.2 207.8 Z M218.2 207.8 L218.2 207.8 L218.2 207.8 L218.2 207.8 Z M218.3 207.8 L218.3 207.8 L218.3 207.8 L218.3 207.8 Z M218.3 207.8 L218.3 207.8 L218.3 207.8 L218.3 207.8 Z M218.4 207.8 L218.4 207.8 L218.4 207.8 L218.4 207.8 Z M218.4 207.8 L218.4 207.8 L218.4 207.8 L218.4 207.8 Z M218.5 207.7 L218.5 207.7 L218.5 207.7 L218.5 207.7 Z M218.5 207.7 L218.5 207.7 L218.5 207.7 L218.5 207.7 Z M218.6 207.7 L218.6 207.7 L218.6 207.7 L218.6 207.7 Z M218.6 207.7 L218.6 207.7 L218.6 207.7 L218.6 207.7 Z M218.7 207.7 L218.7 207.7 L218.7 207.7 L218.7 207.7 Z M218.7 207.7 L218.7 207.7 L218.7 207.7 L218.7 207.7 Z M218.8 207.7 L218.8 207.7 L218.8 207.7 L218.8 207.7 Z M218.8 207.7 L218.8 207.7 L218.8 207.7 L218.8 207.7 Z M150.0 80.9 L151.0 83.1 L153.4 84.0 L154.7 83.8 L155.8 83.1 L156.8 80.9 L156.7 84.8 L155.9 86.5 L154.7 87.2 L153.4 87.5 L152.1 87.2 L151.0 86.6 L150.1 84.8 L150.0 80.9 Z M151.8 87.1 L151.8 87.1 L151.8 87.1 L151.8 87.1 Z M151.5 87.0 L151.5 87.0 L151.5 87.0 L151.5 87.0 Z M156.7 84.7 L156.7 84.7 L156.7 84.7 L156.7 84.7 Z M150.0 75.6 L150.1 71.7 L151.0 70.0 L152.1 69.3 L153.4 69.0 L154.7 69.3 L155.9 70.1 L156.7 71.7 L156.8 75.6 L155.8 73.4 L154.7 72.7 L153.4 72.5 L151.0 73.4 L150.0 75.6 Z M151.5 69.6 L151.5 69.6 L151.5 69.6 L151.5 69.6 Z M151.8 69.4 L151.8 69.4 L151.8 69.4 L151.8 69.4 Z M153.4 69.0 L153.4 69.0 L153.4 69.0 L153.4 69.0 Z M156.7 71.9 L156.7 71.9 L156.7 71.9 L156.7 71.9 Z M50.5 104.7 L50.5 98.9 L58.5 98.8 L58.5 89.8 L58.5 89.5 L59.2 88.1 L60.7 87.4 L104.8 87.4 L117.8 90.7 L129.2 92.8 L140.8 94.0 L153.4 94.5 L165.0 94.1 L177.6 92.8 L189.0 90.7 L202.0 87.4 L245.8 87.4 L247.1 87.7 L248.3 89.5 L248.3 89.8 L248.3 98.8 L256.3 98.9 L256.3 104.7 L248.3 104.7 L248.3 209.2 L248.1 210.1 L247.4 210.8 L246.3 211.1 L224.3 211.1 L224.3 207.7 L246.3 207.7 L247.6 207.2 L248.3 206.1 L248.3 93.2 L248.0 92.0 L247.1 91.2 L245.8 90.9 L202.0 90.9 L189.0 94.1 L177.6 96.2 L166.0 97.5 L153.4 98.0 L141.8 97.6 L129.2 96.2 L117.8 94.1 L104.6 90.9 L61.0 90.9 L59.5 91.3 L58.5 93.2 L58.5 206.1 L59.2 207.2 L60.5 207.7 L82.5 207.7 L82.5 211.1 L60.5 211.1 L59.3 210.7 L58.6 209.7 L58.5 209.2 L58.5 104.7 L50.5 104.7 Z M59.8 211.0 L59.8 211.0 L59.8 211.0 L59.8 211.0 Z M60.0 211.1 L60.0 211.1 L60.0 211.1 L60.0 211.1 Z M60.6 211.1 L60.6 211.1 L60.6 211.1 L60.6 211.1 Z M246.2 211.1 L246.2 211.1 L246.2 211.1 L246.2 211.1 Z M248.3 209.4 L248.3 209.4 L248.3 209.4 L248.3 209.4 Z M201.0 87.6 L201.0 87.6 L201.0 87.6 L201.0 87.6 Z M58.5 361.5 L58.9 365.5 L60.1 369.4 L62.1 372.9 L64.8 376.0 L68.1 378.6 L71.9 380.5 L76.0 381.7 L80.3 382.1 L228.7 382.0 L231.8 381.4 L235.8 380.1 L241.2 376.7 L244.1 373.7 L246.6 369.4 L247.9 365.6 L248.3 361.5 L248.3 365.0 L247.9 368.9 L247.0 372.0 L245.2 375.5 L242.7 378.7 L239.5 381.4 L236.7 383.1 L232.9 384.6 L229.6 385.3 L80.3 385.5 L76.0 385.1 L71.0 383.6 L67.3 381.4 L63.5 378.0 L61.1 374.7 L59.4 370.9 L58.6 367.0 L58.5 361.5 Z M248.2 367.0 L248.2 367.0 L248.2 367.0 L248.2 367.0 Z M248.2 367.1 L248.2 367.1 L248.2 367.1 L248.2 367.1 Z M248.1 368.1 L248.1 368.1 L248.1 368.1 L248.1 368.1 Z M247.9 368.9 L247.9 368.9 L247.9 368.9 L247.9 368.9 Z M247.9 369.0 L247.9 369.0 L247.9 369.0 L247.9 369.0 Z M247.4 370.9 L247.4 370.9 L247.4 370.9 L247.4 370.9 Z M247.4 371.0 L247.4 371.0 L247.4 371.0 L247.4 371.0 Z M247.1 371.9 L247.1 371.9 L247.1 371.9 L247.1 371.9 Z M247.0 372.0 L247.0 372.0 L247.0 372.0 L247.0 372.0 Z M246.7 372.8 L246.7 372.8 L246.7 372.8 L246.7 372.8 Z M246.6 372.9 L246.6 372.9 L246.6 372.9 L246.6 372.9 Z M246.2 373.7 L246.2 373.7 L246.2 373.7 L246.2 373.7 Z M246.2 373.8 L246.2 373.8 L246.2 373.8 L246.2 373.8 Z M245.8 374.6 L245.8 374.6 L245.8 374.6 L245.8 374.6 Z M245.7 374.7 L245.7 374.7 L245.7 374.7 L245.7 374.7 Z M245.2 375.5 L245.2 375.5 L245.2 375.5 L245.2 375.5 Z M245.2 375.6 L245.2 375.6 L245.2 375.6 L245.2 375.6 Z M244.1 377.2 L244.1 377.2 L244.1 377.2 L244.1 377.2 Z M244.0 377.3 L244.0 377.3 L244.0 377.3 L244.0 377.3 Z M243.4 378.0 L243.4 378.0 L243.4 378.0 L243.4 378.0 Z M243.3 378.0 L243.3 378.0 L243.3 378.0 L243.3 378.0 Z M242.0 379.5 L242.0 379.5 L242.0 379.5 L242.0 379.5 Z M241.9 379.5 L241.9 379.5 L241.9 379.5 L241.9 379.5 Z M241.2 380.2 L241.2 380.2 L241.2 380.2 L241.2 380.2 Z M241.1 380.2 L241.1 380.2 L241.1 380.2 L241.1 380.2 Z M240.4 380.8 L240.4 380.8 L240.4 380.8 L240.4 380.8 Z M240.3 380.9 L240.3 380.9 L240.3 380.9 L240.3 380.9 Z M239.5 381.4 L239.5 381.4 L239.5 381.4 L239.5 381.4 Z M239.4 381.5 L239.4 381.5 L239.4 381.5 L239.4 381.5 Z M238.7 382.0 L238.7 382.0 L238.7 382.0 L238.7 382.0 Z M238.6 382.1 L238.6 382.1 L238.6 382.1 L238.6 382.1 Z M237.8 382.6 L237.8 382.6 L237.8 382.6 L237.8 382.6 Z M237.7 382.6 L237.7 382.6 L237.7 382.6 L237.7 382.6 Z M236.8 383.1 L236.8 383.1 L236.8 383.1 L236.8 383.1 Z M236.7 383.1 L236.7 383.1 L236.7 383.1 L236.7 383.1 Z M235.9 383.5 L235.9 383.5 L235.9 383.5 L235.9 383.5 Z M235.8 383.6 L235.8 383.6 L235.8 383.6 L235.8 383.6 Z M234.9 383.9 L234.9 383.9 L234.9 383.9 L234.9 383.9 Z M234.8 384.0 L234.8 384.0 L234.8 384.0 L234.8 384.0 Z M233.9 384.3 L233.9 384.3 L233.9 384.3 L233.9 384.3 Z M233.8 384.3 L233.8 384.3 L233.8 384.3 L233.8 384.3 Z M232.9 384.6 L232.9 384.6 L232.9 384.6 L232.9 384.6 Z M232.8 384.6 L232.8 384.6 L232.8 384.6 L232.8 384.6 Z M231.8 384.9 L231.8 384.9 L231.8 384.9 L231.8 384.9 Z M231.7 384.9 L231.7 384.9 L231.7 384.9 L231.7 384.9 Z M230.8 385.1 L230.8 385.1 L230.8 385.1 L230.8 385.1 Z M230.7 385.1 L230.7 385.1 L230.7 385.1 L230.7 385.1 Z M229.7 385.3 L229.7 385.3 L229.7 385.3 L229.7 385.3 Z M229.6 385.3 L229.6 385.3 L229.6 385.3 L229.6 385.3 Z M227.6 385.5 L227.6 385.5 L227.6 385.5 L227.6 385.5 Z M227.5 385.5 L227.5 385.5 L227.5 385.5 L227.5 385.5 Z M79.2 385.5 L79.2 385.5 L79.2 385.5 L79.2 385.5 Z M77.2 385.3 L77.2 385.3 L77.2 385.3 L77.2 385.3 Z M77.1 385.3 L77.1 385.3 L77.1 385.3 L77.1 385.3 Z M75.1 384.9 L75.1 384.9 L75.1 384.9 L75.1 384.9 Z M75.0 384.9 L75.0 384.9 L75.0 384.9 L75.0 384.9 Z M73.9 384.6 L73.9 384.6 L73.9 384.6 L73.9 384.6 Z M73.0 384.3 L73.0 384.3 L73.0 384.3 L73.0 384.3 Z M72.9 384.3 L72.9 384.3 L72.9 384.3 L72.9 384.3 Z M72.0 384.0 L72.0 384.0 L72.0 384.0 L72.0 384.0 Z M71.9 383.9 L71.9 383.9 L71.9 383.9 L71.9 383.9 Z M71.0 383.6 L71.0 383.6 L71.0 383.6 L71.0 383.6 Z M70.9 383.5 L70.9 383.5 L70.9 383.5 L70.9 383.5 Z M70.1 383.1 L70.1 383.1 L70.1 383.1 L70.1 383.1 Z M69.0 382.6 L69.0 382.6 L69.0 382.6 L69.0 382.6 Z M68.2 382.1 L68.2 382.1 L68.2 382.1 L68.2 382.1 Z M68.1 382.0 L68.1 382.0 L68.1 382.0 L68.1 382.0 Z M67.4 381.5 L67.4 381.5 L67.4 381.5 L67.4 381.5 Z M67.3 381.4 L67.3 381.4 L67.3 381.4 L67.3 381.4 Z M66.5 380.9 L66.5 380.9 L66.5 380.9 L66.5 380.9 Z M66.4 380.8 L66.4 380.8 L66.4 380.8 L66.4 380.8 Z M65.7 380.2 L65.7 380.2 L65.7 380.2 L65.7 380.2 Z M65.6 380.2 L65.6 380.2 L65.6 380.2 L65.6 380.2 Z M64.9 379.5 L64.9 379.5 L64.9 379.5 L64.9 379.5 Z M64.8 379.5 L64.8 379.5 L64.8 379.5 L64.8 379.5 Z M63.5 378.0 L63.5 378.0 L63.5 378.0 L63.5 378.0 Z M63.4 378.0 L63.4 378.0 L63.4 378.0 L63.4 378.0 Z M62.2 376.4 L62.2 376.4 L62.2 376.4 L62.2 376.4 Z M62.1 376.4 L62.1 376.4 L62.1 376.4 L62.1 376.4 Z M61.6 375.6 L61.6 375.6 L61.6 375.6 L61.6 375.6 Z M61.6 375.5 L61.6 375.5 L61.6 375.5 L61.6 375.5 Z M61.1 374.7 L61.1 374.7 L61.1 374.7 L61.1 374.7 Z M61.0 374.6 L61.0 374.6 L61.0 374.6 L61.0 374.6 Z M60.6 373.8 L60.6 373.8 L60.6 373.8 L60.6 373.8 Z M60.6 373.7 L60.6 373.7 L60.6 373.7 L60.6 373.7 Z M60.2 372.9 L60.2 372.9 L60.2 372.9 L60.2 372.9 Z M59.8 372.0 L59.8 372.0 L59.8 372.0 L59.8 372.0 Z M59.7 371.9 L59.7 371.9 L59.7 371.9 L59.7 371.9 Z M59.4 371.0 L59.4 371.0 L59.4 371.0 L59.4 371.0 Z M59.1 369.9 L59.1 369.9 L59.1 369.9 L59.1 369.9 Z M58.9 369.0 L58.9 369.0 L58.9 369.0 L58.9 369.0 Z M58.6 367.1 L58.6 367.1 L58.6 367.1 L58.6 367.1 Z M216.8 216.2 L217.4 217.6 L248.3 246.6 L248.3 250.0 L217.3 220.9 L216.8 219.8 L216.8 216.2 Z M217.3 220.9 L217.3 220.9 L217.3 220.9 L217.3 220.9 Z M217.3 220.9 L217.3 220.9 L217.3 220.9 L217.3 220.9 Z M217.2 220.8 L217.2 220.8 L217.2 220.8 L217.2 220.8 Z M217.2 220.7 L217.2 220.7 L217.2 220.7 L217.2 220.7 Z M217.1 220.6 L217.1 220.6 L217.1 220.6 L217.1 220.6 Z M217.1 220.6 L217.1 220.6 L217.1 220.6 L217.1 220.6 Z M217.0 220.4 L217.0 220.4 L217.0 220.4 L217.0 220.4 Z M217.0 220.4 L217.0 220.4 L217.0 220.4 L217.0 220.4 Z M216.9 220.3 L216.9 220.3 L216.9 220.3 L216.9 220.3 Z M216.9 220.2 L216.9 220.2 L216.9 220.2 L216.9 220.2 Z M216.9 220.0 L216.9 220.0 L216.9 220.0 L216.9 220.0 Z M216.8 219.9 L216.8 219.9 L216.8 219.9 L216.8 219.9 Z M216.8 219.8 L216.8 219.8 L216.8 219.8 L216.8 219.8 Z M221.9 215.2 L224.3 215.2 L224.3 218.6 L221.9 218.6 L221.9 215.2 Z M216.8 213.1 L216.8 209.5 L217.3 208.4 L218.6 207.7 L221.9 207.7 L221.9 211.1 L218.1 211.3 L217.2 212.0 L216.8 213.1 Z M218.8 207.7 L218.8 207.7 L218.8 207.7 L218.8 207.7 Z M218.8 207.7 L218.8 207.7 L218.8 207.7 L218.8 207.7 Z M218.6 207.7 L218.6 207.7 L218.6 207.7 L218.6 207.7 Z M218.6 207.7 L218.6 207.7 L218.6 207.7 L218.6 207.7 Z M218.4 207.8 L218.4 207.8 L218.4 207.8 L218.4 207.8 Z M218.4 207.8 L218.4 207.8 L218.4 207.8 L218.4 207.8 Z M218.3 207.8 L218.3 207.8 L218.3 207.8 L218.3 207.8 Z M218.2 207.8 L218.2 207.8 L218.2 207.8 L218.2 207.8 Z M218.1 207.8 L218.1 207.8 L218.1 207.8 L218.1 207.8 Z M218.0 207.9 L218.0 207.9 L218.0 207.9 L218.0 207.9 Z M218.0 207.9 L218.0 207.9 L218.0 207.9 L218.0 207.9 Z M217.8 208.0 L217.8 208.0 L217.8 208.0 L217.8 208.0 Z M217.8 208.0 L217.8 208.0 L217.8 208.0 L217.8 208.0 Z M217.6 208.1 L217.6 208.1 L217.6 208.1 L217.6 208.1 Z M217.6 208.1 L217.6 208.1 L217.6 208.1 L217.6 208.1 Z M217.5 208.2 L217.5 208.2 L217.5 208.2 L217.5 208.2 Z M217.5 208.3 L217.5 208.3 L217.5 208.3 L217.5 208.3 Z M217.4 208.3 L217.4 208.3 L217.4 208.3 L217.4 208.3 Z M217.4 208.3 L217.4 208.3 L217.4 208.3 L217.4 208.3 Z M217.3 208.4 L217.3 208.4 L217.3 208.4 L217.3 208.4 Z M217.3 208.4 L217.3 208.4 L217.3 208.4 L217.3 208.4 Z M217.2 208.5 L217.2 208.5 L217.2 208.5 L217.2 208.5 Z M217.2 208.5 L217.2 208.5 L217.2 208.5 L217.2 208.5 Z M217.2 208.6 L217.2 208.6 L217.2 208.6 L217.2 208.6 Z M217.2 208.6 L217.2 208.6 L217.2 208.6 L217.2 208.6 Z M217.1 208.6 L217.1 208.6 L217.1 208.6 L217.1 208.6 Z M217.1 208.7 L217.1 208.7 L217.1 208.7 L217.1 208.7 Z M217.1 208.7 L217.1 208.7 L217.1 208.7 L217.1 208.7 Z M217.0 208.8 L217.0 208.8 L217.0 208.8 L217.0 208.8 Z M217.0 208.8 L217.0 208.8 L217.0 208.8 L217.0 208.8 Z M217.0 209.0 L217.0 209.0 L217.0 209.0 L217.0 209.0 Z M216.9 209.0 L216.9 209.0 L216.9 209.0 L216.9 209.0 Z M216.9 209.2 L216.9 209.2 L216.9 209.2 L216.9 209.2 Z M216.9 209.2 L216.9 209.2 L216.9 209.2 L216.9 209.2 Z M216.8 209.4 L216.8 209.4 L216.8 209.4 L216.8 209.4 Z M216.8 209.5 L216.8 209.5 L216.8 209.5 L216.8 209.5 Z M218.3 207.8 L218.3 207.8 L218.3 207.8 L218.3 207.8 Z M58.5 250.0 L58.5 246.6 L89.4 217.6 L90.0 216.2 L90.0 219.8 L89.5 220.9 L58.5 250.0 Z M90.0 219.9 L90.0 219.9 L90.0 219.9 L90.0 219.9 Z M89.9 220.1 L89.9 220.1 L89.9 220.1 L89.9 220.1 Z M89.9 220.1 L89.9 220.1 L89.9 220.1 L89.9 220.1 Z M89.9 220.3 L89.9 220.3 L89.9 220.3 L89.9 220.3 Z M89.8 220.3 L89.8 220.3 L89.8 220.3 L89.8 220.3 Z M89.8 220.4 L89.8 220.4 L89.8 220.4 L89.8 220.4 Z M89.8 220.5 L89.8 220.5 L89.8 220.5 L89.8 220.5 Z M89.7 220.5 L89.7 220.5 L89.7 220.5 L89.7 220.5 Z M89.7 220.6 L89.7 220.6 L89.7 220.6 L89.7 220.6 Z M89.7 220.6 L89.7 220.6 L89.7 220.6 L89.7 220.6 Z M89.6 220.7 L89.6 220.7 L89.6 220.7 L89.6 220.7 Z M89.6 220.8 L89.6 220.8 L89.6 220.8 L89.6 220.8 Z M89.5 220.9 L89.5 220.9 L89.5 220.9 L89.5 220.9 Z M89.5 220.9 L89.5 220.9 L89.5 220.9 L89.5 220.9 Z M84.9 207.7 L88.2 207.7 L89.5 208.4 L90.0 209.5 L90.0 213.1 L89.6 212.0 L88.7 211.3 L84.9 211.1 L84.9 207.7 Z M90.0 209.5 L90.0 209.5 L90.0 209.5 L90.0 209.5 Z M89.9 209.3 L89.9 209.3 L89.9 209.3 L89.9 209.3 Z M89.9 209.2 L89.9 209.2 L89.9 209.2 L89.9 209.2 Z M89.9 209.1 L89.9 209.1 L89.9 209.1 L89.9 209.1 Z M89.9 209.0 L89.9 209.0 L89.9 209.0 L89.9 209.0 Z M89.8 208.9 L89.8 208.9 L89.8 208.9 L89.8 208.9 Z M89.8 208.8 L89.8 208.8 L89.8 208.8 L89.8 208.8 Z M89.8 208.8 L89.8 208.8 L89.8 208.8 L89.8 208.8 Z M89.7 208.8 L89.7 208.8 L89.7 208.8 L89.7 208.8 Z M89.7 208.7 L89.7 208.7 L89.7 208.7 L89.7 208.7 Z M89.6 208.6 L89.6 208.6 L89.6 208.6 L89.6 208.6 Z M89.6 208.6 L89.6 208.6 L89.6 208.6 L89.6 208.6 Z M89.5 208.4 L89.5 208.4 L89.5 208.4 L89.5 208.4 Z M89.5 208.4 L89.5 208.4 L89.5 208.4 L89.5 208.4 Z M89.4 208.3 L89.4 208.3 L89.4 208.3 L89.4 208.3 Z M89.3 208.3 L89.3 208.3 L89.3 208.3 L89.3 208.3 Z M89.3 208.2 L89.3 208.2 L89.3 208.2 L89.3 208.2 Z M89.2 208.1 L89.2 208.1 L89.2 208.1 L89.2 208.1 Z M89.2 208.1 L89.2 208.1 L89.2 208.1 L89.2 208.1 Z M89.0 208.0 L89.0 208.0 L89.0 208.0 L89.0 208.0 Z M89.0 208.0 L89.0 208.0 L89.0 208.0 L89.0 208.0 Z M88.8 207.9 L88.8 207.9 L88.8 207.9 L88.8 207.9 Z M88.8 207.9 L88.8 207.9 L88.8 207.9 L88.8 207.9 Z M88.7 207.8 L88.7 207.8 L88.7 207.8 L88.7 207.8 Z M88.6 207.8 L88.6 207.8 L88.6 207.8 L88.6 207.8 Z M88.5 207.8 L88.5 207.8 L88.5 207.8 L88.5 207.8 Z M88.4 207.8 L88.4 207.8 L88.4 207.8 L88.4 207.8 Z M88.3 207.7 L88.3 207.7 L88.3 207.7 L88.3 207.7 Z M88.2 207.7 L88.2 207.7 L88.2 207.7 L88.2 207.7 Z M88.2 207.7 L88.2 207.7 L88.2 207.7 L88.2 207.7 Z M88.0 207.7 L88.0 207.7 L88.0 207.7 L88.0 207.7 Z M82.5 215.2 L84.9 215.2 L84.9 218.6 L82.5 218.6 L82.5 215.2 Z M74.8 210.0 L75.0 195.8 L231.0 195.9 L230.8 210.0 L180.6 212.0 L179.8 212.1 L179.8 212.7 L178.7 212.8 L128.5 212.8 L126.1 212.7 L126.0 212.1 L125.2 212.0 L74.8 210.0 Z M126.1 212.7 L126.1 212.7 L126.1 212.7 L126.1 212.7 Z M179.7 212.7 L179.7 212.7 L179.7 212.7 L179.7 212.7 Z M179.7 212.7 L179.7 212.7 L179.7 212.7 L179.7 212.7 Z M230.9 210.0 L230.9 210.0 L230.9 210.0 L230.9 210.0 Z M231.0 195.8 L231.0 195.8 L231.0 195.8 L231.0 195.8 Z M74.9 195.8 L74.9 195.8 L74.9 195.8 L74.9 195.8 Z M81.6 209.9 L81.6 199.6 L84.8 199.6 L84.8 209.9 L81.6 209.9 Z M81.7 209.9 L81.7 209.9 L81.7 209.9 L81.7 209.9 Z M84.6 209.9 L84.6 209.9 L84.6 209.9 L84.6 209.9 Z M84.7 209.9 L84.7 209.9 L84.7 209.9 L84.7 209.9 Z M81.7 199.5 L81.7 199.5 L81.7 199.5 L81.7 199.5 Z M221.0 209.9 L221.0 199.6 L224.2 199.6 L224.2 209.9 L221.0 209.9 Z M224.1 209.9 L224.1 209.9 L224.1 209.9 L224.1 209.9 Z M224.2 209.9 L224.2 209.9 L224.2 209.9 L224.2 209.9 Z M224.2 199.5 L224.2 199.5 L224.2 199.5 L224.2 199.5 Z M221.1 199.5 L221.1 199.5 L221.1 199.5 L221.1 199.5 Z M221.1 199.5 L221.1 199.5 L221.1 199.5 L221.1 199.5 Z M149.5 196.2 L156.3 196.2 L156.3 206.7 L149.6 206.7 L149.5 196.2 Z M149.6 206.7 L149.6 206.7 L149.6 206.7 L149.6 206.7 Z M156.1 206.7 L156.1 206.7 L156.1 206.7 L156.1 206.7 Z M156.2 206.7 L156.2 206.7 L156.2 206.7 L156.2 206.7 Z M149.7 196.2 L149.7 196.2 L149.7 196.2 L149.7 196.2 Z M149.6 196.2 L149.6 196.2 L149.6 196.2 L149.6 196.2 Z M60.5 101.8 L72.3 101.8 L60.5 101.7 L60.5 92.1 L61.1 90.8 L62.3 90.1 L99.8 90.1 L100.4 91.2 L100.4 151.7 L100.9 153.9 L102.2 155.8 L120.5 173.6 L123.4 175.1 L181.1 175.3 L183.4 174.8 L185.3 173.6 L203.7 155.8 L205.1 153.3 L205.4 151.4 L205.7 90.4 L206.7 90.0 L242.8 90.0 L244.1 90.3 L245.0 91.2 L245.3 92.4 L245.1 105.8 L234.0 116.8 L233.9 171.7 L233.2 172.8 L213.8 191.6 L213.8 220.6 L214.3 222.5 L245.3 253.0 L245.3 374.2 L244.5 378.7 L242.6 382.9 L239.6 386.5 L236.0 389.3 L231.6 391.2 L226.0 392.0 L78.9 392.0 L74.2 391.2 L69.9 389.3 L66.2 386.5 L63.3 382.8 L61.1 377.9 L60.5 373.2 L60.5 253.0 L91.6 222.5 L92.0 220.6 L92.0 191.7 L72.0 171.8 L71.8 116.8 L61.0 106.2 L60.5 105.1 L60.5 101.8 Z M123.0 217.2 L73.8 265.0 L72.5 267.1 L72.3 369.2 L73.1 371.9 L75.0 373.5 L77.3 374.1 L228.5 374.1 L231.5 373.1 L233.0 371.4 L233.6 369.2 L233.6 268.5 L232.7 265.8 L182.7 217.0 L182.3 216.1 L182.3 199.9 L181.3 197.7 L179.4 196.1 L177.3 195.7 L128.6 195.7 L126.7 196.0 L124.6 197.5 L123.6 199.8 L123.5 216.1 L123.0 217.2 Z M60.5 105.0 L60.5 105.0 L60.5 105.0 L60.5 105.0 Z M60.5 105.0 L60.5 105.0 L60.5 105.0 L60.5 105.0 Z M60.5 105.1 L60.5 105.1 L60.5 105.1 L60.5 105.1 Z M60.5 105.2 L60.5 105.2 L60.5 105.2 L60.5 105.2 Z M60.6 105.3 L60.6 105.3 L60.6 105.3 L60.6 105.3 Z M60.6 105.3 L60.6 105.3 L60.6 105.3 L60.6 105.3 Z M60.6 105.4 L60.6 105.4 L60.6 105.4 L60.6 105.4 Z M60.6 105.5 L60.6 105.5 L60.6 105.5 L60.6 105.5 Z M60.6 105.6 L60.6 105.6 L60.6 105.6 L60.6 105.6 Z M60.7 105.8 L60.7 105.8 L60.7 105.8 L60.7 105.8 Z M60.7 105.8 L60.7 105.8 L60.7 105.8 L60.7 105.8 Z M60.8 106.0 L60.8 106.0 L60.8 106.0 L60.8 106.0 Z M60.9 106.0 L60.9 106.0 L60.9 106.0 L60.9 106.0 Z M61.0 106.2 L61.0 106.2 L61.0 106.2 L61.0 106.2 Z M61.0 106.2 L61.0 106.2 L61.0 106.2 L61.0 106.2 Z M61.0 106.3 L61.0 106.3 L61.0 106.3 L61.0 106.3 Z M61.1 106.3 L61.1 106.3 L61.1 106.3 L61.1 106.3 Z M61.1 106.4 L61.1 106.4 L61.1 106.4 L61.1 106.4 Z M61.1 106.4 L61.1 106.4 L61.1 106.4 L61.1 106.4 Z M71.9 171.2 L71.9 171.2 L71.9 171.2 L71.9 171.2 Z M71.9 171.2 L71.9 171.2 L71.9 171.2 L71.9 171.2 Z M71.9 171.3 L71.9 171.3 L71.9 171.3 L71.9 171.3 Z M71.9 171.4 L71.9 171.4 L71.9 171.4 L71.9 171.4 Z M71.9 171.5 L71.9 171.5 L71.9 171.5 L71.9 171.5 Z M71.9 171.5 L71.9 171.5 L71.9 171.5 L71.9 171.5 Z M71.9 171.6 L71.9 171.6 L71.9 171.6 L71.9 171.6 Z M72.0 171.8 L72.0 171.8 L72.0 171.8 L72.0 171.8 Z M72.0 171.8 L72.0 171.8 L72.0 171.8 L72.0 171.8 Z M72.1 172.0 L72.1 172.0 L72.1 172.0 L72.1 172.0 Z M72.1 172.0 L72.1 172.0 L72.1 172.0 L72.1 172.0 Z M72.1 172.1 L72.1 172.1 L72.1 172.1 L72.1 172.1 Z M72.1 172.1 L72.1 172.1 L72.1 172.1 L72.1 172.1 Z M72.2 172.2 L72.2 172.2 L72.2 172.2 L72.2 172.2 Z M72.2 172.3 L72.2 172.3 L72.2 172.3 L72.2 172.3 Z M72.3 172.4 L72.3 172.4 L72.3 172.4 L72.3 172.4 Z M72.3 172.5 L72.3 172.5 L72.3 172.5 L72.3 172.5 Z M72.4 172.5 L72.4 172.5 L72.4 172.5 L72.4 172.5 Z M72.4 172.6 L72.4 172.6 L72.4 172.6 L72.4 172.6 Z M72.4 172.6 L72.4 172.6 L72.4 172.6 L72.4 172.6 Z M72.5 172.6 L72.5 172.6 L72.5 172.6 L72.5 172.6 Z M67.6 387.7 L67.6 387.7 L67.6 387.7 L67.6 387.7 Z M68.3 388.3 L68.3 388.3 L68.3 388.3 L68.3 388.3 Z M68.4 388.3 L68.4 388.3 L68.4 388.3 L68.4 388.3 Z M69.1 388.8 L69.1 388.8 L69.1 388.8 L69.1 388.8 Z M69.1 388.8 L69.1 388.8 L69.1 388.8 L69.1 388.8 Z M70.8 389.8 L70.8 389.8 L70.8 389.8 L70.8 389.8 Z M71.6 390.2 L71.6 390.2 L71.6 390.2 L71.6 390.2 Z M77.0 391.8 L77.0 391.8 L77.0 391.8 L77.0 391.8 Z M78.9 392.0 L78.9 392.0 L78.9 392.0 L78.9 392.0 Z M226.9 392.0 L226.9 392.0 L226.9 392.0 L226.9 392.0 Z M227.9 391.9 L227.9 391.9 L227.9 391.9 L227.9 391.9 Z M228.8 391.8 L228.8 391.8 L228.8 391.8 L228.8 391.8 Z M228.9 391.8 L228.9 391.8 L228.9 391.8 L228.9 391.8 Z M230.7 391.4 L230.7 391.4 L230.7 391.4 L230.7 391.4 Z M231.6 391.2 L231.6 391.2 L231.6 391.2 L231.6 391.2 Z M231.6 391.2 L231.6 391.2 L231.6 391.2 L231.6 391.2 Z M232.5 390.9 L232.5 390.9 L232.5 390.9 L232.5 390.9 Z M234.3 390.2 L234.3 390.2 L234.3 390.2 L234.3 390.2 Z M235.9 389.3 L235.9 389.3 L235.9 389.3 L235.9 389.3 Z M236.0 389.3 L236.0 389.3 L236.0 389.3 L236.0 389.3 Z M236.7 388.8 L236.7 388.8 L236.7 388.8 L236.7 388.8 Z M236.8 388.8 L236.8 388.8 L236.8 388.8 L236.8 388.8 Z M237.5 388.3 L237.5 388.3 L237.5 388.3 L237.5 388.3 Z M237.5 388.3 L237.5 388.3 L237.5 388.3 L237.5 388.3 Z M233.3 172.7 L233.3 172.7 L233.3 172.7 L233.3 172.7 Z M233.3 172.6 L233.3 172.6 L233.3 172.6 L233.3 172.6 Z M233.4 172.6 L233.4 172.6 L233.4 172.6 L233.4 172.6 Z M233.4 172.6 L233.4 172.6 L233.4 172.6 L233.4 172.6 Z M233.5 172.5 L233.5 172.5 L233.5 172.5 L233.5 172.5 Z M233.5 172.5 L233.5 172.5 L233.5 172.5 L233.5 172.5 Z M233.6 172.3 L233.6 172.3 L233.6 172.3 L233.6 172.3 Z M233.6 172.3 L233.6 172.3 L233.6 172.3 L233.6 172.3 Z M233.7 172.1 L233.7 172.1 L233.7 172.1 L233.7 172.1 Z M233.7 172.0 L233.7 172.0 L233.7 172.0 L233.7 172.0 Z M233.8 171.9 L233.8 171.9 L233.8 171.9 L233.8 171.9 Z M233.8 171.8 L233.8 171.8 L233.8 171.8 L233.8 171.8 Z M233.9 171.6 L233.9 171.6 L233.9 171.6 L233.9 171.6 Z M233.9 171.6 L233.9 171.6 L233.9 171.6 L233.9 171.6 Z M233.9 171.4 L233.9 171.4 L233.9 171.4 L233.9 171.4 Z M234.0 171.2 L234.0 171.2 L234.0 171.2 L234.0 171.2 Z M244.6 106.5 L244.6 106.5 L244.6 106.5 L244.6 106.5 Z M244.7 106.4 L244.7 106.4 L244.7 106.4 L244.7 106.4 Z M244.8 106.3 L244.8 106.3 L244.8 106.3 L244.8 106.3 Z M244.8 106.2 L244.8 106.2 L244.8 106.2 L244.8 106.2 Z M244.9 106.1 L244.9 106.1 L244.9 106.1 L244.9 106.1 Z M245.0 106.0 L245.0 106.0 L245.0 106.0 L245.0 106.0 Z M245.1 105.9 L245.1 105.9 L245.1 105.9 L245.1 105.9 Z M245.1 105.8 L245.1 105.8 L245.1 105.8 L245.1 105.8 Z M245.2 105.7 L245.2 105.7 L245.2 105.7 L245.2 105.7 Z M245.2 105.4 L245.2 105.4 L245.2 105.4 L245.2 105.4 Z M245.2 105.4 L245.2 105.4 L245.2 105.4 L245.2 105.4 Z M245.3 105.2 L245.3 105.2 L245.3 105.2 L245.3 105.2 Z M245.3 92.2 L245.3 92.2 L245.3 92.2 L245.3 92.2 Z M245.3 92.1 L245.3 92.1 L245.3 92.1 L245.3 92.1 Z M245.3 91.9 L245.3 91.9 L245.3 91.9 L245.3 91.9 Z M245.2 91.8 L245.2 91.8 L245.2 91.8 L245.2 91.8 Z M245.2 91.7 L245.2 91.7 L245.2 91.7 L245.2 91.7 Z M245.1 91.4 L245.1 91.4 L245.1 91.4 L245.1 91.4 Z M245.1 91.4 L245.1 91.4 L245.1 91.4 L245.1 91.4 Z M245.0 91.2 L245.0 91.2 L245.0 91.2 L245.0 91.2 Z M245.0 91.2 L245.0 91.2 L245.0 91.2 L245.0 91.2 Z M244.9 91.0 L244.9 91.0 L244.9 91.0 L244.9 91.0 Z M244.8 91.0 L244.8 91.0 L244.8 91.0 L244.8 91.0 Z M244.7 90.8 L244.7 90.8 L244.7 90.8 L244.7 90.8 Z M244.7 90.8 L244.7 90.8 L244.7 90.8 L244.7 90.8 Z M244.5 90.6 L244.5 90.6 L244.5 90.6 L244.5 90.6 Z M244.5 90.6 L244.5 90.6 L244.5 90.6 L244.5 90.6 Z M244.5 90.6 L244.5 90.6 L244.5 90.6 L244.5 90.6 Z M244.4 90.5 L244.4 90.5 L244.4 90.5 L244.4 90.5 Z M244.3 90.5 L244.3 90.5 L244.3 90.5 L244.3 90.5 Z M244.3 90.4 L244.3 90.4 L244.3 90.4 L244.3 90.4 Z M244.1 90.3 L244.1 90.3 L244.1 90.3 L244.1 90.3 Z M244.1 90.3 L244.1 90.3 L244.1 90.3 L244.1 90.3 Z M243.9 90.2 L243.9 90.2 L243.9 90.2 L243.9 90.2 Z M243.8 90.2 L243.8 90.2 L243.8 90.2 L243.8 90.2 Z M243.7 90.1 L243.7 90.1 L243.7 90.1 L243.7 90.1 Z M243.5 90.1 L243.5 90.1 L243.5 90.1 L243.5 90.1 Z M243.4 90.0 L243.4 90.0 L243.4 90.0 L243.4 90.0 Z M243.2 90.0 L243.2 90.0 L243.2 90.0 L243.2 90.0 Z M243.2 90.0 L243.2 90.0 L243.2 90.0 L243.2 90.0 Z M243.1 90.0 L243.1 90.0 L243.1 90.0 L243.1 90.0 Z M242.9 90.0 L242.9 90.0 L242.9 90.0 L242.9 90.0 Z M206.7 90.0 L206.7 90.0 L206.7 90.0 L206.7 90.0 Z M205.9 90.2 L205.9 90.2 L205.9 90.2 L205.9 90.2 Z M205.5 90.7 L205.5 90.7 L205.5 90.7 L205.5 90.7 Z M205.4 91.1 L205.4 91.1 L205.4 91.1 L205.4 91.1 Z M100.4 90.8 L100.4 90.8 L100.4 90.8 L100.4 90.8 Z M100.3 90.7 L100.3 90.7 L100.3 90.7 L100.3 90.7 Z M100.1 90.4 L100.1 90.4 L100.1 90.4 L100.1 90.4 Z M99.9 90.2 L99.9 90.2 L99.9 90.2 L99.9 90.2 Z M62.9 90.0 L62.9 90.0 L62.9 90.0 L62.9 90.0 Z M62.8 90.0 L62.8 90.0 L62.8 90.0 L62.8 90.0 Z M62.7 90.0 L62.7 90.0 L62.7 90.0 L62.7 90.0 Z M62.6 90.0 L62.6 90.0 L62.6 90.0 L62.6 90.0 Z M62.4 90.0 L62.4 90.0 L62.4 90.0 L62.4 90.0 Z M62.4 90.0 L62.4 90.0 L62.4 90.0 L62.4 90.0 Z M62.2 90.1 L62.2 90.1 L62.2 90.1 L62.2 90.1 Z M62.2 90.1 L62.2 90.1 L62.2 90.1 L62.2 90.1 Z M62.0 90.2 L62.0 90.2 L62.0 90.2 L62.0 90.2 Z M62.0 90.2 L62.0 90.2 L62.0 90.2 L62.0 90.2 Z M61.9 90.2 L61.9 90.2 L61.9 90.2 L61.9 90.2 Z M61.9 90.2 L61.9 90.2 L61.9 90.2 L61.9 90.2 Z M61.8 90.3 L61.8 90.3 L61.8 90.3 L61.8 90.3 Z M61.8 90.3 L61.8 90.3 L61.8 90.3 L61.8 90.3 Z M61.7 90.3 L61.7 90.3 L61.7 90.3 L61.7 90.3 Z M61.7 90.3 L61.7 90.3 L61.7 90.3 L61.7 90.3 Z M61.6 90.4 L61.6 90.4 L61.6 90.4 L61.6 90.4 Z M61.6 90.4 L61.6 90.4 L61.6 90.4 L61.6 90.4 Z M61.5 90.5 L61.5 90.5 L61.5 90.5 L61.5 90.5 Z M61.5 90.5 L61.5 90.5 L61.5 90.5 L61.5 90.5 Z M61.4 90.5 L61.4 90.5 L61.4 90.5 L61.4 90.5 Z M61.4 90.6 L61.4 90.6 L61.4 90.6 L61.4 90.6 Z M61.3 90.6 L61.3 90.6 L61.3 90.6 L61.3 90.6 Z M61.3 90.6 L61.3 90.6 L61.3 90.6 L61.3 90.6 Z M61.2 90.7 L61.2 90.7 L61.2 90.7 L61.2 90.7 Z M61.2 90.7 L61.2 90.7 L61.2 90.7 L61.2 90.7 Z M61.1 90.8 L61.1 90.8 L61.1 90.8 L61.1 90.8 Z M61.0 90.9 L61.0 90.9 L61.0 90.9 L61.0 90.9 Z M61.0 91.0 L61.0 91.0 L61.0 91.0 L61.0 91.0 Z M60.9 91.1 L60.9 91.1 L60.9 91.1 L60.9 91.1 Z M60.9 91.2 L60.9 91.2 L60.9 91.2 L60.9 91.2 Z M60.8 91.3 L60.8 91.3 L60.8 91.3 L60.8 91.3 Z M60.7 91.4 L60.7 91.4 L60.7 91.4 L60.7 91.4 Z M60.7 91.5 L60.7 91.5 L60.7 91.5 L60.7 91.5 Z M60.6 91.6 L60.6 91.6 L60.6 91.6 L60.6 91.6 Z M60.6 91.8 L60.6 91.8 L60.6 91.8 L60.6 91.8 Z M60.6 91.8 L60.6 91.8 L60.6 91.8 L60.6 91.8 Z M60.5 92.0 L60.5 92.0 L60.5 92.0 L60.5 92.0 Z M60.5 92.1 L60.5 92.1 L60.5 92.1 L60.5 92.1 Z M60.5 92.2 L60.5 92.2 L60.5 92.2 L60.5 92.2 Z M60.5 92.3 L60.5 92.3 L60.5 92.3 L60.5 92.3 Z M72.5 390.6 L72.5 390.6 L72.5 390.6 L72.5 390.6 Z M182.7 217.1 L182.7 217.1 L182.7 217.1 L182.7 217.1 Z M182.7 217.1 L182.7 217.1 L182.7 217.1 L182.7 217.1 Z M182.7 217.0 L182.7 217.0 L182.7 217.0 L182.7 217.0 Z M182.7 217.0 L182.7 217.0 L182.7 217.0 L182.7 217.0 Z M182.6 217.0 L182.6 217.0 L182.6 217.0 L182.6 217.0 Z M182.6 217.0 L182.6 217.0 L182.6 217.0 L182.6 217.0 Z M182.6 216.9 L182.6 216.9 L182.6 216.9 L182.6 216.9 Z M182.6 216.9 L182.6 216.9 L182.6 216.9 L182.6 216.9 Z M182.6 216.8 L182.6 216.8 L182.6 216.8 L182.6 216.8 Z M182.5 216.8 L182.5 216.8 L182.5 216.8 L182.5 216.8 Z M182.5 216.8 L182.5 216.8 L182.5 216.8 L182.5 216.8 Z M182.5 216.8 L182.5 216.8 L182.5 216.8 L182.5 216.8 Z M182.5 216.7 L182.5 216.7 L182.5 216.7 L182.5 216.7 Z M182.5 216.7 L182.5 216.7 L182.5 216.7 L182.5 216.7 Z M182.4 216.6 L182.4 216.6 L182.4 216.6 L182.4 216.6 Z M182.4 216.6 L182.4 216.6 L182.4 216.6 L182.4 216.6 Z M182.4 216.5 L182.4 216.5 L182.4 216.5 L182.4 216.5 Z M182.4 216.5 L182.4 216.5 L182.4 216.5 L182.4 216.5 Z M182.4 216.4 L182.4 216.4 L182.4 216.4 L182.4 216.4 Z M182.4 216.4 L182.4 216.4 L182.4 216.4 L182.4 216.4 Z M182.4 216.3 L182.4 216.3 L182.4 216.3 L182.4 216.3 Z M182.4 216.3 L182.4 216.3 L182.4 216.3 L182.4 216.3 Z M182.3 216.2 L182.3 216.2 L182.3 216.2 L182.3 216.2 Z M182.3 216.2 L182.3 216.2 L182.3 216.2 L182.3 216.2 Z M123.5 216.2 L123.5 216.2 L123.5 216.2 L123.5 216.2 Z M123.5 216.2 L123.5 216.2 L123.5 216.2 L123.5 216.2 Z M123.5 216.2 L123.5 216.2 L123.5 216.2 L123.5 216.2 Z M123.5 216.3 L123.5 216.3 L123.5 216.3 L123.5 216.3 Z M123.5 216.3 L123.5 216.3 L123.5 216.3 L123.5 216.3 Z M123.5 216.4 L123.5 216.4 L123.5 216.4 L123.5 216.4 Z M123.5 216.4 L123.5 216.4 L123.5 216.4 L123.5 216.4 Z M123.5 216.5 L123.5 216.5 L123.5 216.5 L123.5 216.5 Z M123.5 216.5 L123.5 216.5 L123.5 216.5 L123.5 216.5 Z M123.4 216.5 L123.4 216.5 L123.4 216.5 L123.4 216.5 Z M123.4 216.5 L123.4 216.5 L123.4 216.5 L123.4 216.5 Z M123.4 216.6 L123.4 216.6 L123.4 216.6 L123.4 216.6 Z M123.4 216.6 L123.4 216.6 L123.4 216.6 L123.4 216.6 Z M123.4 216.7 L123.4 216.7 L123.4 216.7 L123.4 216.7 Z M123.4 216.7 L123.4 216.7 L123.4 216.7 L123.4 216.7 Z M123.4 216.8 L123.4 216.8 L123.4 216.8 L123.4 216.8 Z M123.3 216.8 L123.3 216.8 L123.3 216.8 L123.3 216.8 Z M123.3 216.8 L123.3 216.8 L123.3 216.8 L123.3 216.8 Z M123.3 216.8 L123.3 216.8 L123.3 216.8 L123.3 216.8 Z M123.3 216.9 L123.3 216.9 L123.3 216.9 L123.3 216.9 Z M123.3 216.9 L123.3 216.9 L123.3 216.9 L123.3 216.9 Z M123.2 217.0 L123.2 217.0 L123.2 217.0 L123.2 217.0 Z M123.2 217.0 L123.2 217.0 L123.2 217.0 L123.2 217.0 Z M123.2 217.0 L123.2 217.0 L123.2 217.0 L123.2 217.0 Z M123.2 217.0 L123.2 217.0 L123.2 217.0 L123.2 217.0 Z M123.1 217.1 L123.1 217.1 L123.1 217.1 L123.1 217.1 Z M123.1 217.1 L123.1 217.1 L123.1 217.1 L123.1 217.1 Z M123.1 217.1 L123.1 217.1 L123.1 217.1 L123.1 217.1 Z M72.3 369.2 L72.7 371.0 L73.8 372.6 L75.4 373.7 L77.3 374.1 L228.7 374.1 L230.6 373.6 L232.1 372.6 L233.2 371.0 L233.6 369.2 L233.6 371.6 L233.2 373.5 L232.1 375.0 L230.5 376.1 L228.7 376.5 L77.3 376.5 L74.9 375.9 L73.1 374.3 L72.3 372.3 L72.3 369.2 Z M182.3 213.6 L182.9 214.8 L232.3 262.8 L233.5 265.1 L233.6 265.9 L233.6 268.5 L233.2 266.6 L232.1 265.1 L182.7 217.1 L182.3 216.2 L182.3 213.6 Z M182.9 217.2 L182.9 217.2 L182.9 217.2 L182.9 217.2 Z M182.7 217.1 L182.7 217.1 L182.7 217.1 L182.7 217.1 Z M182.7 217.1 L182.7 217.1 L182.7 217.1 L182.7 217.1 Z M182.6 217.0 L182.6 217.0 L182.6 217.0 L182.6 217.0 Z M182.6 217.0 L182.6 217.0 L182.6 217.0 L182.6 217.0 Z M182.6 216.9 L182.6 216.9 L182.6 216.9 L182.6 216.9 Z M182.6 216.9 L182.6 216.9 L182.6 216.9 L182.6 216.9 Z M182.6 216.8 L182.6 216.8 L182.6 216.8 L182.6 216.8 Z M182.5 216.8 L182.5 216.8 L182.5 216.8 L182.5 216.8 Z M182.5 216.8 L182.5 216.8 L182.5 216.8 L182.5 216.8 Z M182.5 216.8 L182.5 216.8 L182.5 216.8 L182.5 216.8 Z M182.5 216.7 L182.5 216.7 L182.5 216.7 L182.5 216.7 Z M182.5 216.7 L182.5 216.7 L182.5 216.7 L182.5 216.7 Z M182.4 216.5 L182.4 216.5 L182.4 216.5 L182.4 216.5 Z M182.4 216.4 L182.4 216.4 L182.4 216.4 L182.4 216.4 Z M182.4 216.4 L182.4 216.4 L182.4 216.4 L182.4 216.4 Z M182.4 216.3 L182.4 216.3 L182.4 216.3 L182.4 216.3 Z M182.3 216.2 L182.3 216.2 L182.3 216.2 L182.3 216.2 Z M182.3 216.2 L182.3 216.2 L182.3 216.2 L182.3 216.2 Z M182.3 205.1 L182.3 202.7 L182.3 205.1 L182.3 205.1 Z M123.5 200.6 L123.5 198.1 L123.6 197.5 L124.3 195.5 L126.0 194.0 L128.3 193.3 L177.8 193.3 L179.4 193.8 L180.9 194.8 L181.9 196.3 L182.3 197.9 L182.3 200.6 L181.9 198.8 L181.0 197.3 L179.5 196.2 L177.8 195.7 L128.3 195.7 L126.4 196.2 L124.9 197.3 L123.9 198.8 L123.5 200.6 Z M123.5 205.1 L123.5 202.7 L123.5 202.7 L123.5 205.1 Z M72.3 268.5 L72.3 265.9 L72.4 265.1 L73.6 262.8 L123.0 214.8 L123.5 213.6 L123.5 216.2 L123.1 217.1 L73.7 265.1 L72.7 266.6 L72.3 268.5 Z M123.5 216.2 L123.5 216.2 L123.5 216.2 L123.5 216.2 Z M123.5 216.2 L123.5 216.2 L123.5 216.2 L123.5 216.2 Z M123.5 216.3 L123.5 216.3 L123.5 216.3 L123.5 216.3 Z M123.5 216.4 L123.5 216.4 L123.5 216.4 L123.5 216.4 Z M123.5 216.5 L123.5 216.5 L123.5 216.5 L123.5 216.5 Z M123.4 216.5 L123.4 216.5 L123.4 216.5 L123.4 216.5 Z M123.4 216.6 L123.4 216.6 L123.4 216.6 L123.4 216.6 Z M123.4 216.7 L123.4 216.7 L123.4 216.7 L123.4 216.7 Z M123.4 216.8 L123.4 216.8 L123.4 216.8 L123.4 216.8 Z M123.3 216.8 L123.3 216.8 L123.3 216.8 L123.3 216.8 Z M123.3 216.8 L123.3 216.8 L123.3 216.8 L123.3 216.8 Z M123.3 216.8 L123.3 216.8 L123.3 216.8 L123.3 216.8 Z M123.3 216.9 L123.3 216.9 L123.3 216.9 L123.3 216.9 Z M123.2 217.0 L123.2 217.0 L123.2 217.0 L123.2 217.0 Z M123.2 217.0 L123.2 217.0 L123.2 217.0 L123.2 217.0 Z M123.1 217.1 L123.1 217.1 L123.1 217.1 L123.1 217.1 Z M123.1 217.1 L123.1 217.1 L123.1 217.1 L123.1 217.1 Z"/><path d="M576.3 399.4 L445.4 39.8 L435.9 43.3 L566.8 402.9 L576.3 399.4 Z M461.5 84.0 L456.0 69.0 L446.6 72.5 L452.0 87.5 L461.5 84.0 Z M570.0 382.1 L462.7 87.4 L453.3 90.9 L560.5 385.5 L570.0 382.1 Z M607.8 205.8 L607.4 195.8 L426.4 202.7 L426.8 212.8 L607.8 205.8 Z M510.7 209.6 L510.3 199.5 L500.4 199.9 L500.8 209.9 L510.7 209.6 Z M510.7 209.6 L510.3 199.5 L500.4 199.9 L500.8 209.9 L510.7 209.6 Z M598.6 206.2 L598.2 196.1 L581.4 196.8 L581.8 206.8 L598.6 206.2 Z M470.1 92.4 L460.3 90.0 L386.7 389.6 L396.5 392.0 L470.1 92.4 Z M444.7 195.7 L434.9 193.3 L390.5 374.1 L400.3 376.5 L444.7 195.7 Z"/></g>
+<g stroke="currentColor" stroke-width=".8" fill="currentColor" font-size="15" font-family="inherit">
+<line x1="40.0" y1="430.9" x2="266.8" y2="430.9"/>
+<line x1="40.0" y1="424.9" x2="40.0" y2="436.9"/><line x1="266.8" y1="424.9" x2="266.8" y2="436.9"/>
+<text x="153.4" y="454.9" text-anchor="middle" stroke="none">54 cm</text>
+<line x1="386.8" y1="430.9" x2="607.7" y2="430.9"/>
+<line x1="386.8" y1="424.9" x2="386.8" y2="436.9"/><line x1="607.7" y1="424.9" x2="607.7" y2="436.9"/>
+<text x="497.3" y="454.9" text-anchor="middle" stroke="none">53 cm</text>
+<line x1="629.7" y1="402.9" x2="629.7" y2="40.0"/>
+<line x1="623.7" y1="40.0" x2="635.7" y2="40.0"/>
+<text x="637.7" y="221.4" stroke="none" transform="rotate(-90 637.7 221.4)" text-anchor="middle" dy="10">86 cm</text>
+<line x1="364.8" y1="402.9" x2="364.8" y2="199.2" stroke-dasharray="3 3"/>
+<line x1="358.8" y1="199.2" x2="370.8" y2="199.2"/>
+<text x="356.8" y="301.0" stroke="none" transform="rotate(-90 356.8 301.0)" text-anchor="middle">48 cm</text>
+<line x1="20" y1="402.9" x2="628" y2="402.9" stroke-width=".5" opacity=".5"/>
+</g></svg>
+      <figcaption><p>Önden ve yandan görünüş. Ölçüler santimetre cinsindendir.</p></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="siparis" id="siparis" aria-labelledby="siparis-bas">
+  <div class="kap siparis-ic">
+    <figure>
+      <img src="img/kat-siparis-900.webp" srcset="img/kat-siparis-500.webp 500w, img/kat-siparis-900.webp 900w" sizes="(max-width:820px) 92vw, 38vw" width="1638" height="2048" alt="AYYO katlanır sandalye" loading="lazy" decoding="async">
+    </figure>
+    <div>
+      <h2 class="h2" id="siparis-bas">Sipariş</h2>
+      <div class="urun-satir"><span class="ad">AYYO Katlanır Sandalye</span><span class="birim">5.900 TL</span></div>
+      <div class="adet-satir">
+        <div class="adet" role="group" aria-label="Adet">
+          <button type="button" id="azalt" aria-label="Bir azalt">−</button>
+          <output id="adet" aria-live="polite">1</output>
+          <button type="button" id="arttir" aria-label="Bir arttır">+</button>
+        </div>
+        <div><span class="gizli">Toplam: </span><span class="toplam" id="toplam">5.900 TL</span></div>
+      </div>
+      <p class="bilgi">KDV dahil. Türkiye içi kargo ücretsiz, siparişiniz 5 iş günü içinde kargoda. Taksit seçenekleri ödeme sayfasında görünür.</p>
+
+      <form class="form" id="odeme-form" novalidate>
+        <fieldset>
+          <legend>İletişim</legend>
+          <div class="alanlar">
+            <div class="alan"><label for="f-ad">Ad</label><input id="f-ad" name="ad" autocomplete="given-name" required></div>
+            <div class="alan"><label for="f-soyad">Soyad</label><input id="f-soyad" name="soyad" autocomplete="family-name" required></div>
+            <div class="alan"><label for="f-eposta">E-posta</label><input id="f-eposta" name="eposta" type="email" autocomplete="email" required></div>
+            <div class="alan"><label for="f-tel">Cep telefonu</label><input id="f-tel" name="telefon" type="tel" inputmode="tel" autocomplete="tel" placeholder="05xx xxx xx xx" required></div>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Teslimat adresi</legend>
+          <div class="alanlar">
+            <div class="alan"><label for="f-il">İl</label><input id="f-il" name="il" autocomplete="address-level1" required></div>
+            <div class="alan"><label for="f-ilce">İlçe</label><input id="f-ilce" name="ilce" autocomplete="address-level2" required></div>
+            <div class="alan genis"><label for="f-adres">Açık adres</label><textarea id="f-adres" name="adres" autocomplete="street-address" required></textarea></div>
+            <div class="alan"><label for="f-tckn">TC kimlik no <span>(isteğe bağlı, fatura için)</span></label><input id="f-tckn" name="tckn" inputmode="numeric" maxlength="11"></div>
+            <div class="alan"><label for="f-not">Sipariş notu <span>(isteğe bağlı)</span></label><input id="f-not" name="not"></div>
+          </div>
+        </fieldset>
+        <label class="onay"><input type="checkbox" id="f-onay" name="onay" required><span><button type="button" data-metin="on-bilgilendirme">Ön bilgilendirme formunu</button> ve <button type="button" data-metin="mesafeli-satis">mesafeli satış sözleşmesini</button> okudum, onaylıyorum.</span></label>
+        <p class="hata" id="form-hata" role="alert" hidden></p>
+        <button class="dug dug-ana" type="submit" id="ode-dug">Kartla öde</button>
+        <p class="guven">Ödeme iyzico’nun güvenli sayfasında alınır; kart bilgileriniz bize ulaşmaz.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="bolum" id="sorular" aria-labelledby="soru-bas">
+  <div class="kap sorular">
+    <h2 class="h2" id="soru-bas">Sorular</h2>
+    <div>
+      <details><summary>Kurulum gerekiyor mu?</summary><p>Hayır. Sandalye kurulu ve katlanmış olarak gelir. Kutudan çıkarıp açmanız yeterli.</p></details>
+      <details><summary>Dışarıda kullanabilir miyim?</summary><p>Sandalye iç mekân için yapıldı. Balkonda ya da terasta kullanacaksanız yağmurdan ve uzun süre doğrudan güneşten koruyun, iş bitince içeri alın.</p></details>
+      <details><summary>Nasıl temizlerim?</summary><p>Hafif nemli bir bezle silin, ardından kurulayın. Aşındırıcı temizlik ürünü kullanmayın. Yüzey kurursa ince bir kat mobilya yağı sürebilirsiniz.</p></details>
+      <details><summary>Ödemeyi nasıl yapıyorum?</summary><p>Kredi kartı veya banka kartıyla, iyzico’nun güvenli ödeme sayfasında. Kart bilgileriniz bize ulaşmaz. Taksit seçenekleri ödeme sayfasında görünür.</p></details>
+      <details><summary>Fatura alabilir miyim?</summary><p>Her siparişe e-arşiv fatura düzenlenir ve e-posta adresinize gönderilir. Kurumsal fatura için sipariş notuna vergi bilgilerinizi yazın.</p></details>
+      <details><summary>Beğenmezsem iade edebilir miyim?</summary><p>Evet. Teslim aldıktan sonra 14 gün içinde sebep belirtmeden iade edebilirsiniz; iade kargosu ücretsizdir. <a href="#" data-metin="iade">İade koşulları</a></p></details>
+    </div>
+  </div>
+</section>
+
 </main>
 
-<footer class="alt-bilgi">
+<footer class="alt">
   <div class="kap">
-    <div>
-      <a class="logo stencil" href="#">AYYO</a>
-      <p>Birbirine geçen huş kontrplak mobilyalar. Bodrum'daki atölyemizde kesilir, düz kutuda gönderilir.</p>
-      <p>[Firma unvanı]<br>[Atölye adresi], Bodrum / Muğla<br>[merhaba@alanadi.com] &nbsp; [0 252 000 00 00]</p>
+    <div class="alt-ic">
+      <div class="marka-kutu"><div class="marka" aria-hidden="true">AYYO</div></div>
+      <div>
+        <h2>Atölye</h2>
+        <address>[Firma unvanı]<br>[Atölye adresi], Bodrum / Muğla<br>[merhaba@alanadi.com]<br>[0 252 000 00 00]</address>
+      </div>
+      <div>
+        <h2>Bilgi</h2>
+        <ul>
+          <li><button type="button" data-metin="on-bilgilendirme">Ön bilgilendirme formu</button></li>
+          <li><button type="button" data-metin="mesafeli-satis">Mesafeli satış sözleşmesi</button></li>
+          <li><button type="button" data-metin="iade">İade ve cayma hakkı</button></li>
+          <li><button type="button" data-metin="kvkk">KVKK aydınlatma metni</button></li>
+          <li><button type="button" data-metin="gizlilik">Gizlilik ve çerezler</button></li>
+        </ul>
+      </div>
     </div>
-    <div>
-      <h2>Mağaza</h2>
-      <ul><li><a href="#urunler">Ürünler</a></li><li><a href="#kurulum">Kurulum</a></li><li><a href="#teslimat">Teslimat ve iade</a></li><li><a href="#sorular">Sorular</a></li></ul>
-    </div>
-    <div>
-      <h2>Sözleşmeler</h2>
-      <ul><li><a href="#mesafeli-satis">Mesafeli satış sözleşmesi</a></li><li><a href="#on-bilgilendirme">Ön bilgilendirme formu</a></li><li><a href="#iade">İade ve cayma hakkı</a></li><li><a href="#kvkk">KVKK aydınlatma metni</a></li><li><a href="#gizlilik">Gizlilik ve çerezler</a></li></ul>
-    </div>
-    <div class="dip">
-      <span>Ödemeler iyzico altyapısıyla alınır. Visa, Mastercard, Troy ve American Express kabul edilir.</span>
-      <span>© 2026 AYYO</span>
-    </div>
+    <p class="son">© 2026 AYYO. Huş kontrplak, Bodrum.</p>
   </div>
 </footer>
 
-<dialog class="sepet" id="sepet" aria-labelledby="sepet-bas">
-  <div class="sepet-ic">
-    <div class="sepet-bas"><h2 id="sepet-bas">Sepet</h2><button class="kapat" type="button" id="sepet-kapat" aria-label="Sepeti kapat">×</button></div>
-    <ul class="sepet-liste" id="sepet-liste"></ul>
-    <div class="sepet-alt" id="sepet-alt">
-      <div class="toplam-sira"><span>Ara toplam</span><span id="sepet-ara"></span></div>
-      <div class="toplam-sira"><span>Kargo</span><span>Ücretsiz</span></div>
-      <div class="toplam-sira buyuk"><span>Toplam</span><span id="sepet-toplam"></span></div>
-      <a class="dug dug-ana" href="#odeme" id="odemeye-gec">Ödemeye geç</a>
-    </div>
+<dialog id="pencere" aria-labelledby="pencere-bas">
+  <div class="pencere">
+    <button class="pencere-kapat" type="button" aria-label="Kapat" id="pencere-kapat">×</button>
+    <div id="pencere-icerik"></div>
   </div>
 </dialog>
-
-<div class="bildirim" id="bildirim" role="status" aria-live="polite" hidden><span id="bildirim-metin"></span><button class="dug-yalin" type="button" id="bildirim-sepet">Sepeti aç</button></div>
 
 <form name="siparis" data-netlify="true" netlify-honeypot="bot-alani" hidden>
   <input name="bot-alani"><input name="siparis_no"><input name="durum"><input name="ad_soyad"><input name="eposta"><input name="telefon"><input name="adres"><input name="urunler"><input name="tutar"><input name="not">
 </form>
 
 <script>
-const URUNLER = [{"id": "bitez", "ad": "BİTEZ", "tur": "Sandalye", "fiyat": 6900, "kisa": "Öne yatık tek panel, iki yan taşıyıcı ve yuvarlak oturak.", "aciklama": ["Ön panel sandalyenin hem ayağı hem sırtı. Zemine 65 derecelik açıyla basar. İki yan taşıyıcı panelin penceresinden ve yuvalarından geçer, oturak bunların üstüne oturur.", "Oturak ve sırt altı konfirmat vidayla taşıyıcılara bağlanır. Vidalar ve alyan anahtarı kutudadır."], "olcu": [["Genişlik", "44 cm"], ["Derinlik", "53 cm"], ["Yükseklik", "79 cm"], ["Oturma yüksekliği", "45 cm"]], "kutu": "90 × 51 × 10 cm", "kg": "6,9 kg", "parca": "4 parça, 6 vida", "kurulum": "3 dakika", "alet": "Alyan anahtarı (kutuda)"}, {"id": "yali", "ad": "YALI", "tur": "Raf", "fiyat": 5400, "kisa": "Dört dikme, üç raf. Rafların kulakları dikmelerden dışarı taşar.", "aciklama": ["Her rafın köşelerinde birer kulak var. Kulaklar dikmelerdeki deliklerden geçer ve yuvarlak uçlarıyla dışarıda görünür kalır. Raflar yerine oturduğunda dikmeleri birbirine kilitler; vida ya da tutkal gerekmez.", "Kanepe yanında sehpa, yatak başında komodin, antrede ayakkabılık olarak kullanılabilir."], "olcu": [["Genişlik", "60 cm"], ["Derinlik", "42 cm"], ["Yükseklik", "52 cm"], ["Raf arası", "18 cm"]], "kutu": "63 × 45 × 16 cm", "kg": "9,5 kg", "parca": "7 parça", "kurulum": "5 dakika", "alet": "Gerekmez; lastik tokmak işi kolaylaştırır"}, {"id": "gumusluk", "ad": "GÜMÜŞLÜK", "tur": "Orta sehpa", "fiyat": 7200, "kisa": "70 cm yuvarlak tabla ve kancalı dört ayak.", "aciklama": ["Ayakların üst ucu kanca biçiminde kesildi. Her ayak tablanın kenarını dışarıdan kavrar; tablanın ağırlığı ayakları içe doğru yaslar ve sehpa sabit durur.", "Sehpayı taşırken tablanın altından, ayaklara yakın yerden tutun."], "olcu": [["Tabla çapı", "70 cm"], ["Ayaklarla genişlik", "76 cm"], ["Tabla yüksekliği", "42 cm"]], "kutu": "73 × 73 × 12 cm", "kg": "6,6 kg", "parca": "5 parça", "kurulum": "1 dakika", "alet": "Gerekmez"}, {"id": "turgut", "ad": "TURGUT", "tur": "Tabure", "fiyat": 3900, "kisa": "Ortadan çaprazlanan iki panel ve renkli oturak.", "aciklama": ["İki ayak paneli, damla biçimli pencerelerinin üstünden ve altından birbirine geçer. Oturaktaki dört yuva panellerin kulaklarını alır; kulak uçları oturak yüzeyiyle aynı hizada kalır.", "Oturağın üst yüzü begonvil renginde HPL kaplıdır. Su lekesine ve çizilmeye karşı dayanıklıdır."], "olcu": [["Oturak çapı", "33 cm"], ["Genişlik", "37 cm"], ["Yükseklik", "46 cm"]], "kutu": "49 × 41 × 8 cm", "kg": "4,3 kg", "parca": "3 parça", "kurulum": "1 dakika", "alet": "Gerekmez"}, {"id": "ortakent", "ad": "ORTAKENT", "tur": "Tekli koltuk", "fiyat": 14900, "kisa": "Geniş oturak, yatık sırt, pimle kilitlenen yanlar.", "aciklama": ["Oturağın ve sırtlığın kenarlarındaki diller yan panellerdeki yuvalardan geçip dışarı taşar. Her dile bir kayın pim çakılır; pim yan paneli içe doğru sıkıştırır ve koltuk sallanmaz.", "Sırtlık dikeyden 15 derece geriye yatık, oturak 5 derece eğimli. Yan paneller kolçak yüksekliğinde ve üstlerinde birer taşıma tutamağı var."], "olcu": [["Genişlik", "60 cm (dillerle 65 cm)"], ["Derinlik", "62 cm"], ["Yükseklik", "81 cm"], ["Oturma yüksekliği", "40 cm"], ["Kolçak yüksekliği", "64 cm"]], "kutu": "68 × 65 × 10 cm", "kg": "15 kg", "parca": "4 parça, 8 kayın pim", "kurulum": "10 dakika", "alet": "Çekiç"}, {"id": "katlanir-sandalye", "ad": "KATLANIR", "tur": "Sandalye", "fiyat": 5900, "kisa": "Tek panelden açılan sandalye. Kapatınca 18 mm kalınlığında.", "aciklama": ["Dış çerçeve ön ayakları ve sırtlığı, iç çerçeve arka ayakları oluşturur. İki çerçeve ve oturak dört çelik pimle birbirine bağlıdır. Oturağı indirdiğinizde iç çerçevenin iki dili oturaktaki yuvalara girer ve sandalye açık konumda kilitlenir.", "Katlamak için oturağın ön kenarını kaldırın ve çerçeveleri kapatın. Sandalye 44 × 94 cm’lik tek bir panele döner; üstteki tutamaktan taşınır, duvara asılabilir.", "Oturağın üst yüzü begonvil renginde HPL kaplıdır."], "olcu": [["Genişlik", "44 cm"], ["Derinlik", "56 cm"], ["Yükseklik", "79 cm"], ["Oturma yüksekliği", "45–47 cm"], ["Katlı", "44 × 94 × 1,8 cm"]], "kutu": "97 × 47 × 4 cm", "kg": "3,7 kg", "parca": "3 parça, 4 pim (kurulu gelir)", "kurulum": "Açmak 5 saniye", "alet": "Gerekmez", "alt": ["Açık KATLANIR sandalye", "KATLANIR sandalye katlanırken", "Katlanmış sandalye: tek panel"]}, {"id": "katlanir-tabure", "ad": "KATLANIR", "tur": "Tabure", "fiyat": 4400, "kisa": "Açınca 45 cm tabure, kapatınca tek panel.", "aciklama": ["İki çerçeve çapraz durur. Oturak dış çerçevenin uçlarına pimle bağlıdır; indirdiğinizde iç çerçevenin iki dili oturaktaki yuvalara girer ve tabure kilitlenir.", "Oturaktaki tutamak katlıyken panelin üst kenarında kalır, tabureyi bir elle taşırsınız.", "Oturağın üst yüzü begonvil renginde HPL kaplıdır."], "olcu": [["Genişlik", "44 cm"], ["Derinlik", "51 cm"], ["Yükseklik", "46 cm"], ["Oturak", "44 × 30 cm"], ["Oturma yüksekliği", "45 cm"], ["Katlı", "44 × 90 × 1,8 cm"]], "kutu": "93 × 47 × 4 cm", "kg": "3,3 kg", "parca": "3 parça, 4 pim (kurulu gelir)", "kurulum": "Açmak 5 saniye", "alet": "Gerekmez", "alt": ["Açık KATLANIR tabure", "KATLANIR tabure katlanırken", "Katlanmış tabure: tek panel"]}, {"id": "katlanir-bar", "ad": "KATLANIR", "tur": "Bar taburesi", "fiyat": 5400, "kisa": "65 cm oturak ve ayaklık. Kapatınca tek panel.", "aciklama": ["Taburedeki mekanizmanın aynısı: çapraz iki çerçeve, pimle bağlı oturak ve oturağı kilitleyen iki dil. Öndeki çerçevede 27 cm yükseklikte bir ayaklık var.", "Oturma yüksekliği 90 cm’lik mutfak tezgâhlarına ve bar masalarına uygun.", "Oturağın üst yüzü begonvil renginde HPL kaplıdır."], "olcu": [["Genişlik", "44 cm"], ["Derinlik", "56 cm"], ["Yükseklik", "66 cm"], ["Oturak", "44 × 33 cm"], ["Oturma yüksekliği", "65 cm"], ["Ayaklık yüksekliği", "27 cm"], ["Katlı", "44 × 112 × 1,8 cm"]], "kutu": "115 × 47 × 4 cm", "kg": "3,9 kg", "parca": "3 parça, 4 pim (kurulu gelir)", "kurulum": "Açmak 5 saniye", "alet": "Gerekmez", "alt": ["Açık KATLANIR bar taburesi", "KATLANIR bar taburesi katlanırken", "Katlanmış bar taburesi: tek panel"]}, {"id": "kanat", "ad": "KANAT", "tur": "Koltuk", "fiyat": 12900, "kisa": "Kanat biçimli iki yan panel, geçmeli oturak ve sırtlık.", "aciklama": ["Oturağın ve sırtlığın dilleri yan panellerdeki yuvalardan geçer ve dış yüzle aynı hizada biter. Yan panellerin üst kenarı kolçak olur ve sırta doğru yükselir.", "Her yan panel, dillerin arasından oturağa ve sırtlığa ikişer konfirmat vidayla bağlanır. Vida başları ahşap tapayla kapanır.", "Oturak 5 derece, sırtlık dikeyden 13 derece geriye eğimli."], "olcu": [["Genişlik", "54 cm"], ["Derinlik", "61 cm"], ["Yükseklik", "79 cm"], ["Oturma yüksekliği", "43 cm"], ["Kolçak yüksekliği", "60 cm (önde)"]], "kutu": "82 × 64 × 9 cm", "kg": "12,3 kg", "parca": "4 parça, 8 vida", "kurulum": "10 dakika", "alet": "Alyan anahtarı (kutuda)"}];
-const METINLER = {"mesafeli-satis": "<h1>Mesafeli satış sözleşmesi</h1>\n<p class=\"tarih\">Son güncelleme: [gg.aa.2026]</p>\n<h2>1. Taraflar</h2><p><strong>Satıcı:</strong> [Firma unvanı]<br>\n<strong>Adres:</strong> [Atölye adresi], Bodrum / Muğla<br>\n<strong>Telefon:</strong> [0 252 000 00 00] &nbsp; <strong>E-posta:</strong> [merhaba@alanadi.com]<br>\n<strong>Vergi dairesi / no:</strong> [Bodrum V.D. / 0000000000] &nbsp; <strong>MERSİS:</strong> [0000000000000000]</p>\n<p><strong>Alıcı:</strong> Sipariş formunda adı, adresi ve iletişim bilgileri yer alan kişi.</p>\n<h2>2. Konu</h2>\n<p>Bu sözleşme, Alıcının AYYO internet sitesinden elektronik ortamda sipariş verdiği ürünlerin satışı ve teslimine ilişkin tarafların hak ve yükümlülüklerini, 6502 sayılı Tüketicinin Korunması Hakkında Kanun ve Mesafeli Sözleşmeler Yönetmeliği hükümlerine göre düzenler.</p>\n<h2>3. Ürün, fiyat ve ödeme</h2>\n<p>Ürünlerin adı, adedi, KDV dahil satış fiyatı ve ödeme bilgisi sipariş özetinde ve Alıcıya gönderilen sipariş onay e-postasında yer alır. Türkiye içi kargo ücretsizdir. Ödeme kredi kartı veya banka kartıyla, iyzico ödeme altyapısı üzerinden alınır; kart bilgileri Satıcıya iletilmez.</p>\n<h2>4. Teslimat</h2>\n<p>Ürün, ödemenin onaylanmasından sonra en geç 5 iş günü içinde kargoya verilir ve Alıcının bildirdiği adrese teslim edilir. Teslim süresi yasal 30 günlük süreyi aşamaz. Teslimat sırasında hasarlı görülen paket için kargo görevlisine tutanak tutturulmalıdır.</p>\n<h2>5. Cayma hakkı</h2>\n<p>Alıcı, ürünü teslim aldığı tarihten itibaren 14 gün içinde herhangi bir gerekçe göstermeden ve cezai şart ödemeden sözleşmeden cayabilir. Cayma bildirimi [merhaba@alanadi.com] adresine yazılı olarak yapılır. Ürün, bildirimden itibaren 10 gün içinde, kurulmamış ya da sökülmüş halde, tüm parçalarıyla ve mümkünse orijinal kutusunda iade edilir. Satıcı, iade ürünün kendisine ulaşmasından itibaren 14 gün içinde ödemeyi Alıcının kullandığı karta iade eder.</p>\n<h2>6. Garanti ve ayıplı mal</h2>\n<p>Ürünler üretim hatalarına karşı 2 yıl garantilidir. Ayıplı ürün durumunda Alıcı, 6502 sayılı Kanun'un 11. maddesindeki seçimlik haklarını kullanabilir. Kullanım hatası, dış mekânda kullanım, neme veya darbeye bağlı hasarlar garanti kapsamında değildir.</p>\n<h2>7. Uyuşmazlık</h2>\n<p>Bu sözleşmeden doğan uyuşmazlıklarda, Ticaret Bakanlığınca her yıl ilan edilen parasal sınırlar içinde Alıcının yerleşim yerindeki Tüketici Hakem Heyetleri, bu sınırları aşan durumlarda Tüketici Mahkemeleri yetkilidir.</p>\n<h2>8. Yürürlük</h2>\n<p>Alıcı, siparişi onaylamadan önce bu sözleşmeyi ve ön bilgilendirme formunu okuduğunu ve kabul ettiğini onaylar. Sözleşme, siparişin onaylandığı anda yürürlüğe girer.</p>", "on-bilgilendirme": "<h1>Ön bilgilendirme formu</h1>\n<p class=\"tarih\">Son güncelleme: [gg.aa.2026]</p>\n<h2>Satıcı bilgileri</h2><p><strong>Satıcı:</strong> [Firma unvanı]<br>\n<strong>Adres:</strong> [Atölye adresi], Bodrum / Muğla<br>\n<strong>Telefon:</strong> [0 252 000 00 00] &nbsp; <strong>E-posta:</strong> [merhaba@alanadi.com]<br>\n<strong>Vergi dairesi / no:</strong> [Bodrum V.D. / 0000000000] &nbsp; <strong>MERSİS:</strong> [0000000000000000]</p>\n<h2>Ürünün temel nitelikleri</h2>\n<p>Ürünlerin ölçüleri, malzemesi, parça sayısı ve kutu bilgileri ilgili ürün sayfasında yer alır. Tüm ürünler 18 mm huş kontrplaktan üretilir ve kurulmamış olarak, düz kutuda gönderilir.</p>\n<h2>Fiyat ve ödeme</h2>\n<p>Ürün sayfalarında ve sipariş özetinde gösterilen fiyatlara KDV dahildir. Türkiye içi kargo ücretsizdir. Ödeme, iyzico güvenli ödeme sayfasında kredi kartı veya banka kartıyla yapılır; taksit seçenekleri ödeme sayfasında gösterilir.</p>\n<h2>Teslimat</h2>\n<p>Sipariş, ödeme onayından sonra en geç 5 iş günü içinde kargoya verilir. Kargo takip numarası e-posta ile bildirilir.</p>\n<h2>Cayma hakkı</h2>\n<p>Teslimden itibaren 14 gün içinde gerekçe göstermeden cayma hakkınız vardır. Ayrıntılar için <a href=\"#iade\">iade ve cayma hakkı</a> sayfasına bakın.</p>\n<h2>Şikâyet ve itiraz</h2>\n<p>Şikâyetlerinizi [merhaba@alanadi.com] adresine iletebilirsiniz. Uyuşmazlıklarda Tüketici Hakem Heyetleri ve Tüketici Mahkemeleri yetkilidir.</p>", "iade": "<h1>İade ve cayma hakkı</h1>\n<p class=\"tarih\">Son güncelleme: [gg.aa.2026]</p>\n<h2>14 gün içinde iade</h2>\n<p>Ürünü teslim aldığınız günden itibaren 14 gün içinde, sebep belirtmeden iade edebilirsiniz. Bunun için [merhaba@alanadi.com] adresine sipariş numaranızla birlikte yazmanız yeterli.</p>\n<h2>Ürünü nasıl gönderirim?</h2>\n<p>Ürünü söküp tüm parçalarıyla, mümkünse geldiği kutuya koyun. Size bir kargo iade kodu göndeririz; iade kargosu ücretsizdir.</p>\n<h2>Paranız ne zaman iade edilir?</h2>\n<p>Ürün atölyemize ulaştıktan sonra en geç 14 gün içinde, ödemeyi yaptığınız karta iade edilir. Paranın hesabınıza geçme süresi bankanıza bağlıdır.</p>\n<h2>Hasarlı veya eksik parça</h2>\n<p>Kutu hasarlı geldiyse kargo görevlisine tutanak tutturun. Eksik ya da hasarlı parça için fotoğrafla birlikte bize yazın; parçayı ücretsiz göndeririz.</p>", "kvkk": "<h1>KVKK aydınlatma metni</h1>\n<p class=\"tarih\">Son güncelleme: [gg.aa.2026]</p>\n<p>6698 sayılı Kişisel Verilerin Korunması Kanunu uyarınca veri sorumlusu sıfatıyla [Firma unvanı] olarak, kişisel verilerinizi aşağıda açıklanan kapsamda işliyoruz.</p>\n<h2>İşlenen veriler</h2>\n<p>Ad, soyad, e-posta, telefon, teslimat ve fatura adresi, isteğe bağlı olarak TC kimlik numarası, sipariş ve işlem bilgileri. Kart bilgileriniz tarafımızca işlenmez; ödeme iyzico tarafından alınır.</p>\n<h2>İşleme amaçları ve hukuki sebep</h2>\n<p>Siparişinizin alınması, teslimi, faturalandırılması, iade ve garanti süreçlerinin yürütülmesi ile yasal yükümlülüklerimizin yerine getirilmesi. Hukuki sebepler: sözleşmenin kurulması ve ifası, hukuki yükümlülük ve meşru menfaat (KVKK m.5/2-c, ç, f).</p>\n<h2>Aktarım</h2>\n<p>Verileriniz yalnızca bu amaçlarla sınırlı olarak kargo şirketine, ödeme kuruluşu iyzico'ya, e-fatura hizmet sağlayıcısına ve yasal olarak yetkili kamu kurumlarına aktarılır.</p>\n<h2>Haklarınız</h2>\n<p>KVKK m.11 kapsamındaki haklarınız için [merhaba@alanadi.com] adresine yazabilirsiniz. Başvurunuz en geç 30 gün içinde yanıtlanır.</p>\n<p><strong>Satıcı:</strong> [Firma unvanı]<br>\n<strong>Adres:</strong> [Atölye adresi], Bodrum / Muğla<br>\n<strong>Telefon:</strong> [0 252 000 00 00] &nbsp; <strong>E-posta:</strong> [merhaba@alanadi.com]<br>\n<strong>Vergi dairesi / no:</strong> [Bodrum V.D. / 0000000000] &nbsp; <strong>MERSİS:</strong> [0000000000000000]</p>", "gizlilik": "<h1>Gizlilik ve çerezler</h1>\n<p class=\"tarih\">Son güncelleme: [gg.aa.2026]</p>\n<p>Bu site reklam veya takip çerezi kullanmaz. Sepetinizdeki ürünler yalnızca tarayıcınızda, siz siparişi tamamlayana kadar saklanır.</p>\n<p>Ödeme sırasında iyzico'nun ödeme sayfası, güvenlik ve dolandırıcılık önleme amacıyla kendi zorunlu çerezlerini kullanabilir.</p>\n<p>Yazı tipleri ve görseller kendi sunucumuzdan yüklenir; ziyaretiniz üçüncü taraf sunuculara bildirilmez.</p>"};
-const BUL = Object.fromEntries(URUNLER.map(u => [u.id, u]));
-const TL = n => new Intl.NumberFormat('tr-TR').format(n) + ' TL';
+const URUN = { id: 'katlanir-sandalye', fiyat: 5900 };
+const METINLER = {"mesafeli-satis": "<h1>Mesafeli satış sözleşmesi</h1>\n<p class=\"tarih\">Son güncelleme: [gg.aa.2026]</p>\n<h2>1. Taraflar</h2><p><strong>Satıcı:</strong> [Firma unvanı]<br>\n<strong>Adres:</strong> [Atölye adresi], Bodrum / Muğla<br>\n<strong>Telefon:</strong> [0 252 000 00 00] &nbsp; <strong>E-posta:</strong> [merhaba@alanadi.com]<br>\n<strong>Vergi dairesi / no:</strong> [Bodrum V.D. / 0000000000] &nbsp; <strong>MERSİS:</strong> [0000000000000000]</p>\n<p><strong>Alıcı:</strong> Sipariş formunda adı, adresi ve iletişim bilgileri yer alan kişi.</p>\n<h2>2. Konu</h2>\n<p>Bu sözleşme, Alıcının AYYO internet sitesinden elektronik ortamda sipariş verdiği ürünlerin satışı ve teslimine ilişkin tarafların hak ve yükümlülüklerini, 6502 sayılı Tüketicinin Korunması Hakkında Kanun ve Mesafeli Sözleşmeler Yönetmeliği hükümlerine göre düzenler.</p>\n<h2>3. Ürün, fiyat ve ödeme</h2>\n<p>Ürünlerin adı, adedi, KDV dahil satış fiyatı ve ödeme bilgisi sipariş özetinde ve Alıcıya gönderilen sipariş onay e-postasında yer alır. Türkiye içi kargo ücretsizdir. Ödeme kredi kartı veya banka kartıyla, iyzico ödeme altyapısı üzerinden alınır; kart bilgileri Satıcıya iletilmez.</p>\n<h2>4. Teslimat</h2>\n<p>Ürün, ödemenin onaylanmasından sonra en geç 5 iş günü içinde kargoya verilir ve Alıcının bildirdiği adrese teslim edilir. Teslim süresi yasal 30 günlük süreyi aşamaz. Teslimat sırasında hasarlı görülen paket için kargo görevlisine tutanak tutturulmalıdır.</p>\n<h2>5. Cayma hakkı</h2>\n<p>Alıcı, ürünü teslim aldığı tarihten itibaren 14 gün içinde herhangi bir gerekçe göstermeden ve cezai şart ödemeden sözleşmeden cayabilir. Cayma bildirimi [merhaba@alanadi.com] adresine yazılı olarak yapılır. Ürün, bildirimden itibaren 10 gün içinde, katlanmış halde ve mümkünse orijinal kutusunda iade edilir. Satıcı, iade ürünün kendisine ulaşmasından itibaren 14 gün içinde ödemeyi Alıcının kullandığı karta iade eder.</p>\n<h2>6. Garanti ve ayıplı mal</h2>\n<p>Ürünler üretim hatalarına karşı 2 yıl garantilidir. Ayıplı ürün durumunda Alıcı, 6502 sayılı Kanun'un 11. maddesindeki seçimlik haklarını kullanabilir. Kullanım hatası, dış mekânda kullanım, neme veya darbeye bağlı hasarlar garanti kapsamında değildir.</p>\n<h2>7. Uyuşmazlık</h2>\n<p>Bu sözleşmeden doğan uyuşmazlıklarda, Ticaret Bakanlığınca her yıl ilan edilen parasal sınırlar içinde Alıcının yerleşim yerindeki Tüketici Hakem Heyetleri, bu sınırları aşan durumlarda Tüketici Mahkemeleri yetkilidir.</p>\n<h2>8. Yürürlük</h2>\n<p>Alıcı, siparişi onaylamadan önce bu sözleşmeyi ve ön bilgilendirme formunu okuduğunu ve kabul ettiğini onaylar. Sözleşme, siparişin onaylandığı anda yürürlüğe girer.</p>", "on-bilgilendirme": "<h1>Ön bilgilendirme formu</h1>\n<p class=\"tarih\">Son güncelleme: [gg.aa.2026]</p>\n<h2>Satıcı bilgileri</h2><p><strong>Satıcı:</strong> [Firma unvanı]<br>\n<strong>Adres:</strong> [Atölye adresi], Bodrum / Muğla<br>\n<strong>Telefon:</strong> [0 252 000 00 00] &nbsp; <strong>E-posta:</strong> [merhaba@alanadi.com]<br>\n<strong>Vergi dairesi / no:</strong> [Bodrum V.D. / 0000000000] &nbsp; <strong>MERSİS:</strong> [0000000000000000]</p>\n<h2>Ürünün temel nitelikleri</h2>\n<p>Ürünün ölçüleri ve malzemesi ürün sayfasında yer alır. AYYO Katlanır Sandalye 24 mm huş kontrplaktan üretilir; kurulu ve katlanmış olarak, düz kutuda gönderilir.</p>\n<h2>Fiyat ve ödeme</h2>\n<p>Ürün sayfasında ve sipariş özetinde gösterilen fiyatlara KDV dahildir. Türkiye içi kargo ücretsizdir. Ödeme, iyzico güvenli ödeme sayfasında kredi kartı veya banka kartıyla yapılır; taksit seçenekleri ödeme sayfasında gösterilir.</p>\n<h2>Teslimat</h2>\n<p>Sipariş, ödeme onayından sonra en geç 5 iş günü içinde kargoya verilir. Kargo takip numarası e-posta ile bildirilir.</p>\n<h2>Cayma hakkı</h2>\n<p>Teslimden itibaren 14 gün içinde gerekçe göstermeden cayma hakkınız vardır. Ayrıntılar için <a href=\"#iade\">iade ve cayma hakkı</a> sayfasına bakın.</p>\n<h2>Şikâyet ve itiraz</h2>\n<p>Şikâyetlerinizi [merhaba@alanadi.com] adresine iletebilirsiniz. Uyuşmazlıklarda Tüketici Hakem Heyetleri ve Tüketici Mahkemeleri yetkilidir.</p>", "iade": "<h1>İade ve cayma hakkı</h1>\n<p class=\"tarih\">Son güncelleme: [gg.aa.2026]</p>\n<h2>14 gün içinde iade</h2>\n<p>Ürünü teslim aldığınız günden itibaren 14 gün içinde, sebep belirtmeden iade edebilirsiniz. Bunun için [merhaba@alanadi.com] adresine sipariş numaranızla birlikte yazmanız yeterli.</p>\n<h2>Ürünü nasıl gönderirim?</h2>\n<p>Sandalyeyi katlayıp mümkünse geldiği kutuya koyun. Size bir kargo iade kodu göndeririz; iade kargosu ücretsizdir.</p>\n<h2>Paranız ne zaman iade edilir?</h2>\n<p>Ürün atölyemize ulaştıktan sonra en geç 14 gün içinde, ödemeyi yaptığınız karta iade edilir. Paranın hesabınıza geçme süresi bankanıza bağlıdır.</p>\n<h2>Hasarlı veya eksik parça</h2>\n<p>Kutu hasarlı geldiyse kargo görevlisine tutanak tutturun. Eksik ya da hasarlı parça için fotoğrafla birlikte bize yazın; parçayı ücretsiz göndeririz.</p>", "kvkk": "<h1>KVKK aydınlatma metni</h1>\n<p class=\"tarih\">Son güncelleme: [gg.aa.2026]</p>\n<p>6698 sayılı Kişisel Verilerin Korunması Kanunu uyarınca veri sorumlusu sıfatıyla [Firma unvanı] olarak, kişisel verilerinizi aşağıda açıklanan kapsamda işliyoruz.</p>\n<h2>İşlenen veriler</h2>\n<p>Ad, soyad, e-posta, telefon, teslimat ve fatura adresi, isteğe bağlı olarak TC kimlik numarası, sipariş ve işlem bilgileri. Kart bilgileriniz tarafımızca işlenmez; ödeme iyzico tarafından alınır.</p>\n<h2>İşleme amaçları ve hukuki sebep</h2>\n<p>Siparişinizin alınması, teslimi, faturalandırılması, iade ve garanti süreçlerinin yürütülmesi ile yasal yükümlülüklerimizin yerine getirilmesi. Hukuki sebepler: sözleşmenin kurulması ve ifası, hukuki yükümlülük ve meşru menfaat (KVKK m.5/2-c, ç, f).</p>\n<h2>Aktarım</h2>\n<p>Verileriniz yalnızca bu amaçlarla sınırlı olarak kargo şirketine, ödeme kuruluşu iyzico'ya, e-fatura hizmet sağlayıcısına ve yasal olarak yetkili kamu kurumlarına aktarılır.</p>\n<h2>Haklarınız</h2>\n<p>KVKK m.11 kapsamındaki haklarınız için [merhaba@alanadi.com] adresine yazabilirsiniz. Başvurunuz en geç 30 gün içinde yanıtlanır.</p>\n<p><strong>Satıcı:</strong> [Firma unvanı]<br>\n<strong>Adres:</strong> [Atölye adresi], Bodrum / Muğla<br>\n<strong>Telefon:</strong> [0 252 000 00 00] &nbsp; <strong>E-posta:</strong> [merhaba@alanadi.com]<br>\n<strong>Vergi dairesi / no:</strong> [Bodrum V.D. / 0000000000] &nbsp; <strong>MERSİS:</strong> [0000000000000000]</p>", "gizlilik": "<h1>Gizlilik ve çerezler</h1>\n<p class=\"tarih\">Son güncelleme: [gg.aa.2026]</p>\n<p>Bu site reklam veya takip çerezi kullanmaz. Ödeme sonucunu gösterebilmek için sipariş numaranız yalnızca tarayıcınızda, kısa bir süre saklanır.</p>\n<p>Ödeme sırasında iyzico'nun ödeme sayfası, güvenlik ve dolandırıcılık önleme amacıyla kendi zorunlu çerezlerini kullanabilir.</p>\n<p>Yazı tipleri ve görseller kendi sunucumuzdan yüklenir; ziyaretiniz üçüncü taraf sunuculara bildirilmez.</p>"};
 const $ = s => document.querySelector(s);
-const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const tl = n => n.toLocaleString('tr-TR') + ' TL';
 
-/* ---------- sepet (tarayıcıda saklanır) */
-const ANAHTAR = 'ayyo-sepet';
-let sepet = {};
-try { sepet = JSON.parse(localStorage.getItem(ANAHTAR)) || {}; } catch (e) { sepet = {}; }
-for (const k of Object.keys(sepet)) if (!BUL[k] || !(sepet[k] > 0)) delete sepet[k];
-function kaydet() { try { localStorage.setItem(ANAHTAR, JSON.stringify(sepet)); } catch (e) {} }
-function adetToplam() { return Object.values(sepet).reduce((a, b) => a + b, 0); }
-function tutar() { return Object.entries(sepet).reduce((a, [k, n]) => a + BUL[k].fiyat * n, 0); }
-function sepeteEkle(id, n) {
-  sepet[id] = Math.min(20, (sepet[id] || 0) + n); kaydet(); ciz();
-  bildir(`${BUL[id].ad} ${BUL[id].tur.toLocaleLowerCase('tr')} sepete eklendi.`);
-}
-function adetAyarla(id, n) {
-  if (n <= 0) delete sepet[id]; else sepet[id] = Math.min(20, n);
-  kaydet(); ciz();
-}
+/* üst şerit: açılış görselinden çıkınca zemin alır */
+const ust = $('#ust');
+new IntersectionObserver(([e]) => { if (e.isIntersecting) ust.removeAttribute('data-dolu'); else ust.setAttribute('data-dolu', ''); },
+  { rootMargin: '-68px 0px 0px 0px' }).observe($('#acilis'));
 
-/* ---------- çizim */
-function ozetHtml(u) {
-  return `<dl class="ozet">
-    <div><dt>Ölçü</dt><dd>${esc(u.olcu.slice(0, 3).map(o => o[1].replace(' cm', '').replace(/ \(.*\)/, '')).join(' × '))} cm</dd></div>
-    <div><dt>Ağırlık</dt><dd>${esc(u.kg)}</dd></div>
-    <div><dt>Kurulum</dt><dd>${esc(u.kurulum)}</dd></div></dl>`;
-}
-function satirlariCiz() {
-  $('#satirlar').innerHTML = URUNLER.map((u, i) => `
-    <li class="satir">
-      <a class="gorsel" href="#urun-${u.id}" tabindex="-1" aria-hidden="true"><img src="img/${u.id}-1.webp" width="1400" height="1400" alt="" ${i > 0 ? 'loading="lazy"' : ''}></a>
-      <div class="bilgi">
-        <a class="ad stencil" href="#urun-${u.id}">${esc(u.ad)}</a>
-        <p class="tur">${esc(u.tur)}</p>
-        <p class="kisa">${esc(u.kisa)}</p>
-        ${ozetHtml(u)}
-        <div class="alt-sira">
-          <span class="fiyat">${TL(u.fiyat)}</span>
-          <a class="dug" href="#urun-${u.id}">İncele</a>
-          <button class="dug dug-ana" type="button" data-ekle="${u.id}">Sepete ekle</button>
-        </div>
-      </div>
-    </li>`).join('');
-}
-function sepetCiz() {
-  const n = adetToplam();
-  const say = $('#sepet-say'); say.textContent = n; say.classList.toggle('dolu', n > 0);
-  const liste = $('#sepet-liste');
-  if (!n) {
-    liste.innerHTML = `<li class="bos"><p>Sepetiniz boş.</p><a class="dug" href="#urunler" data-kapat>Ürünlere bak</a></li>`;
-    $('#sepet-alt').hidden = true; return;
-  }
-  $('#sepet-alt').hidden = false;
-  liste.innerHTML = Object.entries(sepet).map(([id, adet]) => { const u = BUL[id]; return `
-    <li class="kalem">
-      <img src="img/${id}-1.webp" width="84" height="84" alt="">
-      <div><div class="k-ad">${esc(u.ad)}</div><div class="k-tur">${esc(u.tur)}</div>
-        <div class="adet" role="group" aria-label="${esc(u.ad)} ${esc(u.tur.toLocaleLowerCase('tr'))} adedi">
-          <button type="button" data-azalt="${id}" aria-label="Bir azalt">−</button><output aria-live="polite">${adet}</output><button type="button" data-arttir="${id}" aria-label="Bir artır">+</button>
-        </div></div>
-      <div class="sag"><span class="fiyat">${TL(u.fiyat * adet)}</span><button class="dug-yalin" type="button" data-sil="${id}">Kaldır</button></div>
-    </li>`; }).join('');
-  $('#sepet-ara').textContent = TL(tutar());
-  $('#sepet-toplam').textContent = TL(tutar());
-}
-function ozetCiz() {
-  $('#ozet-liste').innerHTML = Object.entries(sepet).map(([id, a]) => `<li><span>${a} × ${esc(BUL[id].ad)} ${esc(BUL[id].tur.toLocaleLowerCase('tr'))}</span><span>${TL(BUL[id].fiyat * a)}</span></li>`).join('') || '<li>Sepetiniz boş.</li>';
-  $('#ozet-ara').textContent = TL(tutar()); $('#ozet-toplam').textContent = TL(tutar());
-  $('#ode-dug').disabled = adetToplam() === 0;
-}
-function ciz() { sepetCiz(); ozetCiz(); }
-
-function urunCiz(u) {
-  const resim = [1, 2, 3].map(i => `img/${u.id}-${i}.webp`);
-  const alt = u.alt || [`${u.ad} ${u.tur.toLocaleLowerCase('tr')}, önden`, `${u.ad}, arkadan`, `${u.ad}, kutudan çıkan parçalar`];
-  const satir = (a, b) => `<tr><th scope="row">${esc(a)}</th><td>${esc(b)}</td></tr>`;
-  $('#g-urun').innerHTML = `<div class="kap">
-    <a class="geri" href="#urunler">Tüm ürünler</a>
-    <div class="urun">
-      <div class="galeri">
-        <div class="ana"><img id="ana-resim" src="${resim[0]}" width="1400" height="1400" alt="${esc(alt[0])}"></div>
-        <div class="kucukler" role="group" aria-label="Görseller">
-          ${resim.map((r, i) => `<button type="button" data-resim="${i}" aria-pressed="${i === 0}" aria-label="${esc(alt[i])}"><img src="${r}" width="300" height="300" alt=""></button>`).join('')}
-        </div>
-      </div>
-      <div class="urun-bilgi">
-        <div><h1 class="ad stencil">${esc(u.ad)}</h1><p class="tur">${esc(u.tur)}</p></div>
-        <p class="fiyat">${TL(u.fiyat)}</p>
-        <div class="satin">
-          <div class="adet" role="group" aria-label="Adet"><button type="button" id="u-azalt" aria-label="Bir azalt">−</button><output id="u-adet" aria-live="polite">1</output><button type="button" id="u-arttir" aria-label="Bir artır">+</button></div>
-          <button class="dug dug-ana" type="button" id="u-ekle">Sepete ekle</button>
-        </div>
-        <p class="guven">Ücretsiz kargo. 5 iş günü içinde kargoda. 14 gün içinde iade.</p>
-        <div class="aciklama">${u.aciklama.map(p => `<p>${esc(p)}</p>`).join('')}</div>
-        <table class="tablo"><caption>Ölçüler</caption><tbody>${u.olcu.map(o => satir(o[0], o[1])).join('')}</tbody></table>
-        <table class="tablo"><caption>Kutuda</caption><tbody>
-          ${satir('Parça', u.parca)}${satir('Kutu ölçüsü', u.kutu)}${satir('Ağırlık', u.kg)}${satir('Kurulum süresi', u.kurulum)}${satir('Gereken alet', u.alet)}${satir('Malzeme', '18 mm huş kontrplak, mat vernik')}
-        </tbody></table>
-      </div>
-    </div></div>`;
-  let adet = 1;
-  const yaz = () => { $('#u-adet').textContent = adet; };
-  $('#u-azalt').onclick = () => { adet = Math.max(1, adet - 1); yaz(); };
-  $('#u-arttir').onclick = () => { adet = Math.min(20, adet + 1); yaz(); };
-  $('#u-ekle').onclick = () => sepeteEkle(u.id, adet);
-  document.querySelectorAll('[data-resim]').forEach(b => b.onclick = () => {
-    const i = +b.dataset.resim; $('#ana-resim').src = resim[i]; $('#ana-resim').alt = alt[i];
-    document.querySelectorAll('[data-resim]').forEach(x => x.setAttribute('aria-pressed', x === b));
-  });
-  document.title = `${u.ad} ${u.tur.toLocaleLowerCase('tr')} · AYYO`;
-}
-
-/* ---------- bildirim */
-let bildirimZaman;
-function bildir(metin) {
-  $('#bildirim-metin').textContent = metin; $('#bildirim').hidden = false;
-  clearTimeout(bildirimZaman); bildirimZaman = setTimeout(() => { $('#bildirim').hidden = true; }, 4000);
-}
-
-/* ---------- sepet çekmecesi */
-const dlg = $('#sepet');
-function sepetAc() { $('#bildirim').hidden = true; sepetCiz(); if (!dlg.open) dlg.showModal(); }
-$('#sepet-ac').onclick = sepetAc;
-$('#bildirim-sepet').onclick = sepetAc;
-$('#sepet-kapat').onclick = () => dlg.close();
-dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
-$('#odemeye-gec').addEventListener('click', () => dlg.close());
-
-document.addEventListener('click', e => {
-  const t = e.target.closest('[data-ekle],[data-arttir],[data-azalt],[data-sil],[data-kapat]');
-  if (!t) return;
-  if (t.dataset.ekle) sepeteEkle(t.dataset.ekle, 1);
-  if (t.dataset.arttir) adetAyarla(t.dataset.arttir, sepet[t.dataset.arttir] + 1);
-  if (t.dataset.azalt) adetAyarla(t.dataset.azalt, sepet[t.dataset.azalt] - 1);
-  if (t.dataset.sil) adetAyarla(t.dataset.sil, 0);
-  if ('kapat' in t.dataset) dlg.close();
+/* açık / katlı */
+const tasarim = $('#tasarim');
+tasarim.querySelectorAll('[data-sec]').forEach(b => b.addEventListener('click', () => {
+  tasarim.dataset.durum = b.dataset.sec;
+  tasarim.querySelectorAll('[data-sec]').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+}));
+tasarim.querySelectorAll('.rakam > div, .metin p, .sahne img').forEach(el => {
+  const gorunur = () => (tasarim.dataset.durum === 'acik') === el.hasAttribute('data-acik');
+  const guncelle = () => el.toggleAttribute('aria-hidden', !gorunur());
+  guncelle(); new MutationObserver(guncelle).observe(tasarim, { attributes: true, attributeFilter: ['data-durum'] });
 });
+/* katlı görseli önceden yükle; geçiş anında beklemesin */
+setTimeout(() => { const i = new Image(); i.src = tasarim.querySelector('.sahne [data-katli]').currentSrc || 'img/kat-katli-1200.webp'; }, 2500);
 
-/* ---------- yönlendirme (#ad) */
-const GORUNUMLER = ['g-ana', 'g-urun', 'g-odeme', 'g-metin', 'g-sonuc'];
-function goster(id) { GORUNUMLER.forEach(g => { document.getElementById(g).hidden = g !== id; }); }
-function yonlendir() {
-  const h = decodeURIComponent(location.hash.slice(1));
-  document.title = 'AYYO Mobilya';
-  if (h.startsWith('urun-') && BUL[h.slice(5)]) { urunCiz(BUL[h.slice(5)]); goster('g-urun'); window.scrollTo(0, 0); return; }
-  if (h === 'odeme') { ozetCiz(); goster('g-odeme'); window.scrollTo(0, 0); return; }
-  if (METINLER[h]) { $('#metin-icerik').innerHTML = METINLER[h]; goster('g-metin'); window.scrollTo(0, 0); return; }
-  if (h === 'siparis-tamam' || h === 'odeme-hata') { sonucCiz(h); goster('g-sonuc'); window.scrollTo(0, 0); return; }
-  goster('g-ana');
-  const hedef = h && document.getElementById(h);
-  if (hedef) hedef.scrollIntoView(); else window.scrollTo(0, 0);
+/* adet */
+let adet = 1;
+const adetCiz = () => { $('#adet').textContent = adet; $('#toplam').textContent = tl(adet * URUN.fiyat); };
+$('#azalt').addEventListener('click', () => { adet = Math.max(1, adet - 1); adetCiz(); });
+$('#arttir').addEventListener('click', () => { adet = Math.min(20, adet + 1); adetCiz(); });
+
+/* metin penceresi */
+const pencere = $('#pencere');
+function pencereAc(html) {
+  $('#pencere-icerik').innerHTML = html;
+  const h = $('#pencere-icerik h1'); if (h) h.id = 'pencere-bas';
+  if (!pencere.open) pencere.showModal();
+  $('#pencere-kapat').focus();
 }
-window.addEventListener('hashchange', yonlendir);
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-metin]');
+  if (!b) return;
+  e.preventDefault();
+  pencereAc(METINLER[b.dataset.metin] || '');
+});
+$('#pencere-icerik').addEventListener('click', e => {
+  const a = e.target.closest('a[href^="#"]');
+  if (a && METINLER[a.getAttribute('href').slice(1)]) { e.preventDefault(); pencereAc(METINLER[a.getAttribute('href').slice(1)]); }
+});
+$('#pencere-kapat').addEventListener('click', () => pencere.close());
+pencere.addEventListener('click', e => { if (e.target === pencere) pencere.close(); });
 
-function sonucCiz(h) {
-  let bekleyen = null;
-  try { bekleyen = JSON.parse(localStorage.getItem('ayyo-bekleyen')); } catch (e) {}
+/* ödeme dönüşü */
+function donus() {
+  const h = location.hash.slice(1);
   if (h === 'siparis-tamam') {
-    sepet = {}; kaydet(); ciz();
-    try { localStorage.removeItem('ayyo-bekleyen'); } catch (e) {}
-    $('#sonuc-icerik').innerHTML = `<h1>Siparişiniz alındı.</h1>
-      <p>${bekleyen ? `Sipariş numaranız <strong>${esc(bekleyen.no)}</strong>. ` : ''}Onay e-postası birkaç dakika içinde gelir. Kutunuz 5 iş günü içinde kargoya verilir.</p>
-      <a class="dug" href="#">Ana sayfaya dön</a>`;
-  } else {
-    $('#sonuc-icerik').innerHTML = `<h1>Ödeme tamamlanmadı.</h1>
-      <p>Kartınızdan para çekilmedi. Kart bilgilerini kontrol edip yeniden deneyebilir ya da başka bir kart kullanabilirsiniz. Sepetiniz duruyor.</p>
-      <a class="dug dug-ana" href="#odeme">Ödemeyi yeniden dene</a>`;
+    let no = ''; try { no = JSON.parse(localStorage.getItem('ayyo-bekleyen') || '{}').no || ''; localStorage.removeItem('ayyo-bekleyen'); } catch (e) {}
+    pencereAc(`<h1>Siparişiniz alındı</h1><p>Teşekkürler. Ödemeniz onaylandı${no ? `, sipariş numaranız <strong>${no}</strong>` : ''}. Sipariş özeti e-posta adresinize gönderildi.</p><p>Sandalyeniz 5 iş günü içinde kargoya verilir; takip numarası e-postanıza gelir.</p><button class="dug" type="button" onclick="document.getElementById('pencere').close()">Tamam</button>`);
+    history.replaceState(null, '', location.pathname);
+  } else if (h === 'odeme-hata') {
+    pencereAc(`<h1>Ödeme tamamlanmadı</h1><p>Kartınızdan para çekilmedi. Kart bilgilerini kontrol edip yeniden deneyebilir ya da başka bir kart kullanabilirsiniz.</p><a class="dug" href="#siparis" onclick="document.getElementById('pencere').close()">Ödemeyi yeniden dene</a>`);
+    history.replaceState(null, '', location.pathname);
   }
 }
+donus(); window.addEventListener('hashchange', donus);
 
-/* ---------- ödeme */
+/* ödeme */
 function telNormal(t) {
   const d = t.replace(/\D/g, '');
   if (/^05\d{9}$/.test(d)) return '+9' + d;
@@ -664,10 +608,10 @@ $('#odeme-form').addEventListener('submit', async e => {
   e.preventDefault();
   const f = e.target, hata = $('#form-hata');
   f.querySelectorAll('.alan').forEach(a => a.removeAttribute('data-hata'));
-  const eksik = [...f.querySelectorAll('[required]')].filter(i => i.type === 'checkbox' ? !i.checked : !i.value.trim());
+  const eksik = [...f.querySelectorAll('input[required]:not([type=checkbox]), textarea[required]')].filter(i => !i.value.trim());
   const tel = telNormal(f.telefon.value);
   const sorun = [];
-  if (eksik.length) sorun.push('Kırmızı işaretli alanları doldurun.');
+  if (eksik.length) sorun.push('İşaretli alanları doldurun.');
   if (f.eposta.value && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(f.eposta.value)) { sorun.push('E-posta adresini kontrol edin.'); eksik.push(f.eposta); }
   if (f.telefon.value && !tel) { sorun.push('Cep telefonunu 05xx xxx xx xx biçiminde yazın.'); eksik.push(f.telefon); }
   if (f.tckn.value && !/^\d{11}$/.test(f.tckn.value)) { sorun.push('TC kimlik no 11 haneli olmalı.'); eksik.push(f.tckn); }
@@ -677,7 +621,7 @@ $('#odeme-form').addEventListener('submit', async e => {
   hata.hidden = true;
   const dug = $('#ode-dug'); dug.disabled = true; dug.textContent = 'Ödeme sayfası açılıyor';
   const istek = {
-    sepet: Object.entries(sepet).map(([id, adet]) => ({ id, adet })),
+    sepet: [{ id: URUN.id, adet }],
     alici: { ad: f.ad.value.trim(), soyad: f.soyad.value.trim(), eposta: f.eposta.value.trim(), telefon: tel, tckn: f.tckn.value.trim(),
              il: f.il.value.trim(), ilce: f.ilce.value.trim(), adres: f.adres.value.trim(), not: f.not.value.trim() }
   };
@@ -689,12 +633,12 @@ $('#odeme-form').addEventListener('submit', async e => {
     location.href = j.odemeSayfasi;
   } catch (err) {
     dug.disabled = false; dug.textContent = 'Kartla öde';
-    if (err instanceof TypeError || err instanceof SyntaxError) { $('#onizleme-uyari').hidden = false; }
-    else { hata.textContent = err.message + ' Bir süre sonra yeniden deneyin.'; hata.hidden = false; }
+    hata.textContent = (err instanceof TypeError || err instanceof SyntaxError)
+      ? 'Ödeme sunucusuna ulaşılamadı. Bağlantınızı kontrol edip yeniden deneyin.'
+      : err.message + ' Bir süre sonra yeniden deneyin.';
+    hata.hidden = false;
   }
 });
-
-satirlariCiz(); ciz(); yonlendir();
 </script>
 </body>
 </html>
