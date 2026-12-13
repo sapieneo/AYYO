@@ -28,7 +28,7 @@ METINLER = {
 <p class="tarih">Son güncelleme: [gg.aa.2026]</p>
 <h2>Satıcı bilgileri</h2>{SATICI}
 <h2>Ürünün temel nitelikleri</h2>
-<p>Ürünün ölçüleri ve malzemesi ürün sayfasında yer alır. AYYO Katlanır Sandalye 24 mm huş kontrplaktan üretilir; kurulu ve katlanmış olarak, düz kutuda gönderilir.</p>
+<p>Ürünlerin ölçüleri ve malzemesi ürün sayfasında yer alır. AYYO katlanır sandalye, tabure ve bar taburesi 24 mm huş kontrplaktan üretilir; kurulu ve katlanmış olarak, düz kutuda gönderilir. Bar taburesinin ayaklığı paslanmaz çelik borudur.</p>
 <h2>Fiyat ve ödeme</h2>
 <p>Ürün sayfasında ve sipariş özetinde gösterilen fiyatlara KDV dahildir. Türkiye içi kargo ücretsizdir. Ödeme, iyzico güvenli ödeme sayfasında kredi kartı veya banka kartıyla yapılır; taksit seçenekleri ödeme sayfasında gösterilir.</p>
 <h2>Teslimat</h2>
@@ -43,7 +43,7 @@ METINLER = {
 <h2>14 gün içinde iade</h2>
 <p>Ürünü teslim aldığınız günden itibaren 14 gün içinde, sebep belirtmeden iade edebilirsiniz. Bunun için [merhaba@alanadi.com] adresine sipariş numaranızla birlikte yazmanız yeterli.</p>
 <h2>Ürünü nasıl gönderirim?</h2>
-<p>Sandalyeyi katlayıp mümkünse geldiği kutuya koyun. Size bir kargo iade kodu göndeririz; iade kargosu ücretsizdir.</p>
+<p>Ürünü katlayıp mümkünse geldiği kutuya koyun. Size bir kargo iade kodu göndeririz; iade kargosu ücretsizdir.</p>
 <h2>Paranız ne zaman iade edilir?</h2>
 <p>Ürün atölyemize ulaştıktan sonra en geç 14 gün içinde, ödemeyi yaptığınız karta iade edilir. Paranın hesabınıza geçme süresi bankanıza bağlıdır.</p>
 <h2>Hasarlı veya eksik parça</h2>

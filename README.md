@@ -1,6 +1,6 @@
 # AYYO Katlanır Sandalye sitesi
 
-Tek ürünlü statik site (`public/`): AYYO Katlanır Sandalye. Kartla ödeme için iki Netlify fonksiyonu (`netlify/functions/`).
+Statik site (`public/`): AYYO katlanır seri (sandalye, tabure, bar taburesi). Kartla ödeme için iki Netlify fonksiyonu (`netlify/functions/`).
 Ödemeyi iyzico Checkout Form alır. Kart bilgisi sitemize hiç gelmez.
 
 ## Klasörler
