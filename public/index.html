@@ -7,7 +7,7 @@
 <meta name="description" content="Katlanır sandalye, tabure ve bar taburesi. Açınca oturulur, katlayınca 2,4 cm'lik tek bir plaka. 24 mm huş kontrplaktan, Bodrum'daki atölyemizde CNC ile kesilir. Türkiye içi kargo ücretsiz.">
 <meta property="og:type" content="product">
 <meta property="og:title" content="AYYO Katlanır Seri: sandalye, tabure, bar taburesi">
-<meta property="og:description" content="Açınca sandalye, katlayınca 2,4 cm. 24 mm huş kontrplak, Bodrum'da kesildi.">
+<meta property="og:description" content="Katlanır sandalye, tabure ve bar taburesi: katlayınca 2,4 cm. 24 mm huş kontrplak, Bodrum'da kesildi.">
 <meta property="og:image" content="https://ayyodsn.netlify.app/img/kat-og.jpg">
 <meta name="theme-color" content="#F1F2EE">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -763,7 +763,7 @@ function donus() {
   const h = location.hash.slice(1);
   if (h === 'siparis-tamam') {
     let no = ''; try { no = JSON.parse(localStorage.getItem('ayyo-bekleyen') || '{}').no || ''; localStorage.removeItem('ayyo-bekleyen'); } catch (e) {}
-    pencereAc(`<h1>Siparişiniz alındı</h1><p>Teşekkürler. Ödemeniz onaylandı${no ? `, sipariş numaranız <strong>${no}</strong>` : ''}. Sipariş özeti e-posta adresinize gönderildi.</p><p>Sandalyeniz 5 iş günü içinde kargoya verilir; takip numarası e-postanıza gelir.</p><button class="dug" type="button" onclick="document.getElementById('pencere').close()">Tamam</button>`);
+    pencereAc(`<h1>Siparişiniz alındı</h1><p>Teşekkürler. Ödemeniz onaylandı${no ? `, sipariş numaranız <strong>${no}</strong>` : ''}. Sipariş özeti e-posta adresinize gönderildi.</p><p>Siparişiniz 5 iş günü içinde kargoya verilir; takip numarası e-postanıza gelir.</p><button class="dug" type="button" onclick="document.getElementById('pencere').close()">Tamam</button>`);
     history.replaceState(null, '', location.pathname);
   } else if (h === 'odeme-hata') {
     pencereAc(`<h1>Ödeme tamamlanmadı</h1><p>Kartınızdan para çekilmedi. Kart bilgilerini kontrol edip yeniden deneyebilir ya da başka bir kart kullanabilirsiniz.</p><a class="dug" href="#siparis" onclick="document.getElementById('pencere').close()">Ödemeyi yeniden dene</a>`);
