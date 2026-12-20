@@ -28,7 +28,7 @@ METINLER = {
 <p class="tarih">Son güncelleme: 19.12.2026</p>
 <h2>Satıcı bilgileri</h2>{SATICI}
 <h2>Ürünün temel nitelikleri</h2>
-<p>Ürünlerin ölçüleri ve malzemesi ürün sayfasında yer alır. AYYO katlanır sandalye, tabure ve bar taburesi 24 mm huş kontrplaktan üretilir; kurulu ve katlanmış olarak, düz kutuda gönderilir. Bar taburesinin ayaklığı paslanmaz çelik borudur.</p>
+<p>Ürünlerin ölçüleri ve malzemesi ürün sayfasında yer alır. AYYO katlanır sandalye, tabure ve bar taburesi 30 mm huş kontrplaktan üretilir; kurulu ve katlanmış olarak, düz kutuda gönderilir. Bar taburesinin ayaklığı paslanmaz çelik borudur.</p>
 <h2>Fiyat ve ödeme</h2>
 <p>Ürün sayfasında ve sipariş özetinde gösterilen fiyatlara KDV dahildir. Türkiye içi kargo ücretsizdir. Ödeme, iyzico güvenli ödeme sayfasında kredi kartı veya banka kartıyla yapılır; taksit seçenekleri ödeme sayfasında gösterilir.</p>
 <h2>Teslimat</h2>
