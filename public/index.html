@@ -126,10 +126,11 @@ p{margin:0}
 .rakam .olcu{display:block;color:var(--soluk);font-size:.9375rem;margin-top:.15rem}
 .katla .metin{margin-top:2rem;display:grid}
 .katla .metin p{grid-area:1/1;max-width:30em;color:var(--soluk);transition:opacity .45s ease}
-.renk-sec{margin-top:12px;display:inline-grid;grid-template-columns:repeat(2,minmax(0,auto));gap:2px;border-radius:24px}
-.renk-sec button{display:inline-flex;align-items:center;gap:.5rem;padding:.55rem 1.05rem;white-space:nowrap}
-@media (max-width:420px){.renk-sec button{font-size:.875rem;padding:.5rem .75rem;gap:.4rem}}
-.renk-sec i{width:14px;height:14px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(0,0,0,.18);flex:none}
+.renk-sec{display:flex;gap:12px;margin-top:16px;border:0;padding:0;border-radius:0}
+.renk-sec button{width:72px;height:30px;min-height:0;padding:0;border-radius:6px;background:var(--c)!important;box-shadow:inset 0 0 0 1px rgba(0,0,0,.18);cursor:pointer;transition:transform .2s}
+.renk-sec button:hover{transform:translateY(-2px)}
+.renk-sec button[aria-pressed="true"]{outline:2px solid var(--murekkep);outline-offset:3px}
+@media (max-width:420px){.renk-sec button{width:60px;height:28px}}
 .sahne img[data-r]{opacity:1}
 #tasarim[data-renk="dogal"] .sahne img:not([data-r="dogal"]),#tasarim[data-renk="ceviz"] .sahne img:not([data-r="ceviz"]),#tasarim[data-renk="beyaz"] .sahne img:not([data-r="beyaz"]),#tasarim[data-renk="siyah"] .sahne img:not([data-r="siyah"]){opacity:0;visibility:hidden;transition-property:opacity,transform,visibility;transition-delay:0s,0s,.45s}
 .sahne{position:relative;aspect-ratio:4/5;background:#dcd7cd;overflow:hidden;border-radius:2px}
@@ -433,10 +434,10 @@ dialog::backdrop{background:rgba(26,34,51,.55)}
         <button type="button" aria-pressed="false" data-sec="katli">Katlı</button>
       </div>
       <div class="secici renk-sec" role="group" aria-label="Renk">
-        <button type="button" aria-pressed="true" data-renk-btn="dogal"><i style="background:#d9c3a0"></i>Doğal</button>
-        <button type="button" aria-pressed="false" data-renk-btn="ceviz"><i style="background:#8f6544"></i>Açık ceviz</button>
-        <button type="button" aria-pressed="false" data-renk-btn="beyaz"><i style="background:#ece8df"></i>Transparan beyaz</button>
-        <button type="button" aria-pressed="false" data-renk-btn="siyah"><i style="background:#2f2c2a"></i>Transparan siyah</button>
+        <button type="button" aria-pressed="true" data-renk-btn="dogal" aria-label="Doğal" title="Doğal" style="--c:#d9c3a0"></button>
+        <button type="button" aria-pressed="false" data-renk-btn="ceviz" aria-label="Açık ceviz" title="Açık ceviz" style="--c:#8f6544"></button>
+        <button type="button" aria-pressed="false" data-renk-btn="beyaz" aria-label="Transparan beyaz" title="Transparan beyaz" style="--c:#ece8df"></button>
+        <button type="button" aria-pressed="false" data-renk-btn="siyah" aria-label="Transparan siyah" title="Transparan siyah" style="--c:#2f2c2a"></button>
       </div>
       <div class="rakam" aria-live="polite">
         <div data-acik><span class="sayi">86<small>cm</small></span><span class="etiket">Açıkken yükseklik</span><span class="olcu">54 × 53 cm taban, 48 cm oturma yüksekliği</span></div>
