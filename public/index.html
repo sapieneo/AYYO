@@ -329,6 +329,14 @@ p{margin:0}
 
 /* sepet */
 .sepet{margin-top:1.6rem;border-top:1px solid rgba(241,242,238,.2)}
+.sepet-renk{border:0;margin:1.4rem 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.sepet-renk legend{font-weight:600;margin-bottom:.6rem;padding:0}
+.sepet-renk label{display:inline-flex;align-items:center;gap:.5rem;border:1px solid rgba(241,242,238,.35);border-radius:999px;padding:.45rem .9rem;cursor:pointer;font-size:.9375rem;min-height:40px}
+.sepet-renk input{position:absolute;opacity:0;pointer-events:none}
+.sepet-renk label:has(input:checked){background:var(--kirec);color:var(--murekkep);border-color:var(--kirec)}
+.sepet-renk label:has(input:focus-visible){outline:2px solid var(--begonvil);outline-offset:2px}
+.sepet-renk i{width:14px;height:14px;border-radius:50%;box-shadow:0 0 0 1px rgba(241,242,238,.55)}
+.sepet-renk p{flex-basis:100%;margin:.4rem 0 0;font-size:.875rem;color:rgba(241,242,238,.72)}
 .kalem{display:grid;grid-template-columns:64px 1fr auto;gap:16px;align-items:center;padding:1rem 0;border-bottom:1px solid rgba(241,242,238,.2)}
 .kalem img{width:64px;height:64px;object-fit:contain;border-radius:2px;background:#e9e5dd}
 .kalem .ad{display:block;font-weight:600}
@@ -629,6 +637,14 @@ dialog::backdrop{background:rgba(26,34,51,.55)}
     <div>
       <h2 class="h2" id="siparis-bas">Sipariş</h2>
       <div class="sepet" id="sepet"><div class="kalem" data-id="katlanir-sandalye"><img src="img/kat-siparis-500.webp" width="64" height="64" alt="" loading="lazy" decoding="async"><div><span class="ad">AYYO Katlanır Sandalye</span><span class="birim">5.900 TL</span></div><div class="adet" role="group" aria-label="AYYO Katlanır Sandalye adedi"><button type="button" data-azalt aria-label="Bir azalt">−</button><output aria-live="polite">1</output><button type="button" data-arttir aria-label="Bir arttır">+</button></div></div><div class="kalem" data-id="katlanir-tabure" data-bos><img src="img/xt-siparis-500.webp" width="64" height="64" alt="" loading="lazy" decoding="async"><div><span class="ad">AYYO Katlanır Tabure</span><span class="birim">4.400 TL</span></div><div class="adet" role="group" aria-label="AYYO Katlanır Tabure adedi"><button type="button" data-azalt aria-label="Bir azalt">−</button><output aria-live="polite">0</output><button type="button" data-arttir aria-label="Bir arttır">+</button></div></div><div class="kalem" data-id="katlanir-bar" data-bos><img src="img/xb-siparis-500.webp" width="64" height="64" alt="" loading="lazy" decoding="async"><div><span class="ad">AYYO Katlanır Bar Taburesi</span><span class="birim">5.400 TL</span></div><div class="adet" role="group" aria-label="AYYO Katlanır Bar Taburesi adedi"><button type="button" data-azalt aria-label="Bir azalt">−</button><output aria-live="polite">0</output><button type="button" data-arttir aria-label="Bir arttır">+</button></div></div></div>
+      <fieldset class="sepet-renk">
+        <legend>Renk</legend>
+        <label><input type="radio" name="renk" value="dogal" checked><i style="background:#d9c3a0"></i>Doğal</label>
+        <label><input type="radio" name="renk" value="ceviz"><i style="background:#8f6544"></i>Açık ceviz</label>
+        <label><input type="radio" name="renk" value="beyaz"><i style="background:#ece8df"></i>Transparan beyaz</label>
+        <label><input type="radio" name="renk" value="siyah"><i style="background:#2f2c2a"></i>Transparan siyah</label>
+        <p>Renk farkı yok, fiyat aynı. Siparişteki tüm ürünler bu renkte hazırlanır; farklı renk isterseniz sipariş notuna yazın.</p>
+      </fieldset>
       <div class="toplam-satir"><span>Toplam</span><span class="toplam" id="toplam">5.900 TL</span></div>
       <p class="bilgi">KDV dahil. Türkiye içi kargo ücretsiz, siparişiniz 5 iş günü içinde kargoda. Taksit seçenekleri ödeme sayfasında görünür.</p>
 
@@ -745,6 +761,7 @@ tasarim.querySelectorAll('[data-renk-btn]').forEach(b => b.addEventListener('cli
   tasarim.dataset.renk = b.dataset.renkBtn;
   tasarim.querySelectorAll('[data-renk-btn]').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
   tasarim.querySelectorAll('.sahne img[data-r="' + b.dataset.renkBtn + '"]').forEach(i => { i.loading = 'eager'; });
+  const r = document.querySelector('.sepet-renk input[value="' + b.dataset.renkBtn + '"]'); if (r) r.checked = true;
 }));
 tasarim.querySelectorAll('.rakam > div, .metin p, .sahne img').forEach(el => {
   const gorunur = () => ((tasarim.dataset.durum === 'acik') === el.hasAttribute('data-acik')) && (!el.dataset.r || el.dataset.r === tasarim.dataset.renk);
@@ -840,6 +857,7 @@ $('#odeme-form').addEventListener('submit', async e => {
   const dug = $('#ode-dug'); dug.disabled = true; dug.textContent = 'Ödeme sayfası açılıyor';
   const istek = {
     sepet: URUNLER.filter(u => adet[u.id] > 0).map(u => ({ id: u.id, adet: adet[u.id] })),
+    renk: (document.querySelector('.sepet-renk input:checked') || {}).value || 'dogal',
     alici: { ad: f.ad.value.trim(), soyad: f.soyad.value.trim(), eposta: f.eposta.value.trim(), telefon: tel, tckn: f.tckn.value.trim(),
              il: f.il.value.trim(), ilce: f.ilce.value.trim(), adres: f.adres.value.trim(), not: f.not.value.trim() }
   };

@@ -26,6 +26,9 @@ export default async (req, context) => {
     kalemler.push({ id: k.id, ad: u.ad, kategori: u.kategori, birim: u.fiyat, adet });
   }
   if (!kalemler.length) return json({ hata: 'Sepet boş.' }, 400);
+  const RENKLER = { dogal: 'Doğal', ceviz: 'Açık ceviz', beyaz: 'Transparan beyaz', siyah: 'Transparan siyah' };
+  const renk = RENKLER[g.renk] || RENKLER.dogal;
+  kalemler.forEach(k => { k.renk = renk; });
   const toplam = kalemler.reduce((s, k) => s + k.birim * k.adet, 0);
 
   // 2) Alıcı bilgileri
@@ -64,7 +67,7 @@ export default async (req, context) => {
     shippingAddress: { contactName: kisi, city: alici.il, country: 'Turkey', address: acikAdres },
     billingAddress: { contactName: kisi, city: alici.il, country: 'Turkey', address: acikAdres },
     basketItems: kalemler.map((k, i) => ({
-      id: `${k.id}-${i + 1}`, name: `${k.ad} (${k.adet} adet)`, category1: 'Mobilya', category2: k.kategori,
+      id: `${k.id}-${i + 1}`, name: `${k.ad} – ${k.renk} (${k.adet} adet)`, category1: 'Mobilya', category2: k.kategori,
       itemType: Iyzipay.BASKET_ITEM_TYPE.PHYSICAL, price: (k.birim * k.adet).toFixed(2),
     })),
   };

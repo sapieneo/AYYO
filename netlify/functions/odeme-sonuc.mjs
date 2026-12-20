@@ -13,7 +13,7 @@ async function bildirimGonder(site, s) {
     eposta: s.alici.eposta,
     telefon: s.alici.telefon,
     adres: `${s.alici.adres}, ${s.alici.ilce} / ${s.alici.il}` + (s.alici.tckn ? ` (TCKN ${s.alici.tckn})` : ''),
-    urunler: s.kalemler.map(k => `${k.adet} x ${k.ad}`).join(', '),
+    urunler: s.kalemler.map(k => `${k.adet} x ${k.ad}${k.renk ? ' (' + k.renk + ')' : ''}`).join(', '),
     tutar: `${s.toplam} TL`,
     not: s.alici.not || '',
   };
