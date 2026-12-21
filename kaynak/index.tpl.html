@@ -10,12 +10,12 @@
 <meta property="og:description" content="Katlanır sandalye, tabure ve bar taburesi: katlayınca 3 cm. 30 mm huş kontrplak, Bodrum'da kesildi.">
 <link rel="canonical" href="https://ayyo.online/">
 <meta property="og:url" content="https://ayyo.online/">
-<meta property="og:image" content="https://ayyo.online/img/kat-og-v8.jpg">
+<meta property="og:image" content="https://ayyo.online/img/kat-og-v9.jpg">
 <meta name="theme-color" content="#F1F2EE">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/schibsted-grotesk-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/big-shoulders-stencil-display-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" as="image" href="img/sira-v8-1400.webp" imagesrcset="img/sira-v8-800.webp 800w, img/sira-v8-1400.webp 1400w, img/sira-v8-2400.webp 2400w" imagesizes="100vw">
+<link rel="preload" as="image" href="img/sira-v9-1400.webp" imagesrcset="img/sira-v9-800.webp 800w, img/sira-v9-1400.webp 1400w, img/sira-v9-2400.webp 2400w" imagesizes="100vw">
 <style>
 @font-face{font-family:"Ayyo Stencil";font-weight:800;font-display:swap;src:url(fonts/big-shoulders-stencil-display-latin-800-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 @font-face{font-family:"Ayyo Stencil";font-weight:800;font-display:swap;src:url(fonts/big-shoulders-stencil-display-latin-ext-800-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
@@ -86,9 +86,9 @@ p{margin:0}
 /* açılış */
 .acilis{position:relative;overflow:hidden;background:#0d0f12;color:#fff}
 .acilis picture{display:block}
-.acilis img{display:block;width:100%;height:auto;aspect-ratio:1225/581;max-height:100svh;min-height:560px;object-fit:cover;object-position:100% 50%}
-.acilis::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(13,15,18,.78) 0%,rgba(13,15,18,.45) 30%,rgba(13,15,18,0) 55%);pointer-events:none}
-.acilis .kap{position:absolute;left:0;right:0;top:0;z-index:1;padding-top:clamp(96px,10vw,160px)}
+.acilis img{display:block;width:100%;height:clamp(620px,92svh,1040px);object-fit:cover;object-position:78% 50%}
+.acilis::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(13,15,18,.86) 0%,rgba(13,15,18,.62) 28%,rgba(13,15,18,.12) 56%,rgba(13,15,18,0) 70%),linear-gradient(0deg,rgba(13,15,18,.55) 0%,rgba(13,15,18,0) 40%);pointer-events:none}
+.acilis .kap{position:absolute;left:0;right:0;bottom:0;z-index:1;padding-bottom:clamp(56px,8vw,120px)}
 .acilis h1{font-family:var(--f-stencil);font-weight:800;font-size:clamp(3.4rem,6.4vw,7rem);line-height:.84;letter-spacing:0;text-transform:none;color:#fff}
 .acilis h1 span{display:block}
 .acilis .giris{color:rgba(255,255,255,.86);margin-top:1.6rem;max-width:23em}
@@ -99,7 +99,7 @@ p{margin:0}
 .acilis .satin .not,.acilis .not{color:rgba(255,255,255,.8);opacity:1}
 .ust:not([data-dolu]){color:#fff}
 @media (max-width:820px){
-  .acilis img{min-height:0;max-height:none}
+  .acilis img{height:auto;aspect-ratio:4/3;object-position:72% 50%}
   .acilis::after{display:none}
   .acilis .kap{position:static;padding-top:28px;padding-bottom:48px}
   .acilis h1{font-size:clamp(3.2rem,15vw,5rem)}
@@ -141,7 +141,7 @@ p{margin:0}
 .urun .rakam{margin-top:1.6rem}
 .urun .rakam .sayi{font-size:clamp(5rem,10vw,9rem)}
 @media (prefers-reduced-motion:reduce){.rakam > div,.katla .metin p,.sahne img{transition:none!important;transform:none!important}}
-@media (max-width:820px){.katla{grid-template-columns:1fr;gap:28px}.katla > div:first-child{display:contents}.katla h2{order:1}.secici{order:2;justify-self:start;margin:0}.renk-sec{margin-top:-16px}.sahne{order:3}.rakam{order:4;margin:0}.katla .metin{order:5;margin:0}}
+@media (max-width:820px){.katla{grid-template-columns:1fr;gap:28px}.katla > div:first-child{display:contents}.katla h2{order:1}.katla .secici{order:2;justify-self:start;margin:0}.katla .renk-sec{margin-top:-16px}.katla .sahne{order:3}.katla .rakam{order:4;margin:0}.katla .metin{order:5;margin:0}.urun .rakam .sayi{font-size:clamp(4.5rem,22vw,7rem)}}
 
 /* malzeme */
 .malzeme{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);gap:clamp(28px,5vw,80px);align-items:end}
@@ -197,7 +197,7 @@ p{margin:0}
 .ikiz{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(14px,2vw,28px);align-items:start}
 .ikiz figure{margin:0}
 .ikiz img{width:100%;object-fit:cover;border-radius:2px}
-.ikiz .yemek img{aspect-ratio:1/1;object-position:30% 50%}
+.ikiz .yemek img{aspect-ratio:1/1;object-position:50% 50%}
 .ikiz .hol img{aspect-ratio:1/1;object-position:49% 50%}
 .ikiz figcaption{margin-top:.85rem;max-width:28em}
 .ikiz figcaption strong{display:block;font-weight:600}
@@ -321,6 +321,7 @@ p{margin:0}
 .urun-alt figcaption{margin-top:.75rem;max-width:30em}
 .urun-alt.tek{grid-template-columns:1fr}
 .urun-alt.tek .genis img{aspect-ratio:21/9;object-position:50% 50%}
+#tabure .urun-alt.tek .genis img{aspect-ratio:2/1;object-position:50% 62%}
 @media (max-width:820px){.urun-alt.tek .genis img{aspect-ratio:4/3}}
 .urun-adi{font-weight:600;font-size:1.125rem;margin-bottom:.6rem}
 .urun-alt figcaption strong{display:block;font-weight:600}
@@ -378,7 +379,7 @@ dialog::backdrop{background:rgba(26,34,51,.55)}
 
 <section class="acilis" id="acilis" aria-labelledby="urun-adi">
   <picture>
-    <img src="img/sira-v8-1400.webp" srcset="img/sira-v8-800.webp 800w, img/sira-v8-1400.webp 1400w, img/sira-v8-2400.webp 2400w" sizes="100vw" width="2944" height="1396" alt="Sıra sıra açık katlanır sandalyeler; lacivert duvara katlanmış iki sandalye yaslanmış" fetchpriority="high">
+    <img src="img/sira-v9-1400.webp" srcset="img/sira-v9-800.webp 800w, img/sira-v9-1400.webp 1400w, img/sira-v9-2400.webp 2400w" sizes="100vw" width="2944" height="1396" alt="Sıra sıra açık katlanır sandalyeler; lacivert duvara katlanmış iki sandalye yaslanmış" fetchpriority="high">
   </picture>
   <div class="kap">
     <h1 id="urun-adi"><span>Katlanır</span><span>Sandalye</span></h1>
@@ -399,7 +400,7 @@ dialog::backdrop{background:rgba(26,34,51,.55)}
       <p class="giris seri-not">Misafir gelince açın, gidince duvara yaslayın.</p>
     </div>
     <figure>
-      <img src="img/seri-aile-v8-1600.webp" srcset="img/seri-aile-v8-900.webp 900w, img/seri-aile-v8-1600.webp 1600w, img/seri-aile-v8-2400.webp 2400w" sizes="(max-width:1400px) 92vw, 1300px" width="2720" height="1530" alt="AYYO katlanır sandalye, tabure ve bar taburesi yan yana, stüdyo çekimi" loading="lazy" decoding="async">
+      <img src="img/seri-aile-v9-1600.webp" srcset="img/seri-aile-v9-900.webp 900w, img/seri-aile-v9-1600.webp 1600w, img/seri-aile-v9-2400.webp 2400w" sizes="(max-width:1400px) 92vw, 1300px" width="2720" height="1530" alt="AYYO katlanır sandalye, tabure ve bar taburesi yan yana, stüdyo çekimi" loading="lazy" decoding="async">
     </figure>
     <div class="kartlar">
       <div class="kart">
@@ -448,14 +449,14 @@ dialog::backdrop{background:rgba(26,34,51,.55)}
       </div>
     </div>
     <div class="sahne">
-      <img data-acik data-r="dogal" src="img/kat-acik-v8-1200.webp" srcset="img/kat-acik-v8-700.webp 700w, img/kat-acik-v8-1200.webp 1200w, img/kat-acik-v8-1600.webp 1600w" sizes="(max-width:820px) 92vw, 56vw" width="1817" height="2272" alt="Açık katlanır sandalye, stüdyo çekimi" loading="lazy" decoding="async">
-      <img data-katli data-r="dogal" src="img/kat-katli-v8-1200.webp" srcset="img/kat-katli-v8-700.webp 700w, img/kat-katli-v8-1200.webp 1200w, img/kat-katli-v8-1600.webp 1600w" sizes="(max-width:820px) 92vw, 56vw" width="1817" height="2272" alt="Katlanmış sandalye: iç içe geçmiş parçalardan oluşan tek bir huş plaka" loading="lazy" decoding="async">
-      <img data-acik data-r="ceviz" src="img/kat-acik-ceviz-v8-1200.webp" srcset="img/kat-acik-ceviz-v8-700.webp 700w, img/kat-acik-ceviz-v8-1200.webp 1200w, img/kat-acik-ceviz-v8-1600.webp 1600w" sizes="(max-width:820px) 92vw, 56vw" width="1817" height="2272" alt="Açık katlanır sandalye, açık ceviz renk" loading="lazy" decoding="async">
-      <img data-katli data-r="ceviz" src="img/kat-katli-ceviz-v8-1200.webp" srcset="img/kat-katli-ceviz-v8-700.webp 700w, img/kat-katli-ceviz-v8-1200.webp 1200w, img/kat-katli-ceviz-v8-1600.webp 1600w" sizes="(max-width:820px) 92vw, 56vw" width="1817" height="2272" alt="Katlanmış sandalye, açık ceviz renk" loading="lazy" decoding="async">
-      <img data-acik data-r="beyaz" src="img/kat-acik-beyaz-v8-1200.webp" srcset="img/kat-acik-beyaz-v8-700.webp 700w, img/kat-acik-beyaz-v8-1200.webp 1200w, img/kat-acik-beyaz-v8-1600.webp 1600w" sizes="(max-width:820px) 92vw, 56vw" width="1817" height="2272" alt="Açık katlanır sandalye, transparan beyaz renk" loading="lazy" decoding="async">
-      <img data-katli data-r="beyaz" src="img/kat-katli-beyaz-v8-1200.webp" srcset="img/kat-katli-beyaz-v8-700.webp 700w, img/kat-katli-beyaz-v8-1200.webp 1200w, img/kat-katli-beyaz-v8-1600.webp 1600w" sizes="(max-width:820px) 92vw, 56vw" width="1817" height="2272" alt="Katlanmış sandalye, transparan beyaz renk" loading="lazy" decoding="async">
-      <img data-acik data-r="siyah" src="img/kat-acik-siyah-v8-1200.webp" srcset="img/kat-acik-siyah-v8-700.webp 700w, img/kat-acik-siyah-v8-1200.webp 1200w, img/kat-acik-siyah-v8-1600.webp 1600w" sizes="(max-width:820px) 92vw, 56vw" width="1817" height="2272" alt="Açık katlanır sandalye, transparan siyah renk" loading="lazy" decoding="async">
-      <img data-katli data-r="siyah" src="img/kat-katli-siyah-v8-1200.webp" srcset="img/kat-katli-siyah-v8-700.webp 700w, img/kat-katli-siyah-v8-1200.webp 1200w, img/kat-katli-siyah-v8-1600.webp 1600w" sizes="(max-width:820px) 92vw, 56vw" width="1817" height="2272" alt="Katlanmış sandalye, transparan siyah renk" loading="lazy" decoding="async">
+      <img data-acik data-r="dogal" src="img/kat-acik-v9-1200.webp" srcset="img/kat-acik-v9-700.webp 700w, img/kat-acik-v9-1200.webp 1200w, img/kat-acik-v9-1600.webp 1600w" sizes="(max-width:820px) 92vw, 56vw" width="1817" height="2272" alt="Açık katlanır sandalye, stüdyo çekimi" loading="lazy" decoding="async">
+      <img data-katli data-r="dogal" src="img/kat-katli-v9-1200.webp" srcset="img/kat-katli-v9-700.webp 700w, img/kat-katli-v9-1200.webp 1200w, img/kat-katli-v9-1600.webp 1600w" sizes="(max-width:820px) 92vw, 56vw" width="1817" height="2272" alt="Katlanmış sandalye: iç içe geçmiş parçalardan oluşan tek bir huş plaka" loading="lazy" decoding="async">
+      <img data-acik data-r="ceviz" src="img/kat-acik-ceviz-v9-1200.webp" srcset="img/kat-acik-ceviz-v9-700.webp 700w, img/kat-acik-ceviz-v9-1200.webp 1200w, img/kat-acik-ceviz-v9-1600.webp 1600w" sizes="(max-width:820px) 92vw, 56vw" width="1817" height="2272" alt="Açık katlanır sandalye, açık ceviz renk" loading="lazy" decoding="async">
+      <img data-katli data-r="ceviz" src="img/kat-katli-ceviz-v9-1200.webp" srcset="img/kat-katli-ceviz-v9-700.webp 700w, img/kat-katli-ceviz-v9-1200.webp 1200w, img/kat-katli-ceviz-v9-1600.webp 1600w" sizes="(max-width:820px) 92vw, 56vw" width="1817" height="2272" alt="Katlanmış sandalye, açık ceviz renk" loading="lazy" decoding="async">
+      <img data-acik data-r="beyaz" src="img/kat-acik-beyaz-v9-1200.webp" srcset="img/kat-acik-beyaz-v9-700.webp 700w, img/kat-acik-beyaz-v9-1200.webp 1200w, img/kat-acik-beyaz-v9-1600.webp 1600w" sizes="(max-width:820px) 92vw, 56vw" width="1817" height="2272" alt="Açık katlanır sandalye, transparan beyaz renk" loading="lazy" decoding="async">
+      <img data-katli data-r="beyaz" src="img/kat-katli-beyaz-v9-1200.webp" srcset="img/kat-katli-beyaz-v9-700.webp 700w, img/kat-katli-beyaz-v9-1200.webp 1200w, img/kat-katli-beyaz-v9-1600.webp 1600w" sizes="(max-width:820px) 92vw, 56vw" width="1817" height="2272" alt="Katlanmış sandalye, transparan beyaz renk" loading="lazy" decoding="async">
+      <img data-acik data-r="siyah" src="img/kat-acik-siyah-v9-1200.webp" srcset="img/kat-acik-siyah-v9-700.webp 700w, img/kat-acik-siyah-v9-1200.webp 1200w, img/kat-acik-siyah-v9-1600.webp 1600w" sizes="(max-width:820px) 92vw, 56vw" width="1817" height="2272" alt="Açık katlanır sandalye, transparan siyah renk" loading="lazy" decoding="async">
+      <img data-katli data-r="siyah" src="img/kat-katli-siyah-v9-1200.webp" srcset="img/kat-katli-siyah-v9-700.webp 700w, img/kat-katli-siyah-v9-1200.webp 1200w, img/kat-katli-siyah-v9-1600.webp 1600w" sizes="(max-width:820px) 92vw, 56vw" width="1817" height="2272" alt="Katlanmış sandalye, transparan siyah renk" loading="lazy" decoding="async">
     </div>
   </div>
 </section>
@@ -463,7 +464,7 @@ dialog::backdrop{background:rgba(26,34,51,.55)}
 <section class="bolum" id="malzeme" aria-labelledby="malzeme-bas">
   <div class="kap malzeme">
     <figure>
-      <img src="img/kat-detay-v8-1200.webp" srcset="img/kat-detay-v8-700.webp 700w, img/kat-detay-v8-1200.webp 1200w, img/kat-detay-v8-2400.webp 2400w" sizes="(max-width:820px) 92vw, 64vw" width="2496" height="1664" alt="Oturak kenarının yakın çekimi: huş kontrplağın açık ve koyu katmanları ve çelik pim başı" loading="lazy" decoding="async">
+      <img src="img/kat-detay-v9-1200.webp" srcset="img/kat-detay-v9-700.webp 700w, img/kat-detay-v9-1200.webp 1200w, img/kat-detay-v9-2400.webp 2400w" sizes="(max-width:820px) 92vw, 64vw" width="2496" height="1664" alt="Oturak kenarının yakın çekimi: huş kontrplağın açık ve koyu katmanları ve çelik pim başı" loading="lazy" decoding="async">
     </figure>
     <div>
       <h2 class="h2" id="malzeme-bas">Kenarı da yüzü kadar güzel.</h2>
@@ -486,15 +487,15 @@ dialog::backdrop{background:rgba(26,34,51,.55)}
     </div>
     <div class="acilar">
       <figure class="yan">
-        <img src="img/kat-yan-v8-1200.webp" srcset="img/kat-yan-v8-700.webp 700w, img/kat-yan-v8-1200.webp 1200w, img/kat-yan-v8-1600.webp 1600w" sizes="(max-width:820px) 92vw, 56vw" width="2048" height="2048" alt="Sandalyenin yandan görünüşü: iki çerçeve ince bir A çizer" loading="lazy" decoding="async">
+        <img src="img/kat-yan-v9-1200.webp" srcset="img/kat-yan-v9-700.webp 700w, img/kat-yan-v9-1200.webp 1200w, img/kat-yan-v9-1600.webp 1600w" sizes="(max-width:820px) 92vw, 56vw" width="2048" height="2048" alt="Sandalyenin yandan görünüşü: iki çerçeve ince bir A çizer" loading="lazy" decoding="async">
         <figcaption>Yandan bakınca iki çerçeve ince bir A çizer.</figcaption>
       </figure>
       <figure class="arka">
-        <img src="img/kat-arka-v8-1200.webp" srcset="img/kat-arka-v8-700.webp 700w, img/kat-arka-v8-1200.webp 1200w, img/kat-arka-v8-1600.webp 1600w" sizes="(max-width:820px) 92vw, 40vw" width="2048" height="2048" alt="Sandalyenin arkadan görünüşü: kum saati biçimli iç çerçeve" loading="lazy" decoding="async">
+        <img src="img/kat-arka-v9-1200.webp" srcset="img/kat-arka-v9-700.webp 700w, img/kat-arka-v9-1200.webp 1200w, img/kat-arka-v9-1600.webp 1600w" sizes="(max-width:820px) 92vw, 40vw" width="2048" height="2048" alt="Sandalyenin arkadan görünüşü: kum saati biçimli iç çerçeve" loading="lazy" decoding="async">
         <figcaption>Arkada kum saati biçimli iç çerçeve.</figcaption>
       </figure>
       <figure class="ikili">
-        <img src="img/kat-ikili-v8-1200.webp" srcset="img/kat-ikili-v8-700.webp 700w, img/kat-ikili-v8-1200.webp 1200w, img/kat-ikili-v8-2400.webp 2400w" sizes="(max-width:1400px) 92vw, 1300px" width="2496" height="1663" alt="Aynı sandalye yan yana: solda katlanmış, sağda açık" loading="lazy" decoding="async">
+        <img src="img/kat-ikili-v9-1200.webp" srcset="img/kat-ikili-v9-700.webp 700w, img/kat-ikili-v9-1200.webp 1200w, img/kat-ikili-v9-2400.webp 2400w" sizes="(max-width:1400px) 92vw, 1300px" width="2496" height="1663" alt="Aynı sandalye yan yana: solda katlanmış, sağda açık" loading="lazy" decoding="async">
         <figcaption>Aynı sandalye: solda katlı, sağda açık.</figcaption>
       </figure>
     </div>
@@ -516,7 +517,7 @@ dialog::backdrop{background:rgba(26,34,51,.55)}
 </section>
 
 <section class="teras" id="teras" aria-labelledby="teras-bas">
-  <img src="img/kat-teras-v8-1400.webp" srcset="img/kat-teras-v8-800.webp 800w, img/kat-teras-v8-1400.webp 1400w, img/kat-teras-v8-2400.webp 2400w" sizes="(max-width:820px) 100vw, 66vw" width="2720" height="1530" alt="Badanalı bir terasta, yaprak gölgesinde katlanır sandalye ve tabure" loading="lazy" decoding="async">
+  <img src="img/kat-teras-v9-1400.webp" srcset="img/kat-teras-v9-800.webp 800w, img/kat-teras-v9-1400.webp 1400w, img/kat-teras-v9-2400.webp 2400w" sizes="(max-width:820px) 100vw, 66vw" width="2720" height="1530" alt="Badanalı bir terasta, yaprak gölgesinde katlanır sandalye ve tabure" loading="lazy" decoding="async">
   <div class="kap">
     <h2 id="teras-bas">Bodrum’da çizildi, Bodrum’da kesildi.</h2>
     <p>Kireç badanalı duvarların, dar sokakların ve küçük terasların şehrinde, yer kaplamayan bir sandalye.</p>
@@ -526,11 +527,11 @@ dialog::backdrop{background:rgba(26,34,51,.55)}
 <section class="bolum" aria-label="Evde kullanım">
   <div class="kap ikiz">
     <figure class="yemek">
-      <img src="img/kat-yemek-v8-1600.webp" srcset="img/kat-yemek-v8-900.webp 900w, img/kat-yemek-v8-1600.webp 1600w, img/kat-yemek-v8-2400.webp 2400w" sizes="(max-width:700px) 92vw, 56vw" width="2495" height="1664" alt="Gün ışığı alan bir yemek köşesinde, yuvarlak meşe masanın yanında katlanır sandalye" loading="lazy" decoding="async">
+      <img src="img/kat-yemek-v9-1200.webp" srcset="img/kat-yemek-v9-700.webp 700w, img/kat-yemek-v9-1200.webp 1200w, img/kat-yemek-v9-1500.webp 1500w" sizes="(max-width:700px) 92vw, 56vw" width="1500" height="1500" alt="Gün ışığı alan bir yemek köşesinde, yuvarlak meşe masanın yanında katlanır sandalye" loading="lazy" decoding="async">
       <figcaption><strong>Yedek sandalye değil, asıl sandalye.</strong><span>Her gün oturmak için yapıldı; misafir gelince bir tane daha açarsınız.</span></figcaption>
     </figure>
     <figure class="hol">
-      <img src="img/kat-hol-v8-1600.webp" srcset="img/kat-hol-v8-900.webp 900w, img/kat-hol-v8-1600.webp 1600w, img/kat-hol-v8-2400.webp 2400w" sizes="(max-width:700px) 92vw, 50vw" width="2720" height="1530" alt="Katlanmış sandalye, girişte duvara yaslanmış" loading="lazy" decoding="async">
+      <img src="img/kat-hol-v9-1600.webp" srcset="img/kat-hol-v9-900.webp 900w, img/kat-hol-v9-1600.webp 1600w, img/kat-hol-v9-2400.webp 2400w" sizes="(max-width:700px) 92vw, 50vw" width="2720" height="1530" alt="Katlanmış sandalye, girişte duvara yaslanmış" loading="lazy" decoding="async">
       <figcaption><strong>Misafir gidince duvara yaslanır.</strong><span>Katlıyken bir kitap kalınlığında.</span></figcaption>
     </figure>
   </div>
@@ -540,14 +541,14 @@ dialog::backdrop{background:rgba(26,34,51,.55)}
   <div class="kap">
     <div class="urun">
       <div class="sahne">
-        <img data-acik data-r="dogal" src="img/xt-studio-v8-1200.webp" srcset="img/xt-studio-v8-700.webp 700w, img/xt-studio-v8-1200.webp 1200w, img/xt-studio-v8-1600.webp 1600w" sizes="(max-width:820px) 92vw, 56vw" width="2048" height="2048" alt="AYYO katlanır tabure, açık" loading="lazy" decoding="async">
-        <img data-katli data-r="dogal" src="img/xt-katli-v8-1200.webp" srcset="img/xt-katli-v8-700.webp 700w, img/xt-katli-v8-1200.webp 1200w, img/xt-katli-v8-1600.webp 1600w" sizes="(max-width:820px) 92vw, 56vw" width="1817" height="2272" alt="AYYO katlanır tabure, katlı" loading="lazy" decoding="async">
-        <img data-acik data-r="ceviz" src="img/xt-studio-ceviz-v8-1200.webp" srcset="img/xt-studio-ceviz-v8-700.webp 700w, img/xt-studio-ceviz-v8-1200.webp 1200w, img/xt-studio-ceviz-v8-1600.webp 1600w" sizes="(max-width:820px) 92vw, 56vw" width="2048" height="2048" alt="AYYO katlanır tabure, açık" loading="lazy" decoding="async">
-        <img data-katli data-r="ceviz" src="img/xt-katli-ceviz-v8-1200.webp" srcset="img/xt-katli-ceviz-v8-700.webp 700w, img/xt-katli-ceviz-v8-1200.webp 1200w, img/xt-katli-ceviz-v8-1600.webp 1600w" sizes="(max-width:820px) 92vw, 56vw" width="1817" height="2272" alt="AYYO katlanır tabure, katlı" loading="lazy" decoding="async">
-        <img data-acik data-r="beyaz" src="img/xt-studio-beyaz-v8-1200.webp" srcset="img/xt-studio-beyaz-v8-700.webp 700w, img/xt-studio-beyaz-v8-1200.webp 1200w, img/xt-studio-beyaz-v8-1600.webp 1600w" sizes="(max-width:820px) 92vw, 56vw" width="2048" height="2048" alt="AYYO katlanır tabure, açık" loading="lazy" decoding="async">
-        <img data-katli data-r="beyaz" src="img/xt-katli-beyaz-v8-1200.webp" srcset="img/xt-katli-beyaz-v8-700.webp 700w, img/xt-katli-beyaz-v8-1200.webp 1200w, img/xt-katli-beyaz-v8-1600.webp 1600w" sizes="(max-width:820px) 92vw, 56vw" width="1817" height="2272" alt="AYYO katlanır tabure, katlı" loading="lazy" decoding="async">
-        <img data-acik data-r="siyah" src="img/xt-studio-siyah-v8-1200.webp" srcset="img/xt-studio-siyah-v8-700.webp 700w, img/xt-studio-siyah-v8-1200.webp 1200w, img/xt-studio-siyah-v8-1600.webp 1600w" sizes="(max-width:820px) 92vw, 56vw" width="2048" height="2048" alt="AYYO katlanır tabure, açık" loading="lazy" decoding="async">
-        <img data-katli data-r="siyah" src="img/xt-katli-siyah-v8-1200.webp" srcset="img/xt-katli-siyah-v8-700.webp 700w, img/xt-katli-siyah-v8-1200.webp 1200w, img/xt-katli-siyah-v8-1600.webp 1600w" sizes="(max-width:820px) 92vw, 56vw" width="1817" height="2272" alt="AYYO katlanır tabure, katlı" loading="lazy" decoding="async">
+        <img data-acik data-r="dogal" src="img/xt-studio-v9-1200.webp" srcset="img/xt-studio-v9-700.webp 700w, img/xt-studio-v9-1200.webp 1200w, img/xt-studio-v9-1600.webp 1600w" sizes="(max-width:820px) 92vw, 56vw" width="1817" height="2272" alt="AYYO katlanır tabure, açık" loading="lazy" decoding="async">
+        <img data-katli data-r="dogal" src="img/xt-katli-v9-1200.webp" srcset="img/xt-katli-v9-700.webp 700w, img/xt-katli-v9-1200.webp 1200w, img/xt-katli-v9-1600.webp 1600w" sizes="(max-width:820px) 92vw, 56vw" width="1817" height="2272" alt="AYYO katlanır tabure, katlı" loading="lazy" decoding="async">
+        <img data-acik data-r="ceviz" src="img/xt-studio-ceviz-v9-1200.webp" srcset="img/xt-studio-ceviz-v9-700.webp 700w, img/xt-studio-ceviz-v9-1200.webp 1200w, img/xt-studio-ceviz-v9-1600.webp 1600w" sizes="(max-width:820px) 92vw, 56vw" width="1817" height="2272" alt="AYYO katlanır tabure, açık" loading="lazy" decoding="async">
+        <img data-katli data-r="ceviz" src="img/xt-katli-ceviz-v9-1200.webp" srcset="img/xt-katli-ceviz-v9-700.webp 700w, img/xt-katli-ceviz-v9-1200.webp 1200w, img/xt-katli-ceviz-v9-1600.webp 1600w" sizes="(max-width:820px) 92vw, 56vw" width="1817" height="2272" alt="AYYO katlanır tabure, katlı" loading="lazy" decoding="async">
+        <img data-acik data-r="beyaz" src="img/xt-studio-beyaz-v9-1200.webp" srcset="img/xt-studio-beyaz-v9-700.webp 700w, img/xt-studio-beyaz-v9-1200.webp 1200w, img/xt-studio-beyaz-v9-1600.webp 1600w" sizes="(max-width:820px) 92vw, 56vw" width="1817" height="2272" alt="AYYO katlanır tabure, açık" loading="lazy" decoding="async">
+        <img data-katli data-r="beyaz" src="img/xt-katli-beyaz-v9-1200.webp" srcset="img/xt-katli-beyaz-v9-700.webp 700w, img/xt-katli-beyaz-v9-1200.webp 1200w, img/xt-katli-beyaz-v9-1600.webp 1600w" sizes="(max-width:820px) 92vw, 56vw" width="1817" height="2272" alt="AYYO katlanır tabure, katlı" loading="lazy" decoding="async">
+        <img data-acik data-r="siyah" src="img/xt-studio-siyah-v9-1200.webp" srcset="img/xt-studio-siyah-v9-700.webp 700w, img/xt-studio-siyah-v9-1200.webp 1200w, img/xt-studio-siyah-v9-1600.webp 1600w" sizes="(max-width:820px) 92vw, 56vw" width="1817" height="2272" alt="AYYO katlanır tabure, açık" loading="lazy" decoding="async">
+        <img data-katli data-r="siyah" src="img/xt-katli-siyah-v9-1200.webp" srcset="img/xt-katli-siyah-v9-700.webp 700w, img/xt-katli-siyah-v9-1200.webp 1200w, img/xt-katli-siyah-v9-1600.webp 1600w" sizes="(max-width:820px) 92vw, 56vw" width="1817" height="2272" alt="AYYO katlanır tabure, katlı" loading="lazy" decoding="async">
       </div>
       <div>
         <p class="urun-adi">Katlanır Tabure</p>
@@ -580,21 +581,17 @@ dialog::backdrop{background:rgba(26,34,51,.55)}
         </div>
       </div>
     </div>
-    <div class="urun-alt">
+    <div class="urun-alt tek">
       <figure class="genis">
-        <img src="img/xt-yasam-v8-1600.webp" srcset="img/xt-yasam-v8-900.webp 900w, img/xt-yasam-v8-1600.webp 1600w, img/xt-yasam-v8-2400.webp 2400w" sizes="(max-width:820px) 92vw, 62vw" width="2720" height="1530" alt="AYYO katlanır tabure, gün ışığı alan bir evde" loading="lazy" decoding="async">
+        <img src="img/xt-yasam-v9-1600.webp" srcset="img/xt-yasam-v9-900.webp 900w, img/xt-yasam-v9-1600.webp 1600w, img/xt-yasam-v9-2400.webp 2400w" sizes="(max-width:820px) 92vw, 62vw" width="2720" height="1530" alt="AYYO katlanır tabure, gün ışığı alan bir evde" loading="lazy" decoding="async">
         <figcaption><strong>Misafir sayısı arttığında masada bir yer daha.</strong><span>Kaldırmak için oturağı kaldırıp bacakları kapatmanız yeterli.</span></figcaption>
-      </figure>
-      <figure class="dar">
-        <img src="img/xt-katli-v8-1200.webp" srcset="img/xt-katli-v8-700.webp 700w, img/xt-katli-v8-1200.webp 1200w, img/xt-katli-v8-1600.webp 1600w" sizes="(max-width:820px) 92vw, 30vw" width="1817" height="2272" alt="Katlanmış AYYO tabure: iç içe geçmiş parçalardan oluşan tek bir huş plaka" loading="lazy" decoding="async">
-        <figcaption><strong>Katlıyken 3 cm.</strong><span>Dolapla duvarın arasına sığar; üstteki tutamaktan taşınır.</span></figcaption>
       </figure>
     </div>
   </div>
 </section>
 
 <section class="teras" id="bar" aria-labelledby="xb-bas">
-  <img src="img/xb-yasam-v8-1400.webp" srcset="img/xb-yasam-v8-800.webp 800w, img/xb-yasam-v8-1400.webp 1400w, img/xb-yasam-v8-2400.webp 2400w" sizes="(max-width:820px) 100vw, 66vw" width="2496" height="1663" alt="Mutfak adasının önünde iki AYYO katlanır bar taburesi" loading="lazy" decoding="async">
+  <img src="img/xb-yasam-v9-1400.webp" srcset="img/xb-yasam-v9-800.webp 800w, img/xb-yasam-v9-1400.webp 1400w, img/xb-yasam-v9-2400.webp 2400w" sizes="(max-width:820px) 100vw, 66vw" width="2496" height="1663" alt="Mutfak adasının önünde iki AYYO katlanır bar taburesi" loading="lazy" decoding="async">
   <div class="kap">
     <h2 id="xb-bas">Tezgahın en şık misafiri.</h2>
     <p>Kahvaltıda, akşam sohbetinde, ada mutfağın başında. İş bitince katlayın; mutfak yeniden sizin.</p>
@@ -605,14 +602,14 @@ dialog::backdrop{background:rgba(26,34,51,.55)}
   <div class="kap">
     <div class="urun ters">
       <div class="sahne">
-        <img data-acik data-r="dogal" src="img/xb-studio-v8-1200.webp" srcset="img/xb-studio-v8-700.webp 700w, img/xb-studio-v8-1200.webp 1200w, img/xb-studio-v8-1600.webp 1600w" sizes="(max-width:820px) 92vw, 56vw" width="2048" height="2048" alt="AYYO katlanır bar taburesi, açık, çelik ayaklıklı" loading="lazy" decoding="async">
-        <img data-katli data-r="dogal" src="img/xb-katli-v8-1200.webp" srcset="img/xb-katli-v8-700.webp 700w, img/xb-katli-v8-1200.webp 1200w, img/xb-katli-v8-1600.webp 1600w" sizes="(max-width:820px) 92vw, 56vw" width="1817" height="2272" alt="AYYO katlanır bar taburesi, katlı" loading="lazy" decoding="async">
-        <img data-acik data-r="ceviz" src="img/xb-studio-ceviz-v8-1200.webp" srcset="img/xb-studio-ceviz-v8-700.webp 700w, img/xb-studio-ceviz-v8-1200.webp 1200w, img/xb-studio-ceviz-v8-1600.webp 1600w" sizes="(max-width:820px) 92vw, 56vw" width="2048" height="2048" alt="AYYO katlanır bar taburesi, açık, çelik ayaklıklı" loading="lazy" decoding="async">
-        <img data-katli data-r="ceviz" src="img/xb-katli-ceviz-v8-1200.webp" srcset="img/xb-katli-ceviz-v8-700.webp 700w, img/xb-katli-ceviz-v8-1200.webp 1200w, img/xb-katli-ceviz-v8-1600.webp 1600w" sizes="(max-width:820px) 92vw, 56vw" width="1817" height="2272" alt="AYYO katlanır bar taburesi, katlı" loading="lazy" decoding="async">
-        <img data-acik data-r="beyaz" src="img/xb-studio-beyaz-v8-1200.webp" srcset="img/xb-studio-beyaz-v8-700.webp 700w, img/xb-studio-beyaz-v8-1200.webp 1200w, img/xb-studio-beyaz-v8-1600.webp 1600w" sizes="(max-width:820px) 92vw, 56vw" width="2048" height="2048" alt="AYYO katlanır bar taburesi, açık, çelik ayaklıklı" loading="lazy" decoding="async">
-        <img data-katli data-r="beyaz" src="img/xb-katli-beyaz-v8-1200.webp" srcset="img/xb-katli-beyaz-v8-700.webp 700w, img/xb-katli-beyaz-v8-1200.webp 1200w, img/xb-katli-beyaz-v8-1600.webp 1600w" sizes="(max-width:820px) 92vw, 56vw" width="1817" height="2272" alt="AYYO katlanır bar taburesi, katlı" loading="lazy" decoding="async">
-        <img data-acik data-r="siyah" src="img/xb-studio-siyah-v8-1200.webp" srcset="img/xb-studio-siyah-v8-700.webp 700w, img/xb-studio-siyah-v8-1200.webp 1200w, img/xb-studio-siyah-v8-1600.webp 1600w" sizes="(max-width:820px) 92vw, 56vw" width="2048" height="2048" alt="AYYO katlanır bar taburesi, açık, çelik ayaklıklı" loading="lazy" decoding="async">
-        <img data-katli data-r="siyah" src="img/xb-katli-siyah-v8-1200.webp" srcset="img/xb-katli-siyah-v8-700.webp 700w, img/xb-katli-siyah-v8-1200.webp 1200w, img/xb-katli-siyah-v8-1600.webp 1600w" sizes="(max-width:820px) 92vw, 56vw" width="1817" height="2272" alt="AYYO katlanır bar taburesi, katlı" loading="lazy" decoding="async">
+        <img data-acik data-r="dogal" src="img/xb-studio-v9-1200.webp" srcset="img/xb-studio-v9-700.webp 700w, img/xb-studio-v9-1200.webp 1200w, img/xb-studio-v9-1600.webp 1600w" sizes="(max-width:820px) 92vw, 56vw" width="1817" height="2272" alt="AYYO katlanır bar taburesi, açık, çelik ayaklıklı" loading="lazy" decoding="async">
+        <img data-katli data-r="dogal" src="img/xb-katli-v9-1200.webp" srcset="img/xb-katli-v9-700.webp 700w, img/xb-katli-v9-1200.webp 1200w, img/xb-katli-v9-1600.webp 1600w" sizes="(max-width:820px) 92vw, 56vw" width="1817" height="2272" alt="AYYO katlanır bar taburesi, katlı" loading="lazy" decoding="async">
+        <img data-acik data-r="ceviz" src="img/xb-studio-ceviz-v9-1200.webp" srcset="img/xb-studio-ceviz-v9-700.webp 700w, img/xb-studio-ceviz-v9-1200.webp 1200w, img/xb-studio-ceviz-v9-1600.webp 1600w" sizes="(max-width:820px) 92vw, 56vw" width="1817" height="2272" alt="AYYO katlanır bar taburesi, açık, çelik ayaklıklı" loading="lazy" decoding="async">
+        <img data-katli data-r="ceviz" src="img/xb-katli-ceviz-v9-1200.webp" srcset="img/xb-katli-ceviz-v9-700.webp 700w, img/xb-katli-ceviz-v9-1200.webp 1200w, img/xb-katli-ceviz-v9-1600.webp 1600w" sizes="(max-width:820px) 92vw, 56vw" width="1817" height="2272" alt="AYYO katlanır bar taburesi, katlı" loading="lazy" decoding="async">
+        <img data-acik data-r="beyaz" src="img/xb-studio-beyaz-v9-1200.webp" srcset="img/xb-studio-beyaz-v9-700.webp 700w, img/xb-studio-beyaz-v9-1200.webp 1200w, img/xb-studio-beyaz-v9-1600.webp 1600w" sizes="(max-width:820px) 92vw, 56vw" width="1817" height="2272" alt="AYYO katlanır bar taburesi, açık, çelik ayaklıklı" loading="lazy" decoding="async">
+        <img data-katli data-r="beyaz" src="img/xb-katli-beyaz-v9-1200.webp" srcset="img/xb-katli-beyaz-v9-700.webp 700w, img/xb-katli-beyaz-v9-1200.webp 1200w, img/xb-katli-beyaz-v9-1600.webp 1600w" sizes="(max-width:820px) 92vw, 56vw" width="1817" height="2272" alt="AYYO katlanır bar taburesi, katlı" loading="lazy" decoding="async">
+        <img data-acik data-r="siyah" src="img/xb-studio-siyah-v9-1200.webp" srcset="img/xb-studio-siyah-v9-700.webp 700w, img/xb-studio-siyah-v9-1200.webp 1200w, img/xb-studio-siyah-v9-1600.webp 1600w" sizes="(max-width:820px) 92vw, 56vw" width="1817" height="2272" alt="AYYO katlanır bar taburesi, açık, çelik ayaklıklı" loading="lazy" decoding="async">
+        <img data-katli data-r="siyah" src="img/xb-katli-siyah-v9-1200.webp" srcset="img/xb-katli-siyah-v9-700.webp 700w, img/xb-katli-siyah-v9-1200.webp 1200w, img/xb-katli-siyah-v9-1600.webp 1600w" sizes="(max-width:820px) 92vw, 56vw" width="1817" height="2272" alt="AYYO katlanır bar taburesi, katlı" loading="lazy" decoding="async">
       </div>
       <div>
         <h2 class="h2" id="xb-bas2">Katlanır Bar Taburesi</h2>
@@ -647,7 +644,7 @@ dialog::backdrop{background:rgba(26,34,51,.55)}
     </div>
     <div class="urun-alt tek">
       <figure class="genis">
-        <img src="img/xb-render-v8-1400.webp" srcset="img/xb-render-v8-900.webp 900w, img/xb-render-v8-1400.webp 1400w, img/xb-render-v8-1900.webp 1900w" sizes="(max-width:820px) 92vw, 90vw" width="1900" height="814" alt="Aynı bar taburesi: solda katlanmış, sağda açık" loading="lazy" decoding="async">
+        <img src="img/xb-render-v9-1600.webp" srcset="img/xb-render-v9-900.webp 900w, img/xb-render-v9-1600.webp 1600w, img/xb-render-v9-2400.webp 2400w" sizes="(max-width:820px) 92vw, 90vw" width="3060" height="1312" alt="Aynı bar taburesi: solda katlanmış, sağda açık" loading="lazy" decoding="async">
         <figcaption><strong>Aynı tabure, iki hal.</strong><span>Açınca 84 cm; katlayınca bir tablo kalınlığında, üstteki tutamaktan taşınır ya da bir askıya asılır.</span></figcaption>
       </figure>
     </div>
@@ -673,7 +670,7 @@ dialog::backdrop{background:rgba(26,34,51,.55)}
 <section class="siparis" id="siparis" aria-labelledby="siparis-bas">
   <div class="kap siparis-ic">
     <figure>
-      <img src="img/seri-aile-v8-1600.webp" srcset="img/seri-aile-v8-900.webp 900w, img/seri-aile-v8-1600.webp 1600w, img/seri-aile-v8-2400.webp 2400w" sizes="(max-width:820px) 92vw, 38vw" width="2720" height="1530" alt="AYYO katlanır sandalye, tabure ve bar taburesi" loading="lazy" decoding="async">
+      <img src="img/seri-aile-v9-1600.webp" srcset="img/seri-aile-v9-900.webp 900w, img/seri-aile-v9-1600.webp 1600w, img/seri-aile-v9-2400.webp 2400w" sizes="(max-width:820px) 92vw, 38vw" width="2720" height="1530" alt="AYYO katlanır sandalye, tabure ve bar taburesi" loading="lazy" decoding="async">
       <figcaption>Hepsi kurulu gelir: kutudan çıkarın, açın, oturun. Birden fazla ürün tek kargoda.</figcaption>
     </figure>
     <div>
