@@ -6,9 +6,9 @@ sys.path.insert(0, str(KOK))
 from metinler import METINLER
 
 URUNLER = [
-    dict(id='katlanir-sandalye', ad='AYYO Katlanır Sandalye', fiyat=5900, img='img/kat-siparis-v6-500.webp'),
-    dict(id='katlanir-tabure', ad='AYYO Katlanır Tabure', fiyat=4400, img='img/xt-siparis-v6-500.webp'),
-    dict(id='katlanir-bar', ad='AYYO Katlanır Bar Taburesi', fiyat=5400, img='img/xb-siparis-v6-500.webp'),
+    dict(id='katlanir-sandalye', ad='AYYO Katlanır Sandalye', fiyat=5900, img='img/kat-siparis-v7-500.webp'),
+    dict(id='katlanir-tabure', ad='AYYO Katlanır Tabure', fiyat=4400, img='img/xt-siparis-v7-500.webp'),
+    dict(id='katlanir-bar', ad='AYYO Katlanır Bar Taburesi', fiyat=5400, img='img/xb-siparis-v7-500.webp'),
 ]
 tl = lambda n: f'{n:,}'.replace(',', '.')
 F = {u['id']: u['fiyat'] for u in URUNLER}
